@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "udayana-s1-q1",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Clause & Predicate Nominative",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The early railroads were _____ the existing arteries of transportation: roads, turnpikes, and canals and other waterways.",
+    "options": {
+      "A": "those short lines connected",
+      "B": "short lines that connected",
+      "C": "connected by short lines",
+      "D": "short connecting lines"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Setelah linking verb 'were' dibutuhkan predicate nominative berupa frasa benda + relative clause yang aktif menghubungkan jalur transportasi yang ada.",
+      "correctReason": "(B) 'short lines that connected' tepat karena menyediakan kata benda inti 'short lines' diikuti relative clause aktif 'that connected' yang mengambil objek 'the existing arteries'.",
+      "whyWrong": {
+        "A": "(A) 'those short lines connected' salah karena tidak memiliki connector (that/which) dan membuat frasa bertabrakan tanpa relasi klausa yang tepat.",
+        "C": "(C) 'connected by short lines' bermakna pasif ('dihubungkan oleh jalur pendek'), tidak logis karena rel kereta api itulah jalurnya.",
+        "D": "(D) 'short connecting lines' tidak dapat langsung mengambil objek 'the existing arteries' tanpa preposisi penghubung."
+      },
+      "correction": "The early railroads were short lines that connected the existing arteries of transportation: roads, turnpikes, and canals and other waterways."
+    }
+  },
+  {
+    "id": "udayana-s1-q2",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Infinitive of Purpose",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "_____ as a masterpiece, a work of art must transcend the ideals of the period in which it was created.",
+    "options": {
+      "A": "Ranks",
+      "B": "The ranking",
+      "C": "To be ranked",
+      "D": "For being ranked"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Frasa tujuan pasif di awal kalimat sebelum klausa utama ('a work of art must transcend...') menggunakan pola Infinitive of Purpose: To + be + Verb 3.",
+      "correctReason": "(C) 'To be ranked' tepat karena menyatakan tujuan pasif ('Untuk diakui/dinilai sebagai mahakarya, sebuah karya seni harus...').",
+      "whyWrong": {
+        "A": "(A) 'Ranks' adalah kata kerja utama aktif tunggal, sehingga menimbulkan dua verb tanpa connector dengan 'must transcend'.",
+        "B": "(B) 'The ranking' adalah frasa benda yang tidak tersambung secara gramatikal ke klausa utama setelah koma.",
+        "D": "(D) 'For being ranked' salah secara idiom tujuan bahasa Inggris; tujuan tindakan dinyatakan dengan 'to + V1/be V3', bukan 'for + V-ing'."
+      },
+      "correction": "To be ranked as a masterpiece, a work of art must transcend the ideals of the period in which it was created."
+    }
+  },
+  {
+    "id": "udayana-s1-q3",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Appositives",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Jackie Robinson, _____ to play baseball in the major leagues, joined the Brooklyn Dodgers in 1947.",
+    "options": {
+      "A": "the African American who first",
+      "B": "the first African American",
+      "C": "was the first African American",
+      "D": "the first and an African American who"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Bagian di antara dua koma adalah Appositive (frasa benda penjelas Subject 'Jackie Robinson'). Karena Main Verb ('joined') sudah ada di luar koma, Appositive tidak boleh mengandung Main Verb.",
+      "correctReason": "(B) 'the first African American' melengkapi appositive 'the first African American to play baseball...' secara gramatikal tanpa menambah Verb baru.",
+      "whyWrong": {
+        "A": "(A) 'the African American who first' salah karena setelah connector 'who' tidak ada Verb utama yang mengikutinya sebelum 'to play'.",
+        "C": "(C) 'was the first African American' salah karena memasukkan Main Verb 'was' yang bertabrakan dengan Main Verb 'joined'.",
+        "D": "(D) 'the first and an African American who' salah karena tidak paralel, artikel ganda, dan klausa 'who' tidak memiliki Verb."
+      },
+      "correction": "Jackie Robinson, the first African American to play baseball in the major leagues, joined the Brooklyn Dodgers in 1947."
+    }
+  },
+  {
+    "id": "udayana-s1-q4",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal Verb + Verb 1 Murni",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Simple photographic lenses cannot _____ sharp, undistorted images over a wide field.",
+    "options": {
+      "A": "to form",
+      "B": "are formed",
+      "C": "forming",
+      "D": "form"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Aturan Mutlak Modal Verb: setelah kata bantu modal (cannot, can, will, must, may, should), kata kerja wajib berbentuk Verb 1 Murni (base form).",
+      "correctReason": "(D) 'form' adalah Verb 1 Murni yang wajib mengikuti modal verb 'cannot'.",
+      "whyWrong": {
+        "A": "(A) 'to form' salah karena setelah modal verb dilarang menambahkan kata 'to'.",
+        "B": "(B) 'are formed' salah karena 'are' tidak dapat muncul langsung setelah modal 'cannot' (seharusnya 'be formed', dan konteksnya juga aktif).",
+        "C": "(C) 'forming' adalah Verb-ing, yang tidak boleh mengikuti modal verb secara langsung."
+      },
+      "correction": "Simple photographic lenses cannot form sharp, undistorted images over a wide field."
+    }
+  },
+  {
+    "id": "udayana-s1-q5",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Clause (that + Verb)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Of all the factors affecting agricultural yields, weather is the one _____ the most.",
+    "options": {
+      "A": "it influences farmers",
+      "B": "that influences farmers",
+      "C": "farmers that it influences",
+      "D": "why farmers influence it"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Kalimat sudah memiliki 1 Main Verb ('is'). Untuk menyambungkan Verb kedua ('influences') yang menjelaskan 'the one', dibutuhkan 1 Connector sekaligus Subject yaitu 'that'.",
+      "correctReason": "(B) 'that influences farmers' tepat karena memakai relative pronoun 'that' sebagai connector sekaligus subjek bagi kata kerja 'influences'.",
+      "whyWrong": {
+        "A": "(A) 'it influences farmers' salah karena tidak ada connector antara 'is' dan 'influences' (double clause tanpa penghubung).",
+        "C": "(C) 'farmers that it influences' bermakna terbalik secara logika (petani yang dipengaruhi cuaca) dan merusak struktur setelah 'the one'.",
+        "D": "(D) 'why farmers influence it' salah karena 'why' dipakai untuk 'reason', bukan memodifikasi noun 'the one', serta maknanya terbalik."
+      },
+      "correction": "Of all the factors affecting agricultural yields, weather is the one that influences farmers the most."
+    }
+  },
+  {
+    "id": "udayana-s1-q6",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Appositives",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Beverly Sills, _____ assumed directorship of the New York City Opera in 1979.",
+    "options": {
+      "A": "be a star soprano",
+      "B": "was a star soprano",
+      "C": "a star soprano and",
+      "D": "a star soprano"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Kalimat sudah memiliki Subject ('Beverly Sills') dan Main Verb ('assumed'). Posisi penjelasan setelah koma adalah Appositive (frasa benda tanpa Verb dan tanpa konjungsi pengacau).",
+      "correctReason": "(D) 'a star soprano' adalah frasa benda murni yang berfungsi sebagai appositive penjelas 'Beverly Sills'.",
+      "whyWrong": {
+        "A": "(A) 'be a star soprano' memasukkan bentuk kata kerja 'be' yang tidak gramatikal sebagai appositive.",
+        "B": "(B) 'was a star soprano' menciptakan dua Main Verb ('was' dan 'assumed') tanpa kata hubung.",
+        "C": "(C) 'a star soprano and' salah karena menyisipkan konjungsi 'and' yang membuat subjek dan predikat tidak setara."
+      },
+      "correction": "Beverly Sills, a star soprano, assumed directorship of the New York City Opera in 1979."
+    }
+  },
+  {
+    "id": "udayana-s1-q7",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Posisi Kursi Subject (Noun Phrase)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "_____ of tissues is known as histology.",
+    "options": {
+      "A": "Studying scientific",
+      "B": "The scientific study",
+      "C": "To study scientifically",
+      "D": "That is scientific studying"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Posisi sebelum preposisi 'of' dan Main Verb 'is known' adalah Subject kalimat. Urutan Noun Phrase yang benar adalah Determiner (The) + Adjective (scientific) + Noun (study).",
+      "correctReason": "(B) 'The scientific study' adalah Noun Phrase dengan urutan tepat (Article + Adjective + Noun) untuk menjadi Subject sebelum 'of tissues'.",
+      "whyWrong": {
+        "A": "(A) 'Studying scientific' urutan katanya salah (adjective 'scientific' harus berada di depan noun, dan gerund 'studying' mengambil objek langsung tanpa 'of').",
+        "C": "(C) 'To study scientifically' juga membutuhkan objek langsung tanpa 'of' (to study tissues, bukan to study of tissues).",
+        "D": "(D) 'That is scientific studying' merupakan klausa penuh yang tidak bisa menjadi subjek langsung sebelum 'of tissues is known'."
+      },
+      "correction": "The scientific study of tissues is known as histology."
+    }
+  },
+  {
+    "id": "udayana-s1-q8",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Induk Kalimat (Independent Clause)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "With the exception of mercury, _____ at standard temperature and pressure.",
+    "options": {
+      "A": "the metallic elements are solid",
+      "B": "which is a solid metallic element",
+      "C": "metallic elements being solid",
+      "D": "since the metallic elements are solid"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "'With the exception of mercury' hanyalah frasa preposisi. Kalimat belum memiliki Induk Kalimat (Subject + Main Verb) sehingga wajib diisi independent clause lengkap tanpa connector.",
+      "correctReason": "(A) 'the metallic elements are solid' menyediakan Subject ('the metallic elements') dan Main Verb ('are') sehingga membentuk kalimat sah.",
+      "whyWrong": {
+        "B": "(B) 'which is a solid metallic element' diawali connector 'which', sehingga hanya membentuk anak kalimat tanpa induk kalimat.",
+        "C": "(C) 'metallic elements being solid' hanya memakai 'being' tanpa to be, sehingga kalimat tidak memiliki Main Verb.",
+        "D": "(D) 'since the metallic elements are solid' diawali connector 'since', sehingga hanya membentuk anak kalimat yang menggantung."
+      },
+      "correction": "With the exception of mercury, the metallic elements are solid at standard temperature and pressure."
+    }
+  },
+  {
+    "id": "udayana-s1-q9",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Urutan Kata (Adverb + Article + Adj + Noun)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Dehydration is _____ that a land animal faces.",
+    "options": {
+      "A": "the often greatest hazard",
+      "B": "the greatest often hazard",
+      "C": "often the greatest hazard",
+      "D": "often the hazard greatest"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Adverb frekuensi seperti 'often' diletakkan sebelum frasa benda berartikel ('the + superlative adjective + noun'). Adjective superlative harus berdiri tepat di depan Noun.",
+      "correctReason": "(C) 'often the greatest hazard' mengikuti urutan yang tepat: Adverb (often) + Article (the) + Superlative Adjective (greatest) + Noun (hazard).",
+      "whyWrong": {
+        "A": "(A) 'the often greatest hazard' salah menempatkan adverb 'often' di antara artikel 'the' dan superlative 'greatest'.",
+        "B": "(B) 'the greatest often hazard' salah menyisipkan adverb 'often' di antara superlative 'greatest' dan noun 'hazard'.",
+        "D": "(D) 'often the hazard greatest' salah meletakkan adjective superlative 'greatest' di belakang noun 'hazard'."
+      },
+      "correction": "Dehydration is often the greatest hazard that a land animal faces."
+    }
+  },
+  {
+    "id": "udayana-s1-q10",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Indirect Question Word Order",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "By tracking the eye of a hurricane, forecasters can determine the speed at which _____.",
+    "options": {
+      "A": "is a storm moving",
+      "B": "a storm is moving",
+      "C": "is moving a storm",
+      "D": "a moving storm"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Setelah frasa penghubung klausa seperti 'at which' (indirect question / adjective clause), susunan kata wajib mengikuti urutan kalimat berita: Subject + Verb, bukan inversi tanya.",
+      "correctReason": "(B) 'a storm is moving' menggunakan urutan berita yang benar: Subject ('a storm') diikuti Verb ('is moving').",
+      "whyWrong": {
+        "A": "(A) 'is a storm moving' salah karena memakai susunan kalimat tanya (Auxiliary + Subject + V-ing).",
+        "C": "(C) 'is moving a storm' salah karena membalik urutan Verb sebelum Subject.",
+        "D": "(D) 'a moving storm' hanyalah frasa benda tanpa kata kerja (Verb) di dalam klausa 'at which'."
+      },
+      "correction": "By tracking the eye of a hurricane, forecasters can determine the speed at which a storm is moving."
+    }
+  },
+  {
+    "id": "udayana-s1-q11",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Superlative Comparison",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The publication of Adventures of Huckleberry Finn helped make Mark Twain one of America's _____ literary figures.",
+    "options": {
+      "A": "most famous",
+      "B": "the most famous",
+      "C": "are most famous",
+      "D": "and most famous"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Dalam pola soal sumber UPT Bahasa Udayana ini, konstruksi 'one of ___ + superlative + plural noun' menguji penggunaan artikel 'the' pada bentuk superlative ('the most famous').",
+      "correctReason": "(B) 'the most famous' merupakan kunci resmi pada paket soal sumber untuk melengkapi struktur superlative 'the + most + adjective + plural noun'.",
+      "whyWrong": {
+        "A": "(A) 'most famous' tidak dipilih pada kunci sumber karena kurang penanda superlative 'the' yang umumnya diuji pada struktur 'one of ___'.",
+        "C": "(C) 'are most famous' salah karena menyisipkan kata kerja 'are' di tengah frasa objek.",
+        "D": "(D) 'and most famous' salah karena menyisipkan konjungsi 'and' tanpa unsur yang setara."
+      },
+      "correction": "The publication of Adventures of Huckleberry Finn helped make Mark Twain one of America's the most famous literary figures."
+    }
+  },
+  {
+    "id": "udayana-s1-q12",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Preposition + Gerund (V-ing)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Technology will play a key role in _____ future lifestyles.",
+    "options": {
+      "A": "to shape",
+      "B": "shaping",
+      "C": "shape of",
+      "D": "Shaped"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Setelah preposisi ('in', 'on', 'for', 'by', 'of', 'without'), kata kerja yang diikuti objek benda wajib berbentuk Gerund (Verb-ing).",
+      "correctReason": "(B) 'shaping' adalah Gerund (Verb-ing) yang tepat setelah preposisi 'in' dan mengambil objek 'future lifestyles'.",
+      "whyWrong": {
+        "A": "(A) 'to shape' adalah infinitive; kata kerja setelah preposisi 'in' dilarang memakai bentuk 'to + V1'.",
+        "C": "(C) 'shape of' tidak gramatikal secara kolokasi setelah 'play a key role in' untuk menyatakan tindakan membentuk gaya hidup.",
+        "D": "(D) 'Shaped' adalah bentuk lampau/participle berhuruf kapital yang tidak dapat langsung mengikuti preposisi 'in' dengan objek aktif."
+      },
+      "correction": "Technology will play a key role in shaping future lifestyles."
+    }
+  },
+  {
+    "id": "udayana-s1-q13",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Present Participle Phrase",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "During the flood of 1927, the Red Cross, _____ out of emergency headquarters in Mississippi, set up temporary shelters for the homeless.",
+    "options": {
+      "A": "operates",
+      "B": "is operating",
+      "C": "has operated",
+      "D": "operating"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Kalimat sudah memiliki Subject ('the Red Cross') dan Main Verb ('set up'). Sisipan di antara dua koma tidak boleh berisi Main Verb, melainkan Present Participle (V-ing tanpa to be) bermakna aktif ('yang beroperasi').",
+      "correctReason": "(D) 'operating' adalah Present Participle tanpa to be yang menjelaskan 'the Red Cross' tanpa menciptakan Main Verb ganda.",
+      "whyWrong": {
+        "A": "(A) 'operates' adalah Main Verb Simple Present, sehingga menyebabkan dua Main Verb tanpa connector dengan 'set up'.",
+        "B": "(B) 'is operating' adalah Main Verb Present Continuous yang juga bertabrakan dengan 'set up'.",
+        "C": "(C) 'has operated' adalah Main Verb Present Perfect yang melanggar aturan sisipan koma."
+      },
+      "correction": "During the flood of 1927, the Red Cross, operating out of emergency headquarters in Mississippi, set up temporary shelters for the homeless."
+    }
+  },
+  {
+    "id": "udayana-s1-q14",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Cleft Sentence (It is ... that ...)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "In bacteria and in other organisms, _____ is DNA that provides the genetic information.",
+    "options": {
+      "A": "both",
+      "B": "which",
+      "C": "and",
+      "D": "it"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Pola Cleft Sentence untuk penekanan subjek menggunakan struktur baku: 'It is [Noun] that [Verb] ...'.",
+      "correctReason": "(D) 'it' melengkapi struktur cleft sentence 'it is DNA that provides...' dengan tepat.",
+      "whyWrong": {
+        "A": "(A) 'both' bermakna jamak dan membutuhkan pasangan 'and', tidak cocok diikuti verb tunggal 'is DNA'.",
+        "B": "(B) 'which' adalah connector yang membuat klausa menggantung tanpa induk kalimat yang sah.",
+        "C": "(C) 'and' adalah konjungsi koordinatif yang tidak dapat membuka subjek klausa utama setelah frasa preposisi."
+      },
+      "correction": "In bacteria and in other organisms, it is DNA that provides the genetic information."
+    }
+  },
+  {
+    "id": "udayana-s1-q15",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Noun Phrase + Clause Structure",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The computer has dramatically affected _____ many products are designed.",
+    "options": {
+      "A": "is the way",
+      "B": "that the way",
+      "C": "which way do",
+      "D": "the way"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Setelah kata kerja transitif 'affected', frasa 'the way [Subject + Verb]' digunakan sebagai objek yang berarti 'cara bagaimana ...'.",
+      "correctReason": "(D) 'the way' adalah objek langsung bagi 'affected' yang langsung diikuti klausa penjelas 'many products are designed'.",
+      "whyWrong": {
+        "A": "(A) 'is the way' salah karena menyisipkan kata kerja 'is' tepat setelah kata kerja 'affected'.",
+        "B": "(B) 'that the way' tidak gramatikal karena 'that' dan 'the way' tidak dapat digabung sebagai objek di posisi ini.",
+        "C": "(C) 'which way do' salah karena memakai struktur kalimat tanya ('do') di tengah kalimat berita."
+      },
+      "correction": "The computer has dramatically affected the way many products are designed."
+    }
+  },
+  {
+    "id": "udayana-s2-q16",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Redundant Subject",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "John Rosamond Johnson [[A|he composed]] numerous [[B|songs]], [[C|including]] Lift Every Voice and Sing, [[D|for which]] his brother wrote the words.",
+    "options": {
+      "A": "he composed",
+      "B": "songs",
+      "C": "including",
+      "D": "for which"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Jebakan Redundant Subject: kalimat sudah memiliki Subject ('John Rosamond Johnson'), sehingga tidak boleh menambahkan pronoun subjek ganda ('he') sebelum kata kerja.",
+      "correctReason": "Bagian [A] 'he composed' salah karena kata 'he' merupakan subjek ganda. Cukup gunakan 'composed'.",
+      "whyWrong": {
+        "B": "[B] 'songs' sudah benar sebagai kata benda jamak setelah kata sifat 'numerous'.",
+        "C": "[C] 'including' sudah benar sebagai preposisi penjelas contoh lagu.",
+        "D": "[D] 'for which' sudah benar sebagai preposition + relative pronoun yang merujuk pada lagu tersebut."
+      },
+      "correction": "John Rosamond Johnson composed numerous songs, including Lift Every Voice and Sing, for which his brother wrote the words."
+    }
+  },
+  {
+    "id": "udayana-s2-q17",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction / Collocation (done vs. made)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Nylon, a synthetic material [[A|done]] from a [[B|combination]] of water, air, and a by-product [[C|of coal]], was first [[D|introduced]] in 1938.",
+    "options": {
+      "A": "done",
+      "B": "combination",
+      "C": "of coal",
+      "D": "introduced"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Diction (make vs. do): untuk menyatakan bahan dasar pembuatan suatu produk/material, kolokasi yang benar adalah 'made from', bukan 'done from'.",
+      "correctReason": "Bagian [A] 'done' salah karena bahan pembuat nilon harus menggunakan 'made' ('made from a combination...').",
+      "whyWrong": {
+        "B": "[B] 'combination' sudah benar sebagai Noun setelah artikel 'a'.",
+        "C": "[C] 'of coal' sudah benar sebagai frasa preposisi yang melengkapi 'by-product'.",
+        "D": "[D] 'introduced' sudah benar sebagai Verb 3 pasif setelah 'was first'."
+      },
+      "correction": "Nylon, a synthetic material made from a combination of water, air, and a by-product of coal, was first introduced in 1938."
+    }
+  },
+  {
+    "id": "udayana-s2-q18",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Structure",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Ornithology is one of the [[A|major]] scientific [[B|fields]] in which amateurs [[C|play]] a role in accumulating, researching, and [[D|publish]] data.",
+    "options": {
+      "A": "major",
+      "B": "fields",
+      "C": "play",
+      "D": "publish"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Parallel Structure dalam daftar setelah preposisi 'in': semua unsur yang dihubungkan 'and' harus setara dalam bentuk Gerund (-ing): 'accumulating, researching, and publishing'.",
+      "correctReason": "Bagian [D] 'publish' salah karena tidak sejajar dengan 'accumulating' dan 'researching'; wajib diubah menjadi 'publishing'.",
+      "whyWrong": {
+        "A": "[A] 'major' sudah benar sebagai Adjective yang menerangkan 'scientific fields'.",
+        "B": "[B] 'fields' sudah benar berbentuk jamak setelah pola 'one of the...'.",
+        "C": "[C] 'play' sudah benar sebagai kata kerja jamak untuk subjek jamak 'amateurs'."
+      },
+      "correction": "Ornithology is one of the major scientific fields in which amateurs play a role in accumulating, researching, and publishing data."
+    }
+  },
+  {
+    "id": "udayana-s2-q19",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Noun vs. Gerund)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Animation is a [[A|technique]] for [[B|creativity]] the [[C|illusion]] of life in inanimate [[D|things]].",
+    "options": {
+      "A": "technique",
+      "B": "creativity",
+      "C": "illusion",
+      "D": "things"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Setelah preposisi 'for' yang langsung diikuti objek ('the illusion of life'), kalimat membutuhkan Gerund (Verb-ing) agar dapat mengambil objek, bukan kata benda abstrak (-ity).",
+      "correctReason": "Bagian [B] 'creativity' (Noun) salah karena tidak bisa mengambil objek 'the illusion'; wajib diubah menjadi Gerund 'creating'.",
+      "whyWrong": {
+        "A": "[A] 'technique' sudah benar sebagai Noun tunggal setelah artikel 'a'.",
+        "C": "[C] 'illusion' sudah benar sebagai Noun inti setelah artikel 'the'.",
+        "D": "[D] 'things' sudah benar sebagai Noun jamak setelah adjective 'inanimate'."
+      },
+      "correction": "Animation is a technique for creating the illusion of life in inanimate things."
+    }
+  },
+  {
+    "id": "udayana-s2-q20",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Verb Form (Missing Main Verb)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The nonviolent protest advocated [[A|by]] Dr. Martin Luther King, Jr., [[B|proving]] highly effective in an age of [[C|expanding]] television news [[D|coverage]].",
+    "options": {
+      "A": "by",
+      "B": "proving",
+      "C": "expanding",
+      "D": "coverage"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Verb-ing ('proving') tanpa to be tidak dapat berperan sebagai Main Verb. Karena 'advocated by...' hanya Past Participle penjelas, kalimat masih membutuhkan Main Verb bentuk lampau ('proved').",
+      "correctReason": "Bagian [B] 'proving' salah karena menyebabkan kalimat tidak memiliki Main Verb; harus diganti menjadi Simple Past 'proved'.",
+      "whyWrong": {
+        "A": "[A] 'by' sudah benar sebagai penanda pelaku pasif setelah participle 'advocated'.",
+        "C": "[C] 'expanding' sudah benar sebagai Present Participle (Adjective) yang menerangkan 'television news coverage'.",
+        "D": "[D] 'coverage' sudah benar sebagai Noun inti di akhir frasa preposisi 'of...'."
+      },
+      "correction": "The nonviolent protest advocated by Dr. Martin Luther King, Jr., proved highly effective in an age of expanding television news coverage."
+    }
+  },
+  {
+    "id": "udayana-s2-q21",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Participle Adjective)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Most of the [[A|damage property]] attributed [[B|to]] the San Francisco earthquake [[C|of]] 1906 resulted from the fire [[D|that followed]].",
+    "options": {
+      "A": "damage property",
+      "B": "to",
+      "C": "of",
+      "D": "that followed"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Untuk menerangkan kata benda 'property' (properti yang mengalami kerusakan), dibutuhkan Past Participle sebagai Adjective ('damaged property') atau urutan 'property damage'.",
+      "correctReason": "Bagian [A] 'damage property' salah secara bentuk/urutan modifier; seharusnya menjadi 'damaged property'.",
+      "whyWrong": {
+        "B": "[B] 'to' sudah benar sebagai pasangan baku 'attributed to'.",
+        "C": "[C] 'of' sudah benar sebagai preposisi tahun kejadian gempa.",
+        "D": "[D] 'that followed' sudah benar sebagai relative clause lampau yang menjelaskan 'the fire'."
+      },
+      "correction": "Most of the damaged property attributed to the San Francisco earthquake of 1906 resulted from the fire that followed."
+    }
+  },
+  {
+    "id": "udayana-s2-q22",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Pronoun Agreement",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "James Baldwin's plays and stories, [[A|which are]] to [[B|some degree]] autobiographical, established [[C|them]] as a [[D|leading]] figure in the civil rights movement.",
+    "options": {
+      "A": "which are",
+      "B": "some degree",
+      "C": "them",
+      "D": "leading"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pronoun Reference harus cocok dengan antecedent-nya: objeknya merujuk pada satu orang ('James Baldwin', dan diperjelas oleh 'a leading figure'), sehingga wajib memakai pronoun tunggal 'him'.",
+      "correctReason": "Bagian [C] 'them' (jamak) salah karena merujuk pada satu tokoh (James Baldwin); seharusnya 'him'.",
+      "whyWrong": {
+        "A": "[A] 'which are' sudah benar sebagai relative clause untuk subjek jamak 'plays and stories'.",
+        "B": "[B] 'some degree' sudah benar dalam frasa baku 'to some degree'.",
+        "D": "[D] 'leading' sudah benar sebagai Adjective yang menerangkan 'figure'."
+      },
+      "correction": "James Baldwin's plays and stories, which are to some degree autobiographical, established him as a leading figure in the civil rights movement."
+    }
+  },
+  {
+    "id": "udayana-s2-q23",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction / Collocation (listened vs. heard)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Thunder can be [[A|listened]] from a [[B|maximum]] distance of about ten miles [[C|except]] under [[D|unusual]] atmospheric conditions.",
+    "options": {
+      "A": "listened",
+      "B": "maximum",
+      "C": "except",
+      "D": "unusual"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Diction ('listen' vs. 'hear'): 'listen' bermakna mendengarkan secara sengaja (butuh 'to'), sedangkan 'hear' bermakna suara yang terdengar oleh telinga. Kolokasi pasif yang tepat adalah 'be heard'.",
+      "correctReason": "Bagian [A] 'listened' salah secara makna dan kolokasi; guntur terdengar dari kejauhan sehingga harus diganti 'heard'.",
+      "whyWrong": {
+        "B": "[B] 'maximum' sudah benar sebagai Adjective yang menerangkan 'distance'.",
+        "C": "[C] 'except' sudah benar sebagai preposisi pengecualian sebelum frasa preposisi 'under...'.",
+        "D": "[D] 'unusual' sudah benar sebagai Adjective yang menerangkan 'atmospheric conditions'."
+      },
+      "correction": "Thunder can be heard from a maximum distance of about ten miles except under unusual atmospheric conditions."
+    }
+  },
+  {
+    "id": "udayana-s2-q24",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Noun Plural (Angka Jamak)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|Twenty to thirty year]] after a mature forest is [[B|cleared away]], a [[C|nearly]] impenetrable thicket of trees and shrubs [[D|develops]].",
+    "options": {
+      "A": "Twenty to thirty year",
+      "B": "cleared away",
+      "C": "nearly",
+      "D": "develops"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Setelah bilangan lebih dari satu ('twenty to thirty'), kata benda terhitung wajib berbentuk jamak berakhiran '-s' ('years').",
+      "correctReason": "Bagian [A] 'Twenty to thirty year' salah karena memakai bentuk tunggal; seharusnya 'Twenty to thirty years'.",
+      "whyWrong": {
+        "B": "[B] 'cleared away' sudah benar sebagai Verb 3 pasif setelah 'is'.",
+        "C": "[C] 'nearly' sudah benar sebagai Adverb (-ly) yang menjelaskan adjective 'impenetrable'.",
+        "D": "[D] 'develops' sudah benar sebagai Verb tunggal (-s) untuk subjek tunggal 'a ... thicket'."
+      },
+      "correction": "Twenty to thirty years after a mature forest is cleared away, a nearly impenetrable thicket of trees and shrubs develops."
+    }
+  },
+  {
+    "id": "udayana-s2-q25",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Missing Article (the world)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The [[A|first]] national park [[B|in world]], Yellowstone National Park, [[C|was established]] [[D|in 1872]].",
+    "options": {
+      "A": "first",
+      "B": "in world",
+      "C": "was established",
+      "D": "in 1872"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Kata 'world' sebagai benda unik satu-satunya wajib didahului artikel 'the' dalam frasa baku 'in the world'.",
+      "correctReason": "Bagian [B] 'in world' salah karena menghilangkan artikel wajib 'the'; seharusnya 'in the world'.",
+      "whyWrong": {
+        "A": "[A] 'first' sudah benar sebagai bilangan tingkat setelah 'The'.",
+        "C": "[C] 'was established' sudah benar sebagai pasif lampau untuk tahun '1872'.",
+        "D": "[D] 'in 1872' sudah benar menggunakan preposisi 'in' sebelum tahun."
+      },
+      "correction": "The first national park in the world, Yellowstone National Park, was established in 1872."
+    }
+  },
+  {
+    "id": "udayana-s2-q26",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Pronoun Agreement",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|Because]] it does not have a [[B|blood supply]], the cornea takes [[C|their]] oxygen [[D|directly]] from the air.",
+    "options": {
+      "A": "Because",
+      "B": "blood supply",
+      "C": "their",
+      "D": "directly"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pronoun Reference: 'the cornea' adalah kata benda tunggal (sejalan dengan 'it' di awal kalimat), sehingga kata ganti kepemilikannya wajib tunggal ('its'), bukan jamak ('their').",
+      "correctReason": "Bagian [C] 'their' (jamak) salah karena merujuk pada subjek tunggal 'the cornea'; seharusnya 'its'.",
+      "whyWrong": {
+        "A": "[A] 'Because' sudah benar sebagai connector sebab-akibat di antara dua klausa.",
+        "B": "[B] 'blood supply' sudah benar sebagai Noun Phrase tunggal setelah artikel 'a'.",
+        "D": "[D] 'directly' sudah benar sebagai Adverb (-ly) yang menerangkan cara kerja verb 'takes'."
+      },
+      "correction": "Because it does not have a blood supply, the cornea takes its oxygen directly from the air."
+    }
+  },
+  {
+    "id": "udayana-s2-q27",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (Compound Subject)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|Magnificent]] mountains and [[B|coastal]] scenery [[C|is]] British Columbia's [[D|chief]] tourist attractions.",
+    "options": {
+      "A": "Magnificent",
+      "B": "coastal",
+      "C": "is",
+      "D": "chief"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Compound Subject ('A and B'): dua subjek yang dihubungkan oleh 'and' ('mountains and coastal scenery') dihitung JAMAK, sehingga wajib memakai verb jamak ('are').",
+      "correctReason": "Bagian [C] 'is' (tunggal) salah karena subjeknya majemuk ('mountains and coastal scenery'); seharusnya 'are'.",
+      "whyWrong": {
+        "A": "[A] 'Magnificent' sudah benar sebagai Adjective yang menerangkan 'mountains'.",
+        "B": "[B] 'coastal' sudah benar sebagai Adjective yang menerangkan 'scenery'.",
+        "D": "[D] 'chief' sudah benar sebagai Adjective yang menerangkan 'tourist attractions'."
+      },
+      "correction": "Magnificent mountains and coastal scenery are British Columbia's chief tourist attractions."
+    }
+  },
+  {
+    "id": "udayana-s2-q28",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Adverb vs. Adjective)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Scientists [[A|at]] universities are [[B|often]] more [[C|involved]] in theoretical research than in [[D|practically]] research.",
+    "options": {
+      "A": "at",
+      "B": "often",
+      "C": "involved",
+      "D": "practically"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Cek Tetangga Kanan: di depan kata benda 'research' (Noun) wajib diisi Adjective ('practical'), bukan Adverb berakhiran '-ly' ('practically').",
+      "correctReason": "Bagian [D] 'practically' (Adverb) salah karena memodifikasi Noun 'research'; wajib diganti Adjective 'practical'.",
+      "whyWrong": {
+        "A": "[A] 'at' sudah benar sebagai preposisi lokasi institusi ('at universities').",
+        "B": "[B] 'often' sudah benar sebagai Adverb frekuensi setelah to be 'are'.",
+        "C": "[C] 'involved' sudah benar sebagai Adjective dalam kolokasi 'involved in'."
+      },
+      "correction": "Scientists at universities are often more involved in theoretical research than in practical research."
+    }
+  },
+  {
+    "id": "udayana-s2-q29",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Article dengan Bilangan Tingkat",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "On December 7, 1787, Delaware [[A|became]] [[B|a first]] state [[C|to ratify]] the United States [[D|Constitution]].",
+    "options": {
+      "A": "became",
+      "B": "a first",
+      "C": "to ratify",
+      "D": "Constitution"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Bilangan tingkat unik ('first', 'second', 'last') wajib memakai artikel spesifik 'the' ('the first state'), bukan artikel tak tentu 'a'.",
+      "correctReason": "Bagian [B] 'a first' salah karena negara bagian pertama hanya ada satu; seharusnya 'the first'.",
+      "whyWrong": {
+        "A": "[A] 'became' sudah benar sebagai Verb 2 lampau untuk tanggal 7 Desember 1787.",
+        "C": "[C] 'to ratify' sudah benar sebagai infinitive yang mengikuti struktur 'the first ... to V1'.",
+        "D": "[D] 'Constitution' sudah benar sebagai kata benda inti nama dokumen resmi."
+      },
+      "correction": "On December 7, 1787, Delaware became the first state to ratify the United States Constitution."
+    }
+  },
+  {
+    "id": "udayana-s2-q30",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Noun Clause Connector (that vs. what)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|Nutritionists]] believe [[B|what]] diet affects [[C|how]] one feels [[D|physically]] and emotionally.",
+    "options": {
+      "A": "Nutritionists",
+      "B": "what",
+      "C": "how",
+      "D": "physically"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Setelah kata kerja 'believe', klausa 'diet affects how one feels...' sudah memiliki Subject ('diet') dan Verb ('affects') yang lengkap. Penghubungnya wajib 'that', bukan 'what'.",
+      "correctReason": "Bagian [B] 'what' salah karena klausa setelahnya sudah lengkap (S+V); seharusnya menggunakan connector 'that'.",
+      "whyWrong": {
+        "A": "[A] 'Nutritionists' sudah benar sebagai subjek jamak bagi kata kerja jamak 'believe'.",
+        "C": "[C] 'how' sudah benar sebagai connector indirect question setelah 'affects'.",
+        "D": "[D] 'physically' sudah benar sebagai Adverb (-ly) yang sejajar dengan 'emotionally'."
+      },
+      "correction": "Nutritionists believe that diet affects how one feels physically and emotionally."
+    }
+  },
+  {
+    "id": "udayana-s2-q31",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Pronoun Form (Possessive vs. Reflexive)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Mealii Kalama, creator of [[A|over]] 400 Hawaiian quilts, [[B|was granted]] a National Heritage Fellowship in 1985 for [[C|herself]] [[D|contributions]] to folk art.",
+    "options": {
+      "A": "over",
+      "B": "was granted",
+      "C": "herself",
+      "D": "contributions"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Di depan kata benda 'contributions' wajib menggunakan Possessive Adjective ('her'), bukan Reflexive Pronoun ('herself').",
+      "correctReason": "Bagian [C] 'herself' salah karena posisi kepemilikan di depan Noun 'contributions' harus memakai 'her'.",
+      "whyWrong": {
+        "A": "[A] 'over' sudah benar bermakna 'lebih dari' di depan bilangan 400.",
+        "B": "[B] 'was granted' sudah benar sebagai pasif lampau untuk tahun 1985.",
+        "D": "[D] 'contributions' sudah benar sebagai kata benda jamak setelah frasa preposisi 'for...'."
+      },
+      "correction": "Mealii Kalama, creator of over 400 Hawaiian quilts, was granted a National Heritage Fellowship in 1985 for her contributions to folk art."
+    }
+  },
+  {
+    "id": "udayana-s2-q32",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Verb → Noun)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "A jetty serves to [[A|define]] and deepen a [[B|channel]], improve [[C|navigate]], or [[D|protect]] a harbor.",
+    "options": {
+      "A": "define",
+      "B": "channel",
+      "C": "navigate",
+      "D": "protect"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Setelah kata kerja transitif 'improve' dan sejajar dengan pola objek Noun lainnya ('deepen a channel', 'protect a harbor'), kalimat membutuhkan Noun ('navigation'), bukan Verb ('navigate').",
+      "correctReason": "Bagian [C] 'navigate' adalah Verb; sebagai objek kata kerja 'improve', bentuknya wajib Noun yaitu 'navigation'.",
+      "whyWrong": {
+        "A": "[A] 'define' sudah benar sebagai Verb 1 murni setelah 'to'.",
+        "B": "[B] 'channel' sudah benar sebagai Noun objek dari 'define and deepen'.",
+        "D": "[D] 'protect' sudah benar sebagai Verb 1 yang sejajar dengan 'define', 'deepen', dan 'improve'."
+      },
+      "correction": "A jetty serves to define and deepen a channel, improve navigation, or protect a harbor."
+    }
+  },
+  {
+    "id": "udayana-s2-q33",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Pronoun (which vs. whose)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Minoru Yamasaki achieved a reputation as an architect [[A|which]] works [[B|departed]] from the austerity [[C|frequently]] associated with architecture [[D|after]] WWII.",
+    "options": {
+      "A": "which",
+      "B": "departed",
+      "C": "frequently",
+      "D": "after"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Relative Pronoun kepemilikan yang merujuk pada kata benda sebelumnya ('an architect') dan langsung diikuti Noun ('works' = karya-karyanya) wajib memakai 'whose', bukan 'which'.",
+      "correctReason": "Bagian [A] 'which' salah karena tidak menunjukkan kepemilikan; seharusnya 'whose' ('whose works' = karya-karyanya).",
+      "whyWrong": {
+        "B": "[B] 'departed' sudah benar sebagai kata kerja lampau (Verb 2) di dalam relative clause.",
+        "C": "[C] 'frequently' sudah benar sebagai Adverb (-ly) yang menerangkan participle 'associated'.",
+        "D": "[D] 'after' sudah benar sebagai preposisi waktu sebelum 'WWII'."
+      },
+      "correction": "Minoru Yamasaki achieved a reputation as an architect whose works departed from the austerity frequently associated with architecture after WWII."
+    }
+  },
+  {
+    "id": "udayana-s2-q34",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Preposition Collocation (useful to)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Chemical research [[A|provides]] information that is useful [[B|when]] the textile industry [[C|in]] the development of new [[D|fabrics]].",
+    "options": {
+      "A": "provides",
+      "B": "when",
+      "C": "in",
+      "D": "fabrics"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Preposition Collocation: kata sifat 'useful' yang diikuti penerima manfaat ('the textile industry') berpasangan dengan preposisi 'to' ('useful to' = berguna bagi), bukan kata hubung 'when'.",
+      "correctReason": "Bagian [B] 'when' tidak tepat karena posisi ini membutuhkan preposisi penerima manfaat; seharusnya 'to' ('useful to the textile industry').",
+      "whyWrong": {
+        "A": "[A] 'provides' sudah benar sebagai Verb tunggal (-s) untuk uncountable subject 'Chemical research'.",
+        "C": "[C] 'in' sudah benar dalam frasa 'in the development of...'.",
+        "D": "[D] 'fabrics' sudah benar sebagai kata benda jamak setelah 'new'."
+      },
+      "correction": "Chemical research provides information that is useful to the textile industry in the development of new fabrics."
+    }
+  },
+  {
+    "id": "udayana-s2-q35",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Noun Plural setelah 'one of the'",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|Because of]] its vast tracts of [[B|virtually]] uninhabited northern forest, Canada has one of the [[C|lowest]] population [[D|density]] in the world.",
+    "options": {
+      "A": "Because of",
+      "B": "virtually",
+      "C": "lowest",
+      "D": "density"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Pola wajib 'one of the + [superlative] + [PLURAL NOUN]': karena berarti 'salah satu dari banyak...', kata benda setelahnya wajib jamak ('densities').",
+      "correctReason": "Bagian [D] 'density' (tunggal) salah karena mengikuti konstruksi 'one of the lowest...'; seharusnya berbentuk jamak 'densities'.",
+      "whyWrong": {
+        "A": "[A] 'Because of' sudah benar sebagai preposisi karena diikuti frasa benda tanpa Verb.",
+        "B": "[B] 'virtually' sudah benar sebagai Adverb (-ly) yang menjelaskan adjective 'uninhabited'.",
+        "C": "[C] 'lowest' sudah benar sebagai bentuk superlative setelah 'the'."
+      },
+      "correction": "Because of its vast tracts of virtually uninhabited northern forest, Canada has one of the lowest population densities in the world."
+    }
+  },
+  {
+    "id": "udayana-s2-q36",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Adjective → Verb)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Bromyrite crystals [[A|have]] a diamond-like luster and are [[B|usually]] colorless, but they [[C|dark]] to brown when [[D|exposed]] to light.",
+    "options": {
+      "A": "have",
+      "B": "usually",
+      "C": "dark",
+      "D": "exposed"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Setelah Subject 'they' pada klausa kedua setelah 'but', kalimat membutuhkan kata kerja (Verb). Kata 'dark' adalah Adjective; bentuk kata kerjanya berakhiran '-en' ('darken' = menjadi gelap).",
+      "correctReason": "Bagian [C] 'dark' adalah Adjective sehingga klausa kehilangan Verb; wajib diubah menjadi Verb 'darken'.",
+      "whyWrong": {
+        "A": "[A] 'have' sudah benar sebagai kata kerja jamak untuk subjek jamak 'Bromyrite crystals'.",
+        "B": "[B] 'usually' sudah benar sebagai Adverb yang menyisip antara 'are' dan adjective 'colorless'.",
+        "D": "[D] 'exposed' sudah benar dalam bentuk reduced passive clause ('when exposed')."
+      },
+      "correction": "Bromyrite crystals have a diamond-like luster and are usually colorless, but they darken to brown when exposed to light."
+    }
+  },
+  {
+    "id": "udayana-s2-q37",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Structure (Word Form)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Stars in our universe [[A|vary]] in [[B|temperature]], color, [[C|bright]], size, and [[D|mass]].",
+    "options": {
+      "A": "vary",
+      "B": "temperature",
+      "C": "bright",
+      "D": "mass"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Parallel Structure dalam daftar benda setelah 'vary in': semua item harus berkelas kata Noun ('temperature, color, brightness, size, and mass').",
+      "correctReason": "Bagian [C] 'bright' (Adjective) melanggar kesetaraan daftar kata benda; harus diubah menjadi Noun 'brightness'.",
+      "whyWrong": {
+        "A": "[A] 'vary' sudah benar sebagai kata kerja jamak untuk subjek jamak 'Stars'.",
+        "B": "[B] 'temperature' sudah benar sebagai Noun pertama dalam daftar.",
+        "D": "[D] 'mass' sudah benar sebagai Noun terakhir dalam daftar."
+      },
+      "correction": "Stars in our universe vary in temperature, color, brightness, size, and mass."
+    }
+  },
+  {
+    "id": "udayana-s2-q38",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Double Comparative",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "Ice is less [[A|denser]] than the [[B|liquid]] [[C|from which]] it is [[D|formed]].",
+    "options": {
+      "A": "denser",
+      "B": "liquid",
+      "C": "from which",
+      "D": "formed"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Larangan Double Comparative: kata 'less' sudah menandai perbandingan lebih sedikit, sehingga wajib diikuti bentuk dasar Adjective ('dense'), bukan bentuk comparative ('denser').",
+      "correctReason": "Bagian [A] 'denser' bersama 'less' menciptakan double comparative; seharusnya 'less dense'.",
+      "whyWrong": {
+        "B": "[B] 'liquid' sudah benar sebagai kata benda tunggal setelah 'the'.",
+        "C": "[C] 'from which' sudah benar sebagai preposition + relative pronoun untuk kalimat pasif 'is formed from'.",
+        "D": "[D] 'formed' sudah benar sebagai Verb 3 pasif setelah 'is'."
+      },
+      "correction": "Ice is less dense than the liquid from which it is formed."
+    }
+  },
+  {
+    "id": "udayana-s2-q39",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction / Wrong Word (regardless vs. regarding)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "The 1983 Nobel Prize in Medicine [[A|was awarded]] to Barbara McClintock for [[B|her]] experiments with maize and her [[C|discoveries]] [[D|regardless]] the nature of DNA.",
+    "options": {
+      "A": "was awarded",
+      "B": "her",
+      "C": "discoveries",
+      "D": "regardless"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Diction: 'regardless (of)' berarti 'tanpa memperhatikan/terlepas dari', sedangkan 'regarding' adalah preposisi yang berarti 'mengenai/tentang'.",
+      "correctReason": "Bagian [D] 'regardless' salah secara makna dan tidak berpreposisi 'of'; maksud kalimat adalah penemuan 'mengenai' sifat DNA → 'regarding'.",
+      "whyWrong": {
+        "A": "[A] 'was awarded' sudah benar sebagai pasif lampau untuk tahun '1983'.",
+        "B": "[B] 'her' sudah benar sebagai possessive adjective sebelum 'experiments'.",
+        "C": "[C] 'discoveries' sudah benar sebagai Noun jamak setelah 'her'."
+      },
+      "correction": "The 1983 Nobel Prize in Medicine was awarded to Barbara McClintock for her experiments with maize and her discoveries regarding the nature of DNA."
+    }
+  },
+  {
+    "id": "udayana-s2-q40",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Wrong Preposition (In vs. From ... to)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/toefl_answer_key (1).html",
+    "prompt": "[[A|In]] 1866 to 1883, the bison population in North America [[B|was reduced]] from an [[C|estimated]] 13 million to a [[D|few]] hundred.",
+    "options": {
+      "A": "In",
+      "B": "was reduced",
+      "C": "estimated",
+      "D": "few"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Pasangan preposisi rentang waktu '[tahun awal] to [tahun akhir]' wajib memakai 'From ... to ...', bukan 'In ... to ...'.",
+      "correctReason": "Bagian [A] 'In' salah karena kalimat memakai penutup rentang 'to 1883'; seharusnya 'From' ('From 1866 to 1883').",
+      "whyWrong": {
+        "B": "[B] 'was reduced' sudah benar sebagai pasif lampau untuk subjek tunggal 'the bison population'.",
+        "C": "[C] 'estimated' sudah benar sebagai Past Participle (Adjective) yang menerangkan jumlah 13 million.",
+        "D": "[D] 'few' sudah benar dalam frasa 'a few hundred' untuk jumlah ratusan yang dapat dihitung."
+      },
+      "correction": "From 1866 to 1883, the bison population in North America was reduced from an estimated 13 million to a few hundred."
+    }
+  }
+]

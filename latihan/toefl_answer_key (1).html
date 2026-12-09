@@ -1,0 +1,520 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);color:var(--color-text-primary)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem;border-bottom:0.5px solid var(--color-border-tertiary);padding-bottom:12px}
+.tab{padding:6px 14px;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);font-size:13px;cursor:pointer;background:var(--color-background-secondary);color:var(--color-text-secondary);transition:all 0.15s}
+.tab.active{background:#7F77DD;color:#fff;border-color:#7F77DD}
+.section{display:none}
+.section.active{display:block}
+.trick-box{background:#E6F1FB;border-left:3px solid #378ADD;border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;padding:10px 14px;margin-bottom:1rem;font-size:13px;color:#0C447C}
+.trick-box strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:0.05em;color:#185FA5;margin-bottom:4px}
+.q-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:12px 16px;margin-bottom:10px;background:var(--color-background-primary)}
+.q-num{font-size:12px;font-weight:500;color:var(--color-text-secondary);margin-bottom:4px}
+.q-text{font-size:14px;margin-bottom:8px;line-height:1.5}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:8px}
+.opt{font-size:13px;padding:4px 8px;border-radius:4px;color:var(--color-text-secondary)}
+.opt.correct{background:#EAF3DE;color:#3B6D11;font-weight:500;border:0.5px solid #97C459}
+.why{font-size:12px;color:var(--color-text-secondary);border-top:0.5px solid var(--color-border-tertiary);padding-top:6px;line-height:1.5}
+.why em{color:#185FA5;font-style:normal;font-weight:500}
+.section-title{font-size:16px;font-weight:500;margin-bottom:4px}
+.section-sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:1rem}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:#EEEDFE;color:#3C3489;font-weight:500;margin-left:6px}
+.err-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:12px 16px;margin-bottom:10px;background:var(--color-background-primary)}
+.err-wrong{background:#FCEBEB;color:#791F1F;padding:2px 6px;border-radius:3px;font-family:var(--font-mono);font-size:13px;text-decoration:line-through}
+.err-right{background:#EAF3DE;color:#27500A;padding:2px 6px;border-radius:3px;font-family:var(--font-mono);font-size:13px}
+.arrow{color:var(--color-text-secondary);margin:0 4px}
+.rc-card{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:12px 16px;margin-bottom:10px;background:var(--color-background-primary)}
+.passage-title{font-size:13px;font-weight:500;color:#185FA5;background:#E6F1FB;padding:6px 10px;border-radius:var(--border-radius-md);margin-bottom:10px;display:inline-block}
+</style>
+
+<h2 class="sr-only">Kunci Jawaban dan Trik TOEFL - UPT Bahasa Udayana</h2>
+
+<div style="padding:1rem 0">
+<p style="font-size:15px;font-weight:500;margin-bottom:4px">Kunci Jawaban & Trik <span class="badge">UPT Bahasa Udayana</span></p>
+<p style="font-size:13px;color:var(--color-text-secondary);margin-bottom:1.2rem">Pilih seksi di bawah untuk melihat jawaban dan cara menjawabnya</p>
+
+<div class="tabs">
+  <button class="tab active" onclick="show('s1')">📝 Structure (Q1–15)</button>
+  <button class="tab" onclick="show('s2')">✏️ Written Expression (Q16–40)</button>
+  <button class="tab" onclick="show('s3')">📖 Reading Comp. (Q1–50)</button>
+</div>
+
+<div id="s1" class="section active">
+  <p class="section-title">Section 1 — Incomplete Sentences</p>
+  <p class="section-sub">Pilih kata/frasa yang paling tepat untuk melengkapi kalimat</p>
+
+  <div class="trick-box">
+    <strong>🔑 Trik Umum Section 1</strong>
+    1. Cari <em>clue kata kerja modal</em> (can/cannot/will) → gunakan base verb<br>
+    2. Jika ada koma di sekitar blank → kemungkinan <em>appositive</em> (frasa benda)<br>
+    3. "one that/who ___" → butuh <em>relative clause</em> (that + S + V)<br>
+    4. "play a role in ___" → butuh <em>gerund (-ing)</em><br>
+    5. Indirect question: "determine the speed at which ___" → <em>S + V</em> (bukan V + S)<br>
+    6. "To be ___" di awal kalimat = <em>infinitive of purpose</em>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 1</div>
+    <div class="q-text">The early railroads were _____ the existing arteries of transportation: roads, turnpikes, and canals and other waterways.</div>
+    <div class="opts">
+      <div class="opt">(A) those short lines connected</div>
+      <div class="opt correct">✓ (B) short lines that connected</div>
+      <div class="opt">(C) connected by short lines</div>
+      <div class="opt">(D) short connecting lines</div>
+    </div>
+    <div class="why">Trik: Setelah "were" dibutuhkan <em>predicate nominative</em>. "Short lines that connected the existing arteries" = relative clause yang menjelaskan "lines". (A) redundan pronoun, (C) passive tapi tak logis, (D) tidak ada kata kerja.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 2</div>
+    <div class="q-text">_____ as a masterpiece, a work of art must transcend the ideals of the period in which it was created.</div>
+    <div class="opts">
+      <div class="opt">(A) Ranks</div>
+      <div class="opt">(B) The ranking</div>
+      <div class="opt correct">✓ (C) To be ranked</div>
+      <div class="opt">(D) For being ranked</div>
+    </div>
+    <div class="why">Trik: Blank di awal kalimat + "must" di tengah → <em>infinitive of purpose</em>. "To be ranked as a masterpiece" = agar diakui sebagai mahakarya, (karya seni) harus...</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 3</div>
+    <div class="q-text">Jackie Robinson, _____ to play baseball in the major leagues, joined the Brooklyn Dodgers in 1947.</div>
+    <div class="opts">
+      <div class="opt">(A) the African American who first</div>
+      <div class="opt correct">✓ (B) the first African American</div>
+      <div class="opt">(C) was the first African American</div>
+      <div class="opt">(D) the first and an African American who</div>
+    </div>
+    <div class="why">Trik: Ada koma sebelum dan sesudah blank → <em>appositive</em>. Blank = frasa benda. "(B) the first African American [to play baseball]" melengkapi appositive. (C) salah karena ada dua verb (was + joined).</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 4</div>
+    <div class="q-text">Simple photographic lenses cannot _____ sharp, undistorted images over a wide field.</div>
+    <div class="opts">
+      <div class="opt">(A) to form</div>
+      <div class="opt">(B) are formed</div>
+      <div class="opt">(C) forming</div>
+      <div class="opt correct">✓ (D) form</div>
+    </div>
+    <div class="why">Trik: Setelah <em>modal verb</em> (cannot) → selalu gunakan <em>base verb</em>. "Cannot form" = benar. (A) to form salah setelah modal, (C) forming salah setelah modal.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 5</div>
+    <div class="q-text">Of all the factors affecting agricultural yields, weather is the one _____ the most.</div>
+    <div class="opts">
+      <div class="opt">(A) it influences farmers</div>
+      <div class="opt correct">✓ (B) that influences farmers</div>
+      <div class="opt">(C) farmers that it influences</div>
+      <div class="opt">(D) why farmers influence it</div>
+    </div>
+    <div class="why">Trik: "the one ___" membutuhkan <em>relative clause</em> → "that + V". "The one that influences farmers the most." (A) redundan pronoun "it", (D) "why" dipakai untuk reason, bukan untuk memodifikasi noun.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 6</div>
+    <div class="q-text">Beverly Sills, _____ assumed directorship of the New York City Opera in 1979.</div>
+    <div class="opts">
+      <div class="opt">(A) be a star soprano</div>
+      <div class="opt">(B) was a star soprano</div>
+      <div class="opt">(C) a star soprano and</div>
+      <div class="opt correct">✓ (D) a star soprano</div>
+    </div>
+    <div class="why">Trik: Koma sebelum dan sesudah blank → <em>appositive</em>. "Beverly Sills, a star soprano, assumed..." Jika ada "was" menjadi dua verb. (C) "and" merusak struktur kalimat.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 7</div>
+    <div class="q-text">_____ of tissues is known as histology.</div>
+    <div class="opts">
+      <div class="opt">(A) Studying scientific</div>
+      <div class="opt correct">✓ (B) The scientific study</div>
+      <div class="opt">(C) To study scientifically</div>
+      <div class="opt">(D) That is scientific studying</div>
+    </div>
+    <div class="why">Trik: Blank = <em>subject kalimat</em>. Dibutuhkan noun phrase. "The scientific study of tissues is known as histology." (A) urutan adjective salah (adj harus sebelum noun), (C) infinitive tidak cocok sebagai subject statis.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 8</div>
+    <div class="q-text">With the exception of mercury, _____ at standard temperature and pressure.</div>
+    <div class="opts">
+      <div class="opt correct">✓ (A) the metallic elements are solid</div>
+      <div class="opt">(B) which is a solid metallic element</div>
+      <div class="opt">(C) metallic elements being solid</div>
+      <div class="opt">(D) since the metallic elements are solid</div>
+    </div>
+    <div class="why">Trik: Kalimat butuh <em>independent clause</em> (S + V lengkap). (A) punya subject + verb = benar. (B) "which" → dependent clause, (D) "since" membuat dependent clause.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 9</div>
+    <div class="q-text">Dehydration is _____ that a land animal faces.</div>
+    <div class="opts">
+      <div class="opt">(A) the often greatest hazard</div>
+      <div class="opt">(B) the greatest often hazard</div>
+      <div class="opt correct">✓ (C) often the greatest hazard</div>
+      <div class="opt">(D) often the hazard greatest</div>
+    </div>
+    <div class="why">Trik: Urutan kata yang benar → <em>adverb + article + adjective + noun</em>. "often the greatest hazard" = often (adv) + the (art) + greatest (adj) + hazard (noun). Adjective superlative harus langsung sebelum noun.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 10</div>
+    <div class="q-text">By tracking the eye of a hurricane, forecasters can determine the speed at which _____.</div>
+    <div class="opts">
+      <div class="opt">(A) is a storm moving</div>
+      <div class="opt correct">✓ (B) a storm is moving</div>
+      <div class="opt">(C) is moving a storm</div>
+      <div class="opt">(D) a moving storm</div>
+    </div>
+    <div class="why">Trik: Setelah "at which" = <em>indirect question</em> → urutan: S + V (bukan V + S). "at which a storm is moving." (A) & (C) urutan terbalik (question word order), (D) tidak ada verb.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 11</div>
+    <div class="q-text">The publication of Adventures of Huckleberry Finn helped make Mark Twain one of America's …….. literary figures.</div>
+    <div class="opts">
+      <div class="opt">(A) most famous</div>
+      <div class="opt correct">✓ (B) the most famous</div>
+      <div class="opt">(C) are most famous</div>
+      <div class="opt">(D) and most famous</div>
+    </div>
+    <div class="why">Trik: "one of ___" selalu diikuti <em>the + superlative + plural noun</em>. "One of the most famous literary figures." Tanpa "the" superlative tidak gramatikal dalam struktur ini.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 12</div>
+    <div class="q-text">Technology will play a key role in _____ future lifestyles.</div>
+    <div class="opts">
+      <div class="opt">(A) to shape</div>
+      <div class="opt correct">✓ (B) shaping</div>
+      <div class="opt">(C) shape of</div>
+      <div class="opt">(D) Shaped</div>
+    </div>
+    <div class="why">Trik: "play a role <em>in</em>" → setelah preposisi "in" gunakan <em>gerund (-ing)</em>. "Play a role in shaping future lifestyles."</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 13</div>
+    <div class="q-text">During the flood of 1927, the Red Cross, _____ out of emergency headquarters in Mississippi, set up temporary shelters for the homeless.</div>
+    <div class="opts">
+      <div class="opt">(A) operates</div>
+      <div class="opt">(B) is operating</div>
+      <div class="opt">(C) has operated</div>
+      <div class="opt correct">✓ (D) operating</div>
+    </div>
+    <div class="why">Trik: Ada koma sebelum dan sesudah blank → <em>participial phrase</em>. "The Red Cross, operating out of emergency headquarters, set up..." Present participle (-ing) menjelaskan subject tanpa menjadi verb utama.</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 14</div>
+    <div class="q-text">In bacteria and in other organisms, _____ is DNA that provides the genetic information.</div>
+    <div class="opts">
+      <div class="opt">(A) both</div>
+      <div class="opt">(B) which</div>
+      <div class="opt">(C) and</div>
+      <div class="opt correct">✓ (D) it</div>
+    </div>
+    <div class="why">Trik: Ini struktur <em>cleft sentence</em> → "It is [X] that..." = yang menyediakan informasi genetik adalah DNA. "It is DNA that provides..." (B) "which" membuat dependent clause tanpa subject untuk kata kerja "provides".</div>
+  </div>
+
+  <div class="q-card">
+    <div class="q-num">Soal 15</div>
+    <div class="q-text">The computer has dramatically affected _____ many products are designed.</div>
+    <div class="opts">
+      <div class="opt">(A) is the way</div>
+      <div class="opt">(B) that the way</div>
+      <div class="opt">(C) which way do</div>
+      <div class="opt correct">✓ (D) the way</div>
+    </div>
+    <div class="why">Trik: "affect the way + S + V" adalah struktur baku. "Affected the way many products are designed." (A) & (C) mengubah urutan menjadi question, (B) "that the way" tidak gramatikal.</div>
+  </div>
+</div>
+
+<div id="s2" class="section">
+  <p class="section-title">Section 2 — Written Expression (Error Identification)</p>
+  <p class="section-sub">Temukan satu kata/frasa yang salah (A/B/C/D) dan harus diganti</p>
+
+  <div class="trick-box">
+    <strong>🔑 Trik Umum Section 2 — 8 Jenis Kesalahan Terbanyak</strong>
+    1. <em>Parallel structure</em>: verbs dalam satu list harus sama bentuknya (V-ing, V, to V)<br>
+    2. <em>Subject-verb agreement</em>: plural subject → plural verb<br>
+    3. <em>Pronoun agreement</em>: singular noun → it/his/her, bukan they/their<br>
+    4. <em>Word form</em>: adjective vs adverb vs noun vs verb<br>
+    5. <em>Comparison</em>: "less + adjective" bukan "less + comparative"<br>
+    6. <em>Article</em>: "the first" bukan "a first" untuk urutan/superlative<br>
+    7. <em>Redundant subject</em>: "John he composed" → pilih salah satu<br>
+    8. <em>Wrong word</em>: listened→heard, done→made, regardless→regarding
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 16 — <span style="color:#185FA5">Redundant Subject</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">John Rosamond Johnson <u>he composed</u>[A] numerous <u>songs</u>[B], <u>including</u>[C] Lift Every Voice and Sing, <u>for which</u>[D] his brother wrote the words.</div>
+    <div>Jawaban: <span class="err-wrong">he composed</span> <span class="arrow">→</span> <span class="err-right">composed</span></div>
+    <div class="why" style="margin-top:8px">Trik: Kalimat sudah punya subject "John Rosamond Johnson". Menambah "he" = <em>redundant subject pronoun</em> → hapus "he".</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 17 — <span style="color:#185FA5">Wrong Word</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Nylon, a synthetic material <u>done</u>[A] from a <u>combination</u>[B] of water, air, and a by-product <u>of coal</u>[C], was first <u>introduced</u>[D] in 1938.</div>
+    <div>Jawaban: <span class="err-wrong">done</span> <span class="arrow">→</span> <span class="err-right">made</span></div>
+    <div class="why" style="margin-top:8px">Trik: "made from" adalah kolokasi yang benar untuk bahan/material. "Done from" tidak gramatikal dalam konteks ini.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 18 — <span style="color:#185FA5">Parallel Structure</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Ornithology is one of the <u>major</u>[A] scientific <u>fields</u>[B] in which amateurs <u>play</u>[C] a role in accumulating, researching, and <u>publish</u>[D] data.</div>
+    <div>Jawaban: <span class="err-wrong">publish</span> <span class="arrow">→</span> <span class="err-right">publishing</span></div>
+    <div class="why" style="margin-top:8px">Trik: Cek <em>parallel structure</em> dalam list → "accumulating, researching, and <em>publishing</em>" harus semua berakhiran -ing.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 19 — <span style="color:#185FA5">Word Form (noun → verb)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Animation is a <u>technique</u>[A] for <u>creativity</u>[B] the illusion of life in inanimate <u>things</u>[C].</div>
+    <div>Jawaban: <span class="err-wrong">creativity</span> <span class="arrow">→</span> <span class="err-right">creating</span></div>
+    <div class="why" style="margin-top:8px">Trik: "for + ___" = preposisi → butuh <em>gerund (verb-ing)</em>, bukan noun. "for creating" = menciptakan ilusi.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 20 — <span style="color:#185FA5">Verb Form</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">The nonviolent protest advocated <u>by</u>[A] Dr. Martin Luther King, Jr., <u>proving</u>[B] highly effective in an age of <u>expanding</u>[C] television news <u>coverage</u>[D].</div>
+    <div>Jawaban: <span class="err-wrong">proving</span> <span class="arrow">→</span> <span class="err-right">proved</span></div>
+    <div class="why" style="margin-top:8px">Trik: Kalimat tidak punya verb utama. "The protest proved highly effective" butuh <em>simple past</em> sebagai main verb, bukan present participle.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 21 — <span style="color:#185FA5">Noun Phrase Order</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Most of the <u>damage property</u>[A] attributed <u>to</u>[B] the San Francisco earthquake <u>of</u>[C] 1906 resulted from the fire <u>that followed</u>[D].</div>
+    <div>Jawaban: <span class="err-wrong">damage property</span> <span class="arrow">→</span> <span class="err-right">damaged property</span></div>
+    <div class="why" style="margin-top:8px">Trik: "damage" = verb/noun, perlu past participle sebagai <em>adjective</em> → "damaged property" (properti yang rusak). Atau bisa juga "property damage" (urutan terbalik).</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 22 — <span style="color:#185FA5">Pronoun Agreement</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">James Baldwin's plays and stories, <u>which are</u>[A] to <u>some degree</u>[B] autobiographical, established <u>them</u>[C] as a <u>leading</u>[D] figure in the civil rights movement.</div>
+    <div>Jawaban: <span class="err-wrong">them</span> <span class="arrow">→</span> <span class="err-right">him</span></div>
+    <div class="why" style="margin-top:8px">Trik: "James Baldwin" = singular person → pronoun harus <em>him</em> (bukan them). "Them" mengacu benda/orang jamak, padahal subjectnya satu orang.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 23 — <span style="color:#185FA5">Wrong Word (colocation)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Thunder can be <u>listened</u>[A] from a <u>maximum</u>[B] distance of about ten miles <u>except</u>[C] under <u>unusual</u>[D] atmospheric conditions.</div>
+    <div>Jawaban: <span class="err-wrong">listened</span> <span class="arrow">→</span> <span class="err-right">heard</span></div>
+    <div class="why" style="margin-top:8px">Trik: "Listen" = active (kita mendengarkan dengan sengaja). "Hear" = passive/involuntary (terdengar). Thunder "terdengar" → <em>heard</em>. "Be heard from a distance" = kolokasi yang benar.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 24 — <span style="color:#185FA5">Noun Plural</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px"><u>Twenty to thirty year</u>[A] after a mature forest is <u>cleared away</u>[B], a <u>nearly</u>[C] impenetrable thicket of trees and shrubs <u>develops</u>[D].</div>
+    <div>Jawaban: <span class="err-wrong">Twenty to thirty year</span> <span class="arrow">→</span> <span class="err-right">Twenty to thirty years</span></div>
+    <div class="why" style="margin-top:8px">Trik: Angka jamak (20-30) → noun harus <em>plural</em>. "Twenty to thirty <em>years</em>" (bukan year).</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 25 — <span style="color:#185FA5">Missing Article</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">The <u>first</u>[A] national park <u>in world</u>[B], Yellowstone National Park, <u>was established</u>[C] <u>in 1872</u>[D].</div>
+    <div>Jawaban: <span class="err-wrong">in world</span> <span class="arrow">→</span> <span class="err-right">in the world</span></div>
+    <div class="why" style="margin-top:8px">Trik: "World" dalam konteks superlative/unik selalu butuh article <em>"the"</em>. "In the world" = di dunia (bukan "in world").</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 26 — <span style="color:#185FA5">Pronoun Agreement</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px"><u>Because</u>[A] it does not have a <u>blood supply</u>[B], the cornea takes <u>their</u>[C] oxygen <u>directly</u>[D] from the air.</div>
+    <div>Jawaban: <span class="err-wrong">their</span> <span class="arrow">→</span> <span class="err-right">its</span></div>
+    <div class="why" style="margin-top:8px">Trik: "The cornea" = singular noun → pronoun harus <em>its</em> (bukan their). "Their" untuk plural. Selalu cek antecedent pronoun.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 27 — <span style="color:#185FA5">Subject-Verb Agreement</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px"><u>Magnificent</u>[A] mountains and <u>coastal</u>[B] scenery <u>is</u>[C] British Columbia's <u>chief</u>[D] tourist attractions.</div>
+    <div>Jawaban: <span class="err-wrong">is</span> <span class="arrow">→</span> <span class="err-right">are</span></div>
+    <div class="why" style="margin-top:8px">Trik: "Mountains and scenery" = compound subject (A and B) → selalu <em>plural verb</em>. "Mountains and scenery <em>are</em>..."</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 28 — <span style="color:#185FA5">Word Form (adverb → adjective)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Scientists <u>at</u>[A] universities are <u>often</u>[B] more <u>involved</u>[C] in theoretical research than in <u>practically</u>[D] research.</div>
+    <div>Jawaban: <span class="err-wrong">practically</span> <span class="arrow">→</span> <span class="err-right">practical</span></div>
+    <div class="why" style="margin-top:8px">Trik: "___ research" = blank memodifikasi noun "research" → butuh <em>adjective</em>, bukan adverb. "Practically" = adverb, "practical" = adjective yang benar.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 29 — <span style="color:#185FA5">Article dengan Superlative/Ordinal</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">On December 7, 1787, Delaware <u>became</u>[A] <u>a first</u>[B] state <u>to ratify</u>[C] the United States <u>Constitution</u>[D].</div>
+    <div>Jawaban: <span class="err-wrong">a first</span> <span class="arrow">→</span> <span class="err-right">the first</span></div>
+    <div class="why" style="margin-top:8px">Trik: Ordinal number (first, second...) dalam konteks unik selalu gunakan <em>"the"</em>. "The first state" = satunya yang pertama. "A first" salah karena "a" = one of many.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 30 — <span style="color:#185FA5">Conjunction (that vs what)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px"><u>Nutritionists</u>[A] believe <u>what</u>[B] diet affects <u>how</u>[C] one feels <u>physically</u>[D] and emotionally.</div>
+    <div>Jawaban: <span class="err-wrong">what</span> <span class="arrow">→</span> <span class="err-right">that</span></div>
+    <div class="why" style="margin-top:8px">Trik: "Believe ___" = butuh conjunction <em>"that"</em> untuk memperkenalkan noun clause. "What" dipakai jika tidak ada subject (believe what diet = salah karena "diet" sudah ada).</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 31 — <span style="color:#185FA5">Pronoun Form (reflexive)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Mealii Kalama, creator of <u>over</u>[A] 400 Hawaiian quilts, was granted a National Heritage Fellowship in 1985 for <u>herself</u>[C] contributions to folk art.</div>
+    <div>Jawaban: <span class="err-wrong">herself</span> <span class="arrow">→</span> <span class="err-right">her</span></div>
+    <div class="why" style="margin-top:8px">Trik: "For ___ contributions" = possessive pronoun, bukan reflexive. "Her contributions" = kontribusinya. "Herself" = reflexive (dirinya sendiri) tidak tepat di sini.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 32 — <span style="color:#185FA5">Word Form (verb → noun)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">A jetty serves to define and deepen a channel, improve <u>navigate</u>[C], or protect a harbor.</div>
+    <div>Jawaban: <span class="err-wrong">navigate</span> <span class="arrow">→</span> <span class="err-right">navigation</span></div>
+    <div class="why" style="margin-top:8px">Trik: <em>Parallel structure</em> → "define and deepen [noun], improve [noun], protect [noun]". "A channel" dan "a harbor" = nouns, jadi blank juga harus noun: <em>navigation</em>.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 33 — <span style="color:#185FA5">Relative Pronoun (which → whose)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Minoru Yamasaki achieved a reputation as an architect <u>which</u>[A] works departed from the austerity frequently associated with architecture after WWII.</div>
+    <div>Jawaban: <span class="err-wrong">which</span> <span class="arrow">→</span> <span class="err-right">whose</span></div>
+    <div class="why" style="margin-top:8px">Trik: "an architect ___ works" = butuh possessive relative pronoun → <em>whose</em>. "Whose works" = karya-karyanya. "Which" tidak bisa menunjukkan kepemilikan.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 34 — <span style="color:#185FA5">Wrong Preposition</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Chemical research provides information that is useful <u>when</u>[B] the textile industry in the development of new fabrics.</div>
+    <div>Jawaban: <span class="err-wrong">when</span> <span class="arrow">→</span> <span class="err-right">to</span></div>
+    <div class="why" style="margin-top:8px">Trik: "useful <em>to</em> the textile industry" = berguna bagi industri tekstil. "When" tidak logis di sini. "Useful to" = kolokasi yang benar.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 35 — <span style="color:#185FA5">Noun Plural setelah "one of"</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Because of its vast tracts of virtually uninhabited northern forest, Canada has one of the lowest population <u>density</u>[D] in the world.</div>
+    <div>Jawaban: <span class="err-wrong">density</span> <span class="arrow">→</span> <span class="err-right">densities</span></div>
+    <div class="why" style="margin-top:8px">Trik: "One of the + [superlative] + [PLURAL NOUN]" → selalu plural. "One of the lowest population <em>densities</em>." Bukan density.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 36 — <span style="color:#185FA5">Word Form (adjective → verb)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Bromyrite crystals have a diamond-like luster and are usually colorless, but they <u>dark</u>[C] to brown when exposed to light.</div>
+    <div>Jawaban: <span class="err-wrong">dark</span> <span class="arrow">→</span> <span class="err-right">darken</span></div>
+    <div class="why" style="margin-top:8px">Trik: "They ___ to brown" butuh <em>verb</em>, bukan adjective. "Dark" = adjective. "Darken" = verb (menjadi gelap). Pola: adjective + -en = verb (dark→darken, bright→brighten).</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 37 — <span style="color:#185FA5">Word Form (adjective → noun)</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Stars in our universe vary in temperature, color, <u>bright</u>[C], size, and mass.</div>
+    <div>Jawaban: <span class="err-wrong">bright</span> <span class="arrow">→</span> <span class="err-right">brightness</span></div>
+    <div class="why" style="margin-top:8px">Trik: <em>Parallel structure</em> dalam list → temperature, color, <em>brightness</em>, size, mass = semua nouns. "Bright" = adjective, harus diubah ke noun: <em>brightness</em>.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 38 — <span style="color:#185FA5">Double Comparative</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">Ice is less <u>denser</u>[A] than the liquid from which it is formed.</div>
+    <div>Jawaban: <span class="err-wrong">denser</span> <span class="arrow">→</span> <span class="err-right">dense</span></div>
+    <div class="why" style="margin-top:8px">Trik: "Less" sudah merupakan comparative → gunakan <em>adjective dasar</em>, bukan comparative. "Less dense" (benar). "Less denser" = double comparative = SALAH. Sama seperti "more bigger" yang salah.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 39 — <span style="color:#185FA5">Wrong Word</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px">The 1983 Nobel Prize in Medicine was awarded to Barbara McClintock for her experiments with maize and her discoveries <u>regardless</u>[D] the nature of DNA.</div>
+    <div>Jawaban: <span class="err-wrong">regardless</span> <span class="arrow">→</span> <span class="err-right">regarding</span></div>
+    <div class="why" style="margin-top:8px">Trik: "Regardless" = terlepas dari (tanpa memperhatikan). "Regarding" = mengenai/tentang. Konteksnya: penemuan <em>mengenai</em> sifat DNA → <em>regarding</em>.</div>
+  </div>
+
+  <div class="err-card">
+    <div class="q-num">Soal 40 — <span style="color:#185FA5">Wrong Preposition</span></div>
+    <div class="q-text" style="font-size:13px;margin:4px 0 8px"><u>In</u>[A] 1866 to 1883, the bison population in North America was reduced from an estimated 13 million to a few hundred.</div>
+    <div>Jawaban: <span class="err-wrong">In</span> <span class="arrow">→</span> <span class="err-right">From</span></div>
+    <div class="why" style="margin-top:8px">Trik: Kalimat punya pola "[tahun] to [tahun]" → preposisi yang benar adalah <em>"From"</em>. "From 1866 to 1883" = dari tahun... hingga tahun... "In" tidak cocok dengan pola "to".</div>
+  </div>
+</div>
+
+<div id="s3" class="section">
+  <p class="section-title">Section 3 — Reading Comprehension</p>
+  <p class="section-sub">5 Passage dengan total 50 soal</p>
+
+  <div class="trick-box">
+    <strong>🔑 Trik Umum Reading Comprehension</strong>
+    1. <em>Main topic/idea</em>: jawaban sering ada di kalimat pertama/terakhir tiap paragraf<br>
+    2. <em>Vocabulary in context</em>: cari sinonim di kalimat sekitarnya, jangan tebak makna umum<br>
+    3. <em>Inference</em>: tidak disebutkan langsung, tapi bisa disimpulkan dari passage<br>
+    4. <em>NOT/EXCEPT questions</em>: cari jawaban yang TIDAK ada di passage<br>
+    5. <em>Reference/pronoun</em>: "it/they/this" → cari antecedent terdekat di kalimat sebelumnya<br>
+    6. Jawaban yang terlalu ekstrem (always/never/only) biasanya salah
+  </div>
+
+  <div class="passage-title">📚 Passage 1: Architecture & Technology (Q1–12)</div>
+
+  <div class="rc-card">
+    <div style="display:grid;gap:6px">
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px"><span style="color:var(--color-text-secondary)">Q1. Main topic</span><span class="opt correct" style="padding:2px 10px">✓ (C) The mutual impact of architecture and technology</span></div>
+      <div class="why">Passage membahas hubungan timbal-balik antara arsitektur dan teknologi sepanjang sejarah.</div>
+    </div>
+  </div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q2. "obsolete" = </span><span class="opt correct" style="padding:2px 10px">✓ (D) antiquated</span></div><div class="why">Obsolete = no longer in use = antiquated (kuno/usang). "Outdated" atau "outmoded" adalah sinonim.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q3. "brick" di line 5 sebagai contoh</span><span class="opt correct" style="padding:2px 10px">✓ (A) Old techniques remain practical</span></div><div class="why">Batu bata disebutkan meski ada teknologi baru → teknik lama tetap berguna.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q4. Pragmatic requirements of buildings</span><span class="opt correct" style="padding:2px 10px">✓ (B) Hold constant over time</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q5. Material compacting</span><span class="opt correct" style="padding:2px 10px">✓ (B) Downward pressure dispersed by semicircular roofs</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q6. "withstand" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) endure</span></div><div class="why">Withstand = tahan/bertahan = endure.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q7. Purpose of paragraph 3</span><span class="opt correct" style="padding:2px 10px">✓ (C) Skyscrapers must be appealing and convenient</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q8. "marvels" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) miracle</span></div><div class="why">Marvels = keajaiban = miracles/wonders.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q9. Important requirement of building materials</span><span class="opt correct" style="padding:2px 10px">✓ (B) They should be locally produced</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q10. "fostered" = </span><span class="opt correct" style="padding:2px 10px">✓ (C) encouraged</span></div><div class="why">Fostered = mendorong/mendukung = encouraged.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q11. Architecture and engineering</span><span class="opt correct" style="padding:2px 10px">✓ (B) Go hand in hand to promote art and science</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q12. "inform" = </span><span class="opt correct" style="padding:2px 10px">✓ (D) contribute to</span></div><div class="why">Inform (in this context) = shape/contribute to = berkontribusi pada.</div></div>
+
+  <div class="passage-title" style="margin-top:1rem">📚 Passage 2: California Gold Rush (Q13–21)</div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q13. "contracted" = </span><span class="opt correct" style="padding:2px 10px">✓ (B) employed</span></div><div class="why">Contracted = dipekerjakan/dikontrak = employed.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q14. Siapa yang menyebarkan berita gold?</span><span class="opt correct" style="padding:2px 10px">✓ (C) A merchant (Samuel Brannan)</span></div><div class="why">Brannan = storekeeper/merchant yang menyebarkan berita ke Sacramento Valley.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q15. "vicinity" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) proximity</span></div><div class="why">Vicinity = area sekitar = proximity (kedekatan/sekitarnya).</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q16. Purpose of paragraph 2</span><span class="opt correct" style="padding:2px 10px">✓ (B) Significance of population resettlement</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q17. "scores" = </span><span class="opt correct" style="padding:2px 10px">✓ (C) a great many</span></div><div class="why">Scores = puluhan, sangat banyak = a great many.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q18. California gold had variety of...</span><span class="opt correct" style="padding:2px 10px">✓ (D) Political and economic ramifications</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q19. "prospectors" = </span><span class="opt correct" style="padding:2px 10px">✓ (C) miners</span></div><div class="why">Prospectors = penambang/pencari emas = miners.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q20. Many Forty-Niners...</span><span class="opt correct" style="padding:2px 10px">✓ (A) acquired great wealth</span></div><div class="why">Awalnya yields $300-400/day, beberapa berhasil kaya sebelum profits menurun.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q21. The California Gold Fever...</span><span class="opt correct" style="padding:2px 10px">✓ (D) Preserved a unique page in North American development</span></div></div>
+
+  <div class="passage-title" style="margin-top:1rem">📚 Passage 3: Oil Painting (Q22–31)</div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q22. Main discussion</span><span class="opt correct" style="padding:2px 10px">✓ (D) Composition and techniques for mixing oil paints</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q23. Oil paintings...</span><span class="opt correct" style="padding:2px 10px">✓ (B) Took hold in the Middle Ages</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q24. "connoisseurs" = </span><span class="opt correct" style="padding:2px 10px">✓ (B) experts</span></div><div class="why">Connoisseurs = para ahli/penggemar berpengalaman = experts.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q25. Medieval monks extracted oil...</span><span class="opt correct" style="padding:2px 10px">✓ (C) From plants</span></div><div class="why">"Organic oils" = dari tanaman/tumbuhan = from plants.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q26. "the base" = </span><span class="opt correct" style="padding:2px 10px">✓ (B) oil</span></div><div class="why">Dalam cat minyak, "base" = minyak (oil) yang digunakan sebagai medium utama.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q27. Purpose of paragraph 2</span><span class="opt correct" style="padding:2px 10px">✓ (B) The durability of oil colors</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q28. "viscosity" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) stiffness</span></div><div class="why">Viscosity = kekentalan/kekakuan = stiffness (resistansi terhadap aliran).</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q29. NOT mentioned as component</span><span class="opt correct" style="padding:2px 10px">✓ (A) accelerants</span></div><div class="why">Passage menyebut retarders, sealants, glosses — tapi TIDAK accelerants.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q30. "trademark" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) signature</span></div><div class="why">Trademark (dalam konteks ini) = ciri khas/tanda tangan = signature.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q31. Oil painting requires...</span><span class="opt correct" style="padding:2px 10px">✓ (D) Multiple layers of brushwork</span></div><div class="why">Passage menjelaskan thin paint → primer → thicker paint → varnish = multiple layers.</div></div>
+
+  <div class="passage-title" style="margin-top:1rem">📚 Passage 4: Samuel Johnson (Q32–41)</div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q32. Main discussion</span><span class="opt correct" style="padding:2px 10px">✓ (A) The life, ailments, and dictionary of Samuel Johnson</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q33. "prodigious" = </span><span class="opt correct" style="padding:2px 10px">✓ (C) immense</span></div><div class="why">Prodigious = luar biasa besar/banyak = immense.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q34. "plagued" = </span><span class="opt correct" style="padding:2px 10px">✓ (D) tormented</span></div><div class="why">Plagued = diganggu/didera (penyakit) = tormented (tersiksa).</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q35. Samuel Johnson inferred...</span><span class="opt correct" style="padding:2px 10px">✓ (A) Did not earn a college degree</span></div><div class="why">Passage: "compelled to leave the college in poverty."</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q36. Johnson's marriage...</span><span class="opt correct" style="padding:2px 10px">✓ (C) Provided him a safe haven</span></div><div class="why">"became the source of calm, support, and self-confidence in his life."</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q37. "antagonistic" = </span><span class="opt correct" style="padding:2px 10px">✓ (D) hostile</span></div><div class="why">Antagonistic = bermusuhan/melawan = hostile.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q38. Dictionary descriptions...</span><span class="opt correct" style="padding:2px 10px">✓ (B) Were not without peculiarities</span></div><div class="why">"lucid, witty, occasionally spiteful, and idiosyncratic" = punya keunikan/keanehan.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q39. "obscure" = </span><span class="opt correct" style="padding:2px 10px">✓ (C) irrelevant</span></div><div class="why">Obscure (in context) = not widely known/recognized = tidak dianggap penting/relevant oleh publik.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q40. NOT mentioned as genre Johnson's writing</span><span class="opt correct" style="padding:2px 10px">✓ (C) Quotations</span></div><div class="why">Passage: poetry, novels, essays, tragedies, travelogues, biographies, diaries, satire — tapi bukan "Quotations" sebagai genre.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q41. "slight" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) trivial</span></div><div class="why">Slight (dalam konteks "slight with regard to scholarly influence") = kecil/tidak penting = trivial.</div></div>
+
+  <div class="passage-title" style="margin-top:1rem">📚 Passage 5: Maslow's Hierarchy (Q42–50)</div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q42. Psychology of motivation attempts to...</span><span class="opt correct" style="padding:2px 10px">✓ (C) Reasons for human conduct and moving forces</span></div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q43. "plethora" = </span><span class="opt correct" style="padding:2px 10px">✓ (D) overabundance</span></div><div class="why">Plethora = sangat banyak/berlebihan = overabundance.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q44. In Maslow's hierarchy...</span><span class="opt correct" style="padding:2px 10px">✓ (B) Highest level supercedes lower levels</span></div><div class="why">"The top tier is different from all others" → growth motivation is unique/supercedes others.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q45. "these" (line 10) refers to...</span><span class="opt correct" style="padding:2px 10px">✓ (C) Oxygen, water, nutrition, and rest</span></div><div class="why">Trik reference: cari antecedent LANGSUNG sebelum kata "these" → kebutuhan fisiologis yang disebutkan.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q46. "gratification" = </span><span class="opt correct" style="padding:2px 10px">✓ (B) pleasure</span></div><div class="why">Gratification = kepuasan/kesenangan = pleasure.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q47. Second layer of needs (modern) = desire for...</span><span class="opt correct" style="padding:2px 10px">✓ (C) Job and financial security</span></div><div class="why">Layer 2 = safety/stability → modern context = job/financial security.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q48. "conglomeration" = </span><span class="opt correct" style="padding:2px 10px">✓ (A) complex</span></div><div class="why">Conglomeration = kumpulan yang kompleks = complex (collection/mixture).</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q49. NOT mentioned as factor in motivation</span><span class="opt correct" style="padding:2px 10px">✓ (D) Conformism</span></div><div class="why">Passage menyebut esteem, participation, accomplishment — bukan conformism.</div></div>
+  <div class="rc-card"><div style="font-size:13px;display:flex;justify-content:space-between;align-items:center"><span style="color:var(--color-text-secondary)">Q50. Conclusion supported by passage</span><span class="opt correct" style="padding:2px 10px">✓ (A) Genuine self-actualizers may attain self-satisfaction</span></div><div class="why">Passage: self-actualizers "seek to realize and put to use their creativity, talent, leadership" → can achieve self-satisfaction.</div></div>
+</div>
+
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>

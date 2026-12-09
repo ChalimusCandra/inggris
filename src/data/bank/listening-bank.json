@@ -1,0 +1,1590 @@
+[
+  {
+    "audioGroupId": "list-a-01",
+    "part": "A",
+    "title": "Part A #1: Apartment Rental",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Similar Sounds & Paraphrase",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Did you manage to find a place near campus for next semester?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Yes, I just signed a lease to rent a quiet apartment two blocks from the library."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "I just signed a lease to rent a quiet apartment two blocks from the library.",
+    "questions": [
+      {
+        "id": "list-a-01-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Similar Sounds & Paraphrase",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-01",
+        "evidenceQuote": "I just signed a lease to rent a quiet apartment two blocks from the library.",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "She bought a tent for a weekend camping trip.",
+          "B": "She works in the university library department.",
+          "C": "She has arranged to live in a housing unit close to campus.",
+          "D": "She is still looking for a roommate to share her room."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Aturan Emas Part A #1 & #2 (Second Speaker & Hindari Similar Sounds): Fokus pada kalimat pembicara kedua dan pilih parafrase maknanya. Hindari kata berbunyi mirip seperti 'rent' → 'tent' atau 'apartment' → 'department'.",
+          "correctReason": "(C) 'arranged to live in a housing unit close to campus' adalah parafrase tepat dari 'signed a lease to rent a quiet apartment two blocks from the library'.",
+          "whyWrong": {
+            "A": "(A) adalah jebakan Similar Sounds: kata 'tent' mirip bunyinya dengan 'rent', padahal tidak ada pembahasan berkemah.",
+            "B": "(B) adalah jebakan Similar Sounds: kata 'department' mirip bunyinya dengan 'apartment', dan 'library' hanya disebut sebagai patokan jarak.",
+            "D": "(D) tidak disebut di audio; wanita tersebut sudah menandatangani kontrak sewa."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-02",
+    "part": "A",
+    "title": "Part A #2: Chemistry Quiz Result",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Negative Expressions",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Have you checked your score on the organic chemistry midterm yet?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Yeah, I saw it this morning, and I'm not very happy with the grade I got."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man imply about his midterm grade?"
+      }
+    ],
+    "keyEvidenceText": "I'm not very happy with the grade I got.",
+    "questions": [
+      {
+        "id": "list-a-02-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Negative Expressions",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-02",
+        "evidenceQuote": "I'm not very happy with the grade I got.",
+        "prompt": "What does the man imply about his midterm grade?",
+        "options": {
+          "A": "He is disappointed with his exam result.",
+          "B": "He has not looked at his score yet.",
+          "C": "He expects the professor to raise everyone's grade.",
+          "D": "He is relieved that the midterm is finally over."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Aturan Emas Part A #3 (Negative Expressions): Pernyataan negatif pada pembicara kedua ('not very happy') sering dijawab dengan kalimat positif berlawanan kata ('disappointed' = kecewa).",
+          "correctReason": "(A) 'disappointed with his exam result' merupakan parafrase akurat dari 'not very happy with the grade I got'.",
+          "whyWrong": {
+            "B": "(B) bertentangan dengan fakta audio karena ia mengatakan 'I saw it this morning'.",
+            "C": "(C) tidak disebutkan di dalam percakapan.",
+            "D": "(D) menyatakan rasa lega, bertentangan dengan rasa tidak senang pada skornya."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-03",
+    "part": "A",
+    "title": "Part A #3: Lab Report Deadline",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Double Negative",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Do you think we can finish analyzing all these water samples before five o'clock?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Well, it's not impossible if we divide the measurements between the two of us."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "it's not impossible if we divide the measurements between the two of us.",
+    "questions": [
+      {
+        "id": "list-a-03-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Double Negative",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-03",
+        "evidenceQuote": "it's not impossible if we divide the measurements between the two of us.",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "They will definitely miss the five o'clock deadline.",
+          "B": "They can complete the analysis by working together.",
+          "C": "It is impossible to measure the samples without a partner.",
+          "D": "They should ask the instructor to extend the deadline."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Emas Part A #3 (Double Negative): Dua unsur negatif yang digabung ('not' + awalan 'im-' pada 'impossible') menghasilkan makna POSITIF ('bisa/mungkin dilakukan').",
+          "correctReason": "(B) 'can complete the analysis by working together' tepat karena 'not impossible' bermakna mungkin diselesaikan bila dibagi berdua.",
+          "whyWrong": {
+            "A": "(A) bermakna negatif, padahal 'not impossible' berarti positif (masih mungkin selesai).",
+            "C": "(C) terjebak kata 'impossible' tanpa memperhatikan kata negatif 'not' di depannya.",
+            "D": "(D) tidak dibahas dalam dialog."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-04",
+    "part": "A",
+    "title": "Part A #4: Tough Economics Exam",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Agreement Expressions",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "That macroeconomics exam was much harder than any of the practice quizzes!"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "You can say that again!"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "You can say that again!",
+    "questions": [
+      {
+        "id": "list-a-04-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Agreement Expressions",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-04",
+        "evidenceQuote": "You can say that again!",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "She wants the man to repeat his sentence louder.",
+          "B": "She strongly agrees that the exam was very difficult.",
+          "C": "She thought the practice quizzes were harder than the exam.",
+          "D": "She plans to retake the macroeconomics course next term."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Emas Part A #4 (Agreement Expressions): Ungkapan idiomatik 'You can say that again!' TIDAK bermakna menyuruh mengulang ucapan, melainkan 'Saya sangat setuju!'.",
+          "correctReason": "(B) 'strongly agrees that the exam was very difficult' adalah arti idiomatik tepat dari 'You can say that again!'.",
+          "whyWrong": {
+            "A": "(A) adalah jebakan arti harfiah ('katakan lagi'), bukan makna idiomatik persetujuan.",
+            "C": "(C) bertentangan dengan pernyataan yang disetujui wanita tersebut.",
+            "D": "(D) tidak disebutkan dalam dialog."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-05",
+    "part": "A",
+    "title": "Part A #5: Early Morning Seminar",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Negative Agreement",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "I don't really look forward to attending an eight o'clock seminar on Fridays."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Neither do I, especially when the weather gets cold."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "How does the man feel about the Friday seminar?"
+      }
+    ],
+    "keyEvidenceText": "Neither do I, especially when the weather gets cold.",
+    "questions": [
+      {
+        "id": "list-a-05-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Negative Agreement",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-05",
+        "evidenceQuote": "Neither do I, especially when the weather gets cold.",
+        "prompt": "How does the man feel about the Friday seminar?",
+        "options": {
+          "A": "He enjoys attending early classes during winter.",
+          "B": "He prefers Friday seminars over morning lectures.",
+          "C": "He also dislikes having to attend the early seminar.",
+          "D": "He cannot attend the seminar because of the weather."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Aturan Emas Part A #4 (Negative Agreement): 'Neither do I' digunakan untuk menyatakan SETUJU terhadap kalimat negatif pembicara pertama.",
+          "correctReason": "(C) 'also dislikes having to attend the early seminar' mencerminkan kesamaan pendapat negatif dengan pembicara pertama.",
+          "whyWrong": {
+            "A": "(A) bertentangan dengan pernyataan setuju pada ketidaksukaan kelas pagi.",
+            "B": "(B) tidak ada perbandingan dengan kuliah pagi lain.",
+            "D": "(D) ia tetap tidak suka, bukan menyatakan pasti absen."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-06",
+    "part": "A",
+    "title": "Part A #6: Study Group Plan",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Second Speaker Suggestion",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I'm having trouble understanding the chapter on cell division."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Why don't we go over the diagrams together after lunch in the study lounge?"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman suggest?"
+      }
+    ],
+    "keyEvidenceText": "Why don't we go over the diagrams together after lunch in the study lounge?",
+    "questions": [
+      {
+        "id": "list-a-06-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Second Speaker Suggestion",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-06",
+        "evidenceQuote": "Why don't we go over the diagrams together after lunch in the study lounge?",
+        "prompt": "What does the woman suggest?",
+        "options": {
+          "A": "Asking the professor why the chapter was assigned",
+          "B": "Reviewing the material with the man later in the afternoon",
+          "C": "Skipping lunch so they can finish reading faster",
+          "D": "Drawing new diagrams before going to the lounge"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Emas Part A #1 (Second Speaker): Pola 'Why don't we + V1?' merupakan bentuk saran (suggestion), bukan pertanyaan alasan. Fokus pada frasa kerja 'go over' (= review).",
+          "correctReason": "(B) 'Reviewing the material with the man later' memparafrasekan 'go over the diagrams together after lunch'.",
+          "whyWrong": {
+            "A": "(A) salah mengartikan 'Why don't we' sebagai pertanyaan kepada dosen.",
+            "C": "(C) bertentangan dengan audio ('after lunch', bukan melewatkan makan siang).",
+            "D": "(D) salah karena 'go over' berarti meninjau ulang, bukan menggambar ulang sebelum makan siang."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-07",
+    "part": "A",
+    "title": "Part A #7: Course Registration",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Similar Sounds Trap",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Are you planning to sign up for Professor Lee's introductory linguistics course?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I'd love to, but the registration period closed yesterday afternoon."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "I'd love to, but the registration period closed yesterday afternoon.",
+    "questions": [
+      {
+        "id": "list-a-07-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Similar Sounds Trap",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-07",
+        "evidenceQuote": "I'd love to, but the registration period closed yesterday afternoon.",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "He finds the textbook's writing style too coarse.",
+          "B": "He already enrolled in Professor Lee's class yesterday.",
+          "C": "It is too late for him to enroll in the linguistics class.",
+          "D": "Professor Lee canceled the introductory course."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Aturan Emas Part A #2 (Similar Sounds) & Kata Hubung 'but': Dengarkan bagian setelah 'but' pada pembicara kedua dan hindari pengecoh bunyi mirip ('course' vs. 'coarse', 'closed' vs. 'enrolled').",
+          "correctReason": "(C) 'too late for him to enroll' merangkum makna bahwa pendaftaran sudah ditutup kemarin sore.",
+          "whyWrong": {
+            "A": "(A) adalah jebakan Similar Sounds antara 'course' (mata kuliah) dan 'coarse' (kasar).",
+            "B": "(B) membalik makna; kemarin sore adalah waktu penutupan pendaftaran, bukan waktu ia mendaftar.",
+            "D": "(D) yang tutup adalah masa pendaftarannya, bukan mata kuliahnya dibatalkan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-08",
+    "part": "A",
+    "title": "Part A #8: Presentation Schedule Change",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Double Negative",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Do you think anyone in our seminar still doesn't know the presentation was moved to Thursday?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Hardly! Dr. Patel sent three reminder emails and announced it twice in class."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "Hardly! Dr. Patel sent three reminder emails and announced it twice in class.",
+    "questions": [
+      {
+        "id": "list-a-08-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Double Negative",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-08",
+        "evidenceQuote": "Hardly! Dr. Patel sent three reminder emails and announced it twice in class.",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "Almost everyone in the seminar is aware of the schedule change.",
+          "B": "Dr. Patel forgot to announce the new presentation date.",
+          "C": "Very few students read the reminder emails.",
+          "D": "The presentation is still scheduled for Tuesday."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Aturan Emas Part A #3 (Negative Expressions): Jawaban singkat 'Hardly!' menolak asumsi bahwa ada yang belum tahu ('hampir tidak ada yang belum tahu' = hampir semua orang sudah tahu).",
+          "correctReason": "(A) 'Almost everyone... is aware of the schedule change' tepat menangkap makna gabungan pertanyaan negatif dan respons 'Hardly!'.",
+          "whyWrong": {
+            "B": "(B) bertentangan langsung dengan fakta bahwa Dr. Patel mengirim tiga email dan mengumumkan dua kali.",
+            "C": "(C) tidak disebut; justru pengumuman berulang membuktikan mahasiswa sudah tahu.",
+            "D": "(D) jadwal dipindahkan ke hari Kamis, bukan Selasa."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-09",
+    "part": "A",
+    "title": "Part A #9: Auditorium Temperature",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Agreement Expressions",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "The air conditioning in this auditorium is way too strong today."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I'll say! I wish I had brought a heavier sweater."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "I'll say! I wish I had brought a heavier sweater.",
+    "questions": [
+      {
+        "id": "list-a-09-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Agreement Expressions",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-09",
+        "evidenceQuote": "I'll say! I wish I had brought a heavier sweater.",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "He intends to complain to the building manager.",
+          "B": "He completely agrees that the room is too cold.",
+          "C": "He wants to borrow the woman's extra sweater.",
+          "D": "He thinks the auditorium feels pleasantly cool."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Emas Part A #4 (Agreement): Ungkapan 'I'll say!' adalah ekspresi bahasa Inggris lisan yang berarti 'Saya sangat setuju!'.",
+          "correctReason": "(B) 'completely agrees that the room is too cold' sesuai dengan 'I'll say!' dan penyesalannya tidak membawa sweter lebih tebal.",
+          "whyWrong": {
+            "A": "(A) jebakan arti harfiah kata 'say' ('saya akan bilang/melapor').",
+            "C": "(C) ia tidak meminta meminjam sweter wanita tersebut.",
+            "D": "(D) bertentangan karena ia merasa kedinginan dan butuh sweter lebih tebal."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-10",
+    "part": "A",
+    "title": "Part A #10: Reference Book Request",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idiomatic Expressions",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Could I take this rare archival atlas home for the weekend to scan a few maps?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "I'm afraid that's out of the question; reserve materials cannot leave the reading room."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman tell the man?"
+      }
+    ],
+    "keyEvidenceText": "I'm afraid that's out of the question; reserve materials cannot leave the reading room.",
+    "questions": [
+      {
+        "id": "list-a-10-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idiomatic Expressions",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-10",
+        "evidenceQuote": "I'm afraid that's out of the question; reserve materials cannot leave the reading room.",
+        "prompt": "What does the woman tell the man?",
+        "options": {
+          "A": "He must answer a question before borrowing the atlas.",
+          "B": "He is not permitted to take the atlas out of the room.",
+          "C": "He can borrow the atlas if he returns it on Monday.",
+          "D": "The scanning machine is currently out of order."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Idiom TOEFL Part A: Frasa 'out of the question' berarti 'mustahil / sama sekali tidak diperbolehkan' (berbeda dengan 'out of order' = rusak).",
+          "correctReason": "(B) 'not permitted to take the atlas out of the room' memparafrasekan 'out of the question' dan 'cannot leave the reading room'.",
+          "whyWrong": {
+            "A": "(A) jebakan kata 'question' (mengartikan 'out of the question' secara harfiah).",
+            "C": "(C) bertentangan dengan aturan 'cannot leave the reading room'.",
+            "D": "(D) mencampuradukkan 'out of the question' dengan 'out of order'."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-11",
+    "part": "A",
+    "title": "Part A #11: Missed Career Workshop",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Untrue Condition",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "I didn't see you at the graduate fellowship workshop yesterday afternoon."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "If I had known it was open to undergraduates, I definitely would have gone."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "If I had known it was open to undergraduates, I definitely would have gone.",
+    "questions": [
+      {
+        "id": "list-a-11-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Untrue Condition",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-11",
+        "evidenceQuote": "If I had known it was open to undergraduates, I definitely would have gone.",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "He attended the workshop with other undergraduates.",
+          "B": "He knew about the workshop but was too busy to go.",
+          "C": "He missed the workshop because he was unaware he could attend.",
+          "D": "He plans to register for the next graduate workshop."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Conditional Type 3 (Contrary-to-Fact): 'If I had known..., I would have gone' bermakna fakta lampau yang BERLAWANAN: ia TIDAK tahu dan TIDAK pergi.",
+          "correctReason": "(C) 'missed the workshop because he was unaware he could attend' secara tepat membalik kondisi pengandaian lampau menjadi fakta.",
+          "whyWrong": {
+            "A": "(A) bertentangan karena ia tidak hadir.",
+            "B": "(B) bertentangan dengan 'If I had known' (faktanya ia tidak tahu).",
+            "D": "(D) tidak dibahas dalam percakapan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-12",
+    "part": "A",
+    "title": "Part A #12: Laptop Repair Status",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Causative / Passive Meaning",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Is your laptop working properly again after the battery issue?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "I just dropped it off at the campus tech desk this morning, so I won't have it back until Friday."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What can be inferred about the woman's laptop?"
+      }
+    ],
+    "keyEvidenceText": "I just dropped it off at the campus tech desk this morning, so I won't have it back until Friday.",
+    "questions": [
+      {
+        "id": "list-a-12-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Causative / Passive Meaning",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-12",
+        "evidenceQuote": "I just dropped it off at the campus tech desk this morning, so I won't have it back until Friday.",
+        "prompt": "What can be inferred about the woman's laptop?",
+        "options": {
+          "A": "She repaired the battery by herself this morning.",
+          "B": "The laptop is currently at the repair desk.",
+          "C": "She will buy a new laptop on Friday.",
+          "D": "The tech desk refused to fix the battery."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Fokus pada pembicara kedua dan hubungan sebab-akibat ('dropped it off... won't have it back until Friday').",
+          "correctReason": "(B) menyimpulkan dengan tepat bahwa laptop tersebut sedang berada di meja perbaikan hingga hari Jumat.",
+          "whyWrong": {
+            "A": "(A) ia mengantarkannya ke 'tech desk', bukan memperbaiki sendiri.",
+            "C": "(C) pada hari Jumat ia mengambil kembali laptopnya, bukan membeli baru.",
+            "D": "(D) tidak ada penolakan; perbaikan selesai hari Jumat."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-13",
+    "part": "A",
+    "title": "Part A #13: Quiet Study Spot",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Negative Comparison",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Would you rather study in the student café or reserve a cubicle on the fourth floor?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Nothing beats a quiet cubicle when I'm memorizing terminology."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman prefer?"
+      }
+    ],
+    "keyEvidenceText": "Nothing beats a quiet cubicle when I'm memorizing terminology.",
+    "questions": [
+      {
+        "id": "list-a-13-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Negative Comparison",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-13",
+        "evidenceQuote": "Nothing beats a quiet cubicle when I'm memorizing terminology.",
+        "prompt": "What does the woman prefer?",
+        "options": {
+          "A": "Studying in the student café with background music",
+          "B": "Memorizing vocabulary while talking with friends",
+          "C": "Using a quiet study cubicle on the fourth floor",
+          "D": "Skipping memorization until after coffee"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Negative Comparison: Pola 'Nothing beats X' atau 'Nothing is better than X' bermakna superlative: X adalah pilihan yang PALING disukai.",
+          "correctReason": "(C) 'Using a quiet study cubicle' sesuai dengan makna 'Nothing beats a quiet cubicle'.",
+          "whyWrong": {
+            "A": "(A) salah karena ia memilih ruang tenang, bukan kafe.",
+            "B": "(B) tidak sesuai dengan kebutuhan suasana tenang untuk menghafal istilah.",
+            "D": "(D) tidak disebut di audio."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-14",
+    "part": "A",
+    "title": "Part A #14: Research Grant Surprise",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Intonation & Emphatic 'Did'",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I just got word that my summer research grant was approved."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "So you did submit the application before the deadline after all!"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What had the woman previously assumed about the man?"
+      }
+    ],
+    "keyEvidenceText": "So you did submit the application before the deadline after all!",
+    "questions": [
+      {
+        "id": "list-a-14-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Intonation & Emphatic 'Did'",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-14",
+        "evidenceQuote": "So you did submit the application before the deadline after all!",
+        "prompt": "What had the woman previously assumed about the man?",
+        "options": {
+          "A": "He had missed the deadline for the grant application.",
+          "B": "He decided not to do research during the summer.",
+          "C": "His grant application had already been rejected.",
+          "D": "He submitted the wrong forms to the committee."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Pola penekanan 'did + V1' dengan ungkapan 'So you did ... after all!' menunjukkan rasa terkejut pembicara kedua karena sebelumnya ia mengira hal tersebut TIDAK terjadi.",
+          "correctReason": "(A) tepat karena wanita itu terkejut pria tersebut ternyata sempat mengirimkan aplikasi sebelum tenggat waktu.",
+          "whyWrong": {
+            "B": "(B) tidak tepat; fokus keterkejutannya adalah soal ketepatan waktu pendaftaran ('submit before the deadline').",
+            "C": "(C) tidak sesuai konteks; ia baru saja mengira pria itu belum sempat mendaftar.",
+            "D": "(D) tidak ada pembahasan formulir yang salah."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-15",
+    "part": "A",
+    "title": "Part A #15: Forgotten Author Name",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idiomatic Expressions",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Who wrote the sociological study on urban transit that we discussed last week?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Wait a second—the author's name is right on the tip of my tongue."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "the author's name is right on the tip of my tongue.",
+    "questions": [
+      {
+        "id": "list-a-15-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idiomatic Expressions",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-15",
+        "evidenceQuote": "the author's name is right on the tip of my tongue.",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "He has never heard of the sociological study.",
+          "B": "He knows the author's name but cannot recall it at the moment.",
+          "C": "He wrote the author's name at the top of his notes.",
+          "D": "He thinks the author spoke poorly during last week's lecture."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Idiom Part A: 'on the tip of my tongue' berarti 'hampir teringat / tahu tetapi sulit mengucapkannya saat ini'.",
+          "correctReason": "(B) memparafrasekan arti idiomatik dari 'on the tip of my tongue' dengan akurat.",
+          "whyWrong": {
+            "A": "(A) ia mengenal topiknya, hanya sedang lupa namanya sesaat.",
+            "C": "(C) jebakan bunyi mirip antara 'tip' dan 'top'.",
+            "D": "(D) tidak ada pembahasan kualitas berbicara penulis."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-16",
+    "part": "A",
+    "title": "Part A #16: Campus Shuttle Detour",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Second Speaker Plan Change",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Aren't we taking the campus shuttle bus over to the north stadium?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "The main road is closed for resurfacing today, so we'd better walk instead."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What will the speakers probably do?"
+      }
+    ],
+    "keyEvidenceText": "The main road is closed for resurfacing today, so we'd better walk instead.",
+    "questions": [
+      {
+        "id": "list-a-16-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Second Speaker Plan Change",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-16",
+        "evidenceQuote": "The main road is closed for resurfacing today, so we'd better walk instead.",
+        "prompt": "What will the speakers probably do?",
+        "options": {
+          "A": "Wait at the bus stop until the road reopens",
+          "B": "Walk to the north stadium on foot",
+          "C": "Take a different shuttle bus to the library",
+          "D": "Cancel their trip to the stadium"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Emas Part A #1 (Second Speaker): Perhatikan kalimat saran dengan 'had better + V1' pada pembicara kedua yang menjelaskan tindakan alternatif.",
+          "correctReason": "(B) 'Walk to the north stadium on foot' langsung sesuai dengan pernyataan 'we'd better walk instead'.",
+          "whyWrong": {
+            "A": "(A) mereka tidak menunggu jalan dibuka.",
+            "C": "(C) tidak ada pembahasan bus lain ke perpustakaan.",
+            "D": "(D) mereka tetap pergi dengan berjalan kaki, bukan membatalkan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-b-01",
+    "part": "B",
+    "title": "Part B #1: Interlibrary Loan Request",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part B — Longer Conversation (Campus Service)",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to a conversation between a graduate student and a university librarian."
+      },
+      {
+        "speaker": "Student",
+        "voiceRole": "male_1",
+        "text": "Excuse me, I've been searching the online catalog for a 1998 article from the Journal of Coastal Geography, and it looks like our library only carries issues starting from 2005."
+      },
+      {
+        "speaker": "Librarian",
+        "voiceRole": "female_1",
+        "text": "Let me check our archive index. Yes, you're right—our subscription began in 2005. Is this for your thesis research?"
+      },
+      {
+        "speaker": "Student",
+        "voiceRole": "male_1",
+        "text": "Yes, my advisor specifically recommended comparing shoreline maps from that 1998 issue with recent satellite data, and my literature review draft is due in two weeks."
+      },
+      {
+        "speaker": "Librarian",
+        "voiceRole": "female_1",
+        "text": "In that case, we can request a digital scan through our interlibrary loan system from a partner university. Because it's a scanned journal article rather than a physical book, it usually arrives in your email within three to four business days."
+      },
+      {
+        "speaker": "Student",
+        "voiceRole": "male_1",
+        "text": "Three to four days works great! Is there a fee for students, or do I just fill out a request form?"
+      },
+      {
+        "speaker": "Librarian",
+        "voiceRole": "female_1",
+        "text": "There's no charge at all for enrolled students. Just submit the online request form at the terminal over there with the article title, year, and page numbers, and we'll take care of the rest."
+      }
+    ],
+    "keyEvidenceText": "Because it's a scanned journal article rather than a physical book, it usually arrives in your email within three to four business days.",
+    "questions": [
+      {
+        "id": "list-b-01-q1",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Main Topic",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-01",
+        "evidenceQuote": "our library only carries issues starting from 2005",
+        "prompt": "Why does the student visit the librarian?",
+        "options": {
+          "A": "To return a physical geography book that is overdue",
+          "B": "To obtain an older journal article not available in the library's collection",
+          "C": "To ask for permission to use the satellite data lab",
+          "D": "To complain about the library's online catalog system"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Part B #5: Pertanyaan pertama selalu menanyakan topik utama atau masalah awal yang muncul di pembukaan percakapan.",
+          "correctReason": "(B) tepat karena mahasiswa mencari artikel tahun 1998 yang tidak dimiliki koleksi perpustakaan (baru ada mulai 2005).",
+          "whyWrong": {
+            "A": "(A) ia tidak mengembalikan buku yang terlambat.",
+            "C": "(C) tidak ada permintaan izin memakai laboratorium satelit.",
+            "D": "(D) ia tidak mengeluhkan sistem katalog, melainkan menanyakan edisi lama."
+          }
+        }
+      },
+      {
+        "id": "list-b-01-q2",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Detail Sequence",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-01",
+        "evidenceQuote": "comparing shoreline maps from that 1998 issue with recent satellite data",
+        "prompt": "Why does the student need the 1998 article?",
+        "options": {
+          "A": "His thesis advisor wrote the article.",
+          "B": "He wants to compare old shoreline maps with modern satellite data.",
+          "C": "He needs to verify errors in the 2005 edition.",
+          "D": "It is required reading for an introductory geography quiz."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Part B #5: Urutan jawaban mengikuti alur percakapan; detail alasan muncul pada giliran kedua mahasiswa.",
+          "correctReason": "(B) persis merangkum ucapan mahasiswa tentang membandingkan peta garis pantai 1998 dengan data satelit terbaru.",
+          "whyWrong": {
+            "A": "(A) pembimbingnya merekomendasikan artikel tersebut, bukan menulisnya.",
+            "C": "(C) tidak ada pembahasan kesalahan pada edisi 2005.",
+            "D": "(D) artikel ini untuk draf tinjauan pustaka tesis, bukan kuis pengantar."
+          }
+        }
+      },
+      {
+        "id": "list-b-01-q3",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Detail Timeframe",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-01",
+        "evidenceQuote": "it usually arrives in your email within three to four business days",
+        "prompt": "How will the student receive the requested article, and how long will it take?",
+        "options": {
+          "A": "As a physical volume shipped in two weeks",
+          "B": "By email as a digital scan within three to four business days",
+          "C": "Directly from his thesis advisor later that afternoon",
+          "D": "On a CD-ROM collected at the campus bookstore"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Fokus pada solusi pustakawan di bagian tengah percakapan dan bedakan angka durasi ('two weeks' batas tesis vs 'three to four business days' waktu pengiriman scan).",
+          "correctReason": "(B) tepat menyampaikan format (digital scan via email) dan durasi (3–4 hari kerja).",
+          "whyWrong": {
+            "A": "(A) pustakawan secara eksplisit membedakan scan digital dari buku fisik, dan 2 minggu adalah tenggat draf tesis.",
+            "C": "(C) artikel dikirim oleh perpustakaan mitra melalui sistem interlibrary loan.",
+            "D": "(D) tidak ada pembahasan CD-ROM maupun toko buku."
+          }
+        }
+      },
+      {
+        "id": "list-b-01-q4",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Closing Action",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-01",
+        "evidenceQuote": "submit the online request form at the terminal over there with the article title, year, and page numbers",
+        "prompt": "What will the student probably do next?",
+        "options": {
+          "A": "Pay a processing fee at the circulation counter",
+          "B": "Complete the online interlibrary loan form at a library computer",
+          "C": "Ask his professor to choose a different topic",
+          "D": "Photocopy the 2005 issue instead"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Pertanyaan tindakan selanjutnya ('What will the speaker probably do next?') selalu dijawab oleh kalimat penutup percakapan.",
+          "correctReason": "(B) sesuai arahan penutup pustakawan untuk mengisi formulir permintaan daring di terminal komputer terdekat tanpa biaya.",
+          "whyWrong": {
+            "A": "(A) pustakawan menegaskan tidak ada biaya ('no charge at all for enrolled students').",
+            "C": "(C) solusi pengiriman 3–4 hari sudah cukup sebelum tenggat dua minggu.",
+            "D": "(D) edisi 2005 tidak memiliki peta tahun 1998 yang dibutuhkan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-b-02",
+    "part": "B",
+    "title": "Part B #2: Marine Field Trip Preparation",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part B — Longer Conversation (Academic Trip)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to a conversation between two biology students discussing an upcoming field trip."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Hey Marcus, did you pick up the equipment checklist for Saturday's marine ecology trip to the tide pools?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I did, right after lab. Most of the sampling kits and water thermometers are being provided by the department, so we only need to bring waterproof boots, a clipboard, and our field notebooks."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Good to know! What about the weather forecast? Someone told me it might rain all Saturday morning."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Actually, I checked the marine weather report an hour ago. The rain is supposed to clear out by Friday midnight, leaving cool temperatures and low tide right around eight in the morning—which is ideal for observing sea stars and crabs."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "That's a relief! Where and when is the van leaving?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "We're supposed to meet outside the Biology Annex at six-thirty sharp so we reach the coast before low tide peaks."
+      }
+    ],
+    "keyEvidenceText": "The rain is supposed to clear out by Friday midnight, leaving cool temperatures and low tide right around eight in the morning.",
+    "questions": [
+      {
+        "id": "list-b-02-q1",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Main Purpose",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-02",
+        "evidenceQuote": "equipment checklist for Saturday's marine ecology trip to the tide pools",
+        "prompt": "What are the students mainly discussing?",
+        "options": {
+          "A": "Grading criteria for a marine biology exam",
+          "B": "Preparations for a weekend field trip to the coast",
+          "C": "Where to buy waterproof thermometers on campus",
+          "D": "Why Saturday's lab session was rescheduled"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Topik utama Part B selalu diperkenalkan pada 1–2 kalimat pertama percakapan.",
+          "correctReason": "(B) mencakup keseluruhan pembicaraan: perlengkapan, cuaca, dan titik kumpul untuk kunjungan lapangan hari Sabtu ke kolam pasang surut.",
+          "whyWrong": {
+            "A": "(A) tidak membahas ujian ataupun kriteria penilaian.",
+            "C": "(C) termometer disediakan oleh departemen, bukan dibeli sendiri.",
+            "D": "(D) perjalanan tidak dijadwalkan ulang."
+          }
+        }
+      },
+      {
+        "id": "list-b-02-q2",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Equipment Detail",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-02",
+        "evidenceQuote": "we only need to bring waterproof boots, a clipboard, and our field notebooks",
+        "prompt": "Which items must the students bring themselves?",
+        "options": {
+          "A": "Water thermometers and sampling kits",
+          "B": "Extra raincoats and tidal charts",
+          "C": "Waterproof boots, a clipboard, and field notebooks",
+          "D": "Underwater cameras provided by the department"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Bedakan benda yang disediakan departemen ('provided by the department') dengan benda yang harus dibawa pribadi ('we only need to bring...').",
+          "correctReason": "(C) persis menyebutkan tiga barang pribadi yang wajib dibawa mahasiswa.",
+          "whyWrong": {
+            "A": "(A) disediakan oleh departemen biologi.",
+            "B": "(B) tidak disebutkan di dalam daftar perlengkapan.",
+            "D": "(D) kamera bawah air tidak disebut sama sekali."
+          }
+        }
+      },
+      {
+        "id": "list-b-02-q3",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Weather & Tide Detail",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-02",
+        "evidenceQuote": "The rain is supposed to clear out by Friday midnight, leaving cool temperatures and low tide right around eight",
+        "prompt": "What does Marcus report about Saturday morning's weather and tide?",
+        "options": {
+          "A": "Heavy rain will continue until noon on Saturday.",
+          "B": "High tide will cover the tide pools at eight in the morning.",
+          "C": "The rain should stop before Saturday, with cool air and low tide around eight.",
+          "D": "Strong winds may force the group to cancel the coastal drive."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Fokus pada koreksi fakta ('Actually, I checked...') ketika pembicara menanggapi kekhawatiran lawan bicara.",
+          "correctReason": "(C) tepat merangkum prakiraan cuaca: hujan berhenti Jumat tengah malam, udara sejuk, dan air surut sekitar pukul 8 pagi.",
+          "whyWrong": {
+            "A": "(A) rumor hujan hari Sabtu dibantah oleh laporan terbaru yang dicek Marcus.",
+            "B": "(B) pukul 8 pagi adalah air surut ('low tide'), bukan air pasang ('high tide').",
+            "D": "(D) tidak ada pembahasan angin kencang atau pembatalan."
+          }
+        }
+      },
+      {
+        "id": "list-b-02-q4",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Time & Location",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-02",
+        "evidenceQuote": "meet outside the Biology Annex at six-thirty sharp",
+        "prompt": "When and where should the students meet on Saturday?",
+        "options": {
+          "A": "At 6:30 a.m. outside the Biology Annex",
+          "B": "At 8:00 a.m. at the coastal parking lot",
+          "C": "At 6:00 a.m. inside the main library",
+          "D": "Right after Friday's afternoon lab"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Detail lokasi dan waktu kumpul berada di giliran penutup percakapan.",
+          "correctReason": "(A) sesuai langsung dengan ucapan penutup: 'outside the Biology Annex at six-thirty sharp'.",
+          "whyWrong": {
+            "B": "(B) pukul 8 pagi adalah waktu surutnya air di pantai, bukan waktu berangkat.",
+            "C": "(C) salah waktu (6:00) dan salah lokasi (perpustakaan).",
+            "D": "(D) waktu tersebut adalah saat Marcus mengambil daftar perlengkapan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-c-01",
+    "part": "C",
+    "title": "Part C #1: Geothermal Energy Systems",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part C — Environmental Science Lecture",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to part of a lecture in an environmental engineering class."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "Today we're examining geothermal energy—power generated from thermal heat stored deep beneath the Earth's surface. Unlike solar or wind power, which depend on shifting weather patterns, geothermal heat is produced continuously by the slow decay of radioactive minerals inside Earth's crust and mantle."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "In regions near tectonic plate boundaries, magma heats underground reservoirs of water trapped in porous rock. Engineers drill deep production wells into these pressurized hot-water aquifers. As the superheated water rises toward the surface, the drop in pressure causes it to flash into steam, which spins a turbine connected to an electric generator."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "After passing through the turbine, the steam is cooled in a condenser back into liquid water and pumped back underground through an injection well. This closed-loop reinjection keeps the underground reservoir pressurized and makes the plant sustainable over decades."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "However, geothermal plants aren't practical everywhere. High initial drilling costs and the need for accessible high-temperature rock near tectonic zones mean that only specific regions—like Iceland, parts of Indonesia, and the western United States—can deploy large-scale geothermal power economically."
+      }
+    ],
+    "keyEvidenceText": "High initial drilling costs and the need for accessible high-temperature rock near tectonic zones mean that only specific regions... can deploy large-scale geothermal power economically.",
+    "questions": [
+      {
+        "id": "list-c-01-q1",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Main Topic",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-01",
+        "evidenceQuote": "Today we're examining geothermal energy—power generated from thermal heat stored deep beneath the Earth's surface.",
+        "prompt": "What is the main topic of the lecture?",
+        "options": {
+          "A": "Why solar panels outperform wind turbines in coastal cities",
+          "B": "How geothermal power plants generate electricity and their geographic limits",
+          "C": "The dangers of radioactive waste from nuclear reactors",
+          "D": "Methods for predicting volcanic eruptions near plate boundaries"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Aturan Part C #5: Gagasan utama kuliah selalu dijelaskan pada kalimat pembuka dosen dan dirangkum oleh keseluruhan alur monolog.",
+          "correctReason": "(B) mencakup asal panas bumi, cara kerja pembangkit listriknya, siklus injeksi ulang, dan keterbatasan lokasinya.",
+          "whyWrong": {
+            "A": "(A) tenaga surya dan angin hanya disebut sekilas sebagai pembanding ketergantungan cuaca.",
+            "C": "(C) peluruhan mineral radioaktif alami di kerak bumi berbeda dengan limbah reaktor nuklir.",
+            "D": "(D) tidak membahas metode prediksi letusan gunung api."
+          }
+        }
+      },
+      {
+        "id": "list-c-01-q2",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Cause Detail",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-01",
+        "evidenceQuote": "the drop in pressure causes it to flash into steam, which spins a turbine connected to an electric generator",
+        "prompt": "According to the professor, what directly turns the turbine in a geothermal plant?",
+        "options": {
+          "A": "Molten magma pumped through surface pipes",
+          "B": "Steam formed as superheated underground water rises and loses pressure",
+          "C": "Ocean waves channeled into coastal boreholes",
+          "D": "Cold liquid water poured down from the condenser"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Detail proses dalam Part C muncul berurutan setelah pengenalan sumber panas bumi.",
+          "correctReason": "(B) sesuai dengan mekanisme yang dijelaskan: air sangat panas naik, tekanan turun, berubah menjadi uap (steam), lalu memutar turbin.",
+          "whyWrong": {
+            "A": "(A) magma hanya memanaskan reservoir air bawah tanah, bukan dipompa ke permukaan.",
+            "C": "(C) tidak ada pembahasan gelombang laut.",
+            "D": "(D) air dingin dari kondensor dipompa kembali ke bawah tanah untuk menjaga tekanan, bukan memutar turbin."
+          }
+        }
+      },
+      {
+        "id": "list-c-01-q3",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Function Detail",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-01",
+        "evidenceQuote": "This closed-loop reinjection keeps the underground reservoir pressurized and makes the plant sustainable",
+        "prompt": "Why is cooled water pumped back underground through an injection well?",
+        "options": {
+          "A": "To cool down nearby active volcanoes",
+          "B": "To maintain underground reservoir pressure for long-term sustainability",
+          "C": "To wash away radioactive minerals from the turbine",
+          "D": "To store drinking water for nearby communities"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Perhatikan penanda urutan proses ('After passing through the turbine...') pada paruh kedua kuliah.",
+          "correctReason": "(B) tepat memparafrasekan fungsi sumur injeksi guna menjaga tekanan reservoir bawah tanah agar berkelanjutan.",
+          "whyWrong": {
+            "A": "(A) bukan untuk mendinginkan gunung berapi.",
+            "C": "(C) tidak ada pembahasan pencucian mineral pada turbin.",
+            "D": "(D) air tersebut tidak disalurkan sebagai air minum warga."
+          }
+        }
+      },
+      {
+        "id": "list-c-01-q4",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Limitation / Conclusion",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-01",
+        "evidenceQuote": "High initial drilling costs and the need for accessible high-temperature rock near tectonic zones",
+        "prompt": "What limits the widespread adoption of large-scale geothermal plants globally?",
+        "options": {
+          "A": "Expensive upfront drilling and dependence on specific tectonic geology",
+          "B": "Shortage of skilled electrical turbine operators",
+          "C": "Unpredictable daily sunlight and wind speed variations",
+          "D": "Opposition from Iceland and Indonesia to sharing technology"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Kalimat penutup kuliah yang dibuka dengan 'However...' hampir selalu menjadi soal terakhir di Part C.",
+          "correctReason": "(A) merangkum dua hambatan penutup yang disebut dosen: biaya pengeboran awal tinggi dan syarat geologi zona tektonik.",
+          "whyWrong": {
+            "B": "(B) tidak ada pembahasan kekurangan operator turbin.",
+            "C": "(C) variasi cuaca justru keterbatasan surya/angin, bukan panas bumi.",
+            "D": "(D) Islandia dan Indonesia disebut sebagai contoh wilayah yang cocok, bukan pihak penolak."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-c-02",
+    "part": "C",
+    "title": "Part C #2: Early Mechanical Clocks",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part C — History of Technology Lecture",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to a talk in a history of science seminar."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "Before the late thirteenth century, European towns relied primarily on sundials and water clocks—known as clepsydras—to track hours. However, sundials were useless on cloudy days or at night, and water clocks frequently froze solid during harsh northern winters."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "To solve these problems, medieval craftsmen invented all-mechanical tower clocks powered by heavy falling weights rather than flowing water or sunlight. The crucial breakthrough was a mechanism called the verge-and-foliot escapement, which interrupted the falling weight in tiny, regular ticks instead of letting it drop all at once."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "Early tower clocks weren't very accurate by modern standards—they could drift by fifteen to thirty minutes a day—and many didn't even have clock faces or minute hands. Instead, they rang a large bell on the hour so everyone within earshot knew the time."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "Despite their inaccuracy, mechanical tower clocks transformed urban life. For the first time, work shifts, market openings, and civic meetings across an entire town followed uniform, mechanical hours rather than the shifting length of daylight across seasons."
+      }
+    ],
+    "keyEvidenceText": "work shifts, market openings, and civic meetings across an entire town followed uniform, mechanical hours rather than the shifting length of daylight across seasons.",
+    "questions": [
+      {
+        "id": "list-c-02-q1",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Main Purpose",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-02",
+        "evidenceQuote": "medieval craftsmen invented all-mechanical tower clocks powered by heavy falling weights",
+        "prompt": "What is the main subject of the talk?",
+        "options": {
+          "A": "How ancient Greek water clocks were decorated",
+          "B": "The invention, mechanism, and social impact of early European mechanical clocks",
+          "C": "Why modern digital watches drift by several minutes",
+          "D": "Trade disputes among medieval clockmakers"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Rangkum gagasan inti dari seluruh bagian kuliah: kelemahan jam lama, penemuan jam mekanik (escapement), ciri awalnya, serta dampak sosialnya.",
+          "correctReason": "(B) mencakup keseluruhan alur topik kuliah secara seimbang.",
+          "whyWrong": {
+            "A": "(A) tidak membahas dekorasi jam air Yunani kuno.",
+            "C": "(C) penyimpangan 15–30 menit terjadi pada jam menara abad pertengahan, bukan jam digital modern.",
+            "D": "(D) tidak ada pembahasan sengketa dagang pembuat jam."
+          }
+        }
+      },
+      {
+        "id": "list-c-02-q2",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Problem Detail",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-02",
+        "evidenceQuote": "sundials were useless on cloudy days or at night, and water clocks frequently froze solid during harsh northern winters",
+        "prompt": "Why were water clocks unreliable in northern Europe?",
+        "options": {
+          "A": "They depended directly on bright midday sunlight.",
+          "B": "The water inside them often froze during cold winters.",
+          "C": "Town officials banned them because they were too noisy.",
+          "D": "Their heavy iron weights constantly broke the glass bowls."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Detail kelemahan alat sebelumnya selalu muncul di paragraf pembuka kuliah sejarah teknologi.",
+          "correctReason": "(B) sesuai langsung dengan kalimat 'water clocks frequently froze solid during harsh northern winters'.",
+          "whyWrong": {
+            "A": "(A) bergantung pada sinar matahari adalah kelemahan sundial (jam matahari), bukan water clock.",
+            "C": "(C) tidak ada pelarangan oleh pejabat kota.",
+            "D": "(D) pemberat besi digunakan pada jam mekanik, bukan jam air."
+          }
+        }
+      },
+      {
+        "id": "list-c-02-q3",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Mechanism Detail",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-02",
+        "evidenceQuote": "interrupted the falling weight in tiny, regular ticks instead of letting it drop all at once",
+        "prompt": "What was the function of the verge-and-foliot escapement?",
+        "options": {
+          "A": "To warm the clock mechanism during winter nights",
+          "B": "To regulate the falling weight into steady, even intervals",
+          "C": "To illuminate the clock face with oil lamps",
+          "D": "To silence the hourly tower bell"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Perhatikan istilah teknis yang dijelaskan definisinya secara langsung oleh dosen ('a mechanism called... which...').",
+          "correctReason": "(B) tepat memparafrasekan fungsi escapement yang menahan pemberat agar turun bertahap secara teratur.",
+          "whyWrong": {
+            "A": "(A) tidak berfungsi sebagai pemanas.",
+            "C": "(C) jam menara awal bahkan banyak yang belum memiliki muka jam ('clock faces').",
+            "D": "(D) jam menara justru membunyikan lonceng besar tiap jam."
+          }
+        }
+      },
+      {
+        "id": "list-c-02-q4",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Historical Impact",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-02",
+        "evidenceQuote": "work shifts, market openings, and civic meetings across an entire town followed uniform, mechanical hours",
+        "prompt": "How did mechanical tower clocks change life in medieval European towns?",
+        "options": {
+          "A": "People stopped working entirely during winter months.",
+          "B": "Town schedules became standardized around uniform hours instead of seasonal daylight.",
+          "C": "Citizens replaced civic meetings with private indoor clocks.",
+          "D": "Markets remained open only during cloudy afternoons."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Dampak akhir dari suatu penemuan pada Part C hampir selalu dijelaskan pada bagian penutup pembicaraan.",
+          "correctReason": "(B) merangkum kalimat penutup bahwa aktivitas kota mulai mengikuti jam seragam alih-alih panjang siang hari yang berubah tiap musim.",
+          "whyWrong": {
+            "A": "(A) tidak disebutkan masyarakat berhenti bekerja di musim dingin.",
+            "C": "(C) rapat warga justru diselaraskan waktunya, bukan digantikan.",
+            "D": "(D) tidak ada aturan pasar buka hanya saat sore mendung."
+          }
+        }
+      }
+    ]
+  }
+]

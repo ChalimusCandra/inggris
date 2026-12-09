@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Gabungan TOEFL / EPT — 30 Soal (Modul 1 – 3)</title>
+    <style>
+        :root {
+            --bg-page: #f4f6fb;
+            --bg-card: #ffffff;
+            --primary: #1d4ed8;
+            --primary-dark: #1e3a8a;
+            --primary-soft: #eff6ff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --green-bg: #dcfce7;
+            --green-border: #16a34a;
+            --green-text: #15803d;
+            --red-bg: #fee2e2;
+            --red-border: #dc2626;
+            --red-text: #b91c1c;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+            color: #ffffff;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            font-size: 0.95rem;
+            opacity: 0.92;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .dashboard {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            padding: 12px 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .dashboard-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .stat-pill {
+            font-size: 0.84rem;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: #f1f5f9;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .stat-pill.correct {
+            background: var(--green-bg);
+            color: var(--green-text);
+            border-color: #86efac;
+        }
+
+        .stat-pill.wrong {
+            background: var(--red-bg);
+            color: var(--red-text);
+            border-color: #fca5a5;
+        }
+
+        .stat-pill.score {
+            background: var(--primary-soft);
+            color: var(--primary-dark);
+            border-color: #bfdbfe;
+        }
+
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .btn {
+            cursor: pointer;
+            font-size: 0.83rem;
+            font-weight: 600;
+            padding: 6px 13px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--text-main);
+            transition: all 0.15s ease;
+        }
+
+        .btn:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-danger {
+            color: var(--red-text);
+            border-color: #fecaca;
+            background: #fff5f5;
+        }
+
+        .btn-danger:hover {
+            background: var(--red-bg);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 24px auto 0;
+            padding: 0 16px;
+        }
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .filter-btn {
+            cursor: pointer;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: all 0.15s ease;
+        }
+
+        .filter-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .cheatsheet {
+            display: none;
+            background: #ffffff;
+            border: 1px solid #bfdbfe;
+            border-left: 5px solid var(--primary);
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 10px rgba(29, 78, 216, 0.08);
+        }
+
+        .cheatsheet.open {
+            display: block;
+        }
+
+        .cheatsheet h3 {
+            font-size: 1.05rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .cheatsheet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 12px;
+            font-size: 0.88rem;
+        }
+
+        .cs-box {
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .cs-box h4 {
+            color: #1e3a8a;
+            margin-bottom: 6px;
+            font-size: 0.92rem;
+        }
+
+        .cs-box ul {
+            padding-left: 18px;
+        }
+
+        .cs-box li {
+            margin-bottom: 4px;
+        }
+
+        .empty-state {
+            background: #ffffff;
+            border: 1px dashed #cbd5e1;
+            border-radius: 14px;
+            padding: 32px 20px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+
+        .q-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+            transition: border-color 0.2s ease;
+        }
+
+        .q-card.answered-correct {
+            border-left: 5px solid var(--green-border);
+        }
+
+        .q-card.answered-wrong {
+            border-left: 5px solid var(--red-border);
+        }
+
+        .q-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .q-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .badge-num {
+            background: #0f172a;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 3px 10px;
+            border-radius: 6px;
+        }
+
+        .badge-mod {
+            background: var(--primary-soft);
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 0.8rem;
+            padding: 3px 10px;
+            border-radius: 6px;
+        }
+
+        .badge-type {
+            background: #f1f5f9;
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 6px;
+        }
+
+        .reset-single {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            background: none;
+            border: none;
+            text-decoration: underline;
+            cursor: pointer;
+            display: none;
+        }
+
+        .q-card.answered-correct .reset-single,
+        .q-card.answered-wrong .reset-single {
+            display: inline-block;
+        }
+
+        .q-sentence {
+            font-size: 1.08rem;
+            font-weight: 500;
+            color: #0f172a;
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+
+        .q-sentence u {
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+            text-decoration-color: #1d4ed8;
+            font-weight: 600;
+            padding: 0 2px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 10px;
+        }
+
+        .option-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            text-align: left;
+            padding: 12px 15px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            background: #ffffff;
+            color: var(--text-main);
+            font-size: 0.96rem;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .option-btn:hover:not(:disabled) {
+            border-color: var(--primary);
+            background: var(--primary-soft);
+        }
+
+        .option-btn:disabled {
+            cursor: default;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .opt-letter {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: #f1f5f9;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #334155;
+            flex-shrink: 0;
+        }
+
+        .opt-status {
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-left: 8px;
+            flex-shrink: 0;
+        }
+
+        .option-btn.opt-correct {
+            background: var(--green-bg);
+            border-color: var(--green-border);
+            color: #14532d;
+            font-weight: 600;
+        }
+
+        .option-btn.opt-correct .opt-letter {
+            background: var(--green-border);
+            color: #ffffff;
+        }
+
+        .option-btn.opt-wrong {
+            background: var(--red-bg);
+            border-color: var(--red-border);
+            color: #7f1d1d;
+            font-weight: 600;
+        }
+
+        .option-btn.opt-wrong .opt-letter {
+            background: var(--red-border);
+            color: #ffffff;
+        }
+
+        .eval-box {
+            display: none;
+            margin-top: 16px;
+            padding: 16px 18px;
+            border-radius: 10px;
+            font-size: 0.93rem;
+            animation: fadeIn 0.22s ease;
+        }
+
+        .eval-box.show {
+            display: block;
+        }
+
+        .eval-box.is-correct {
+            background: #f0fdf4;
+            border: 1px solid #86efac;
+        }
+
+        .eval-box.is-wrong {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+        }
+
+        .eval-title {
+            font-weight: 700;
+            font-size: 0.98rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .eval-box.is-correct .eval-title {
+            color: var(--green-text);
+        }
+
+        .eval-box.is-wrong .eval-title {
+            color: var(--red-text);
+        }
+
+        .eval-item {
+            margin-bottom: 8px;
+            color: #1e293b;
+        }
+
+        .eval-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .wrong-reason {
+            background: #ffffff;
+            border-left: 3px solid var(--red-border);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .rule-box {
+            background: #ffffff;
+            border-left: 3px solid var(--primary);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .correct-sentence-box {
+            background: #ffffff;
+            border-left: 3px solid var(--green-border);
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.32rem; }
+            .q-card { padding: 16px; }
+            .options-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Simulasi Gabungan TOEFL / EPT — 30 Soal (Modul 1 – 3)</h1>
+    <p>Klik salah satu pilihan jawaban pada setiap nomor untuk langsung melihat evaluasi kesalahan, rumus tata bahasa, dan perbaikan kalimatnya.</p>
+</header>
+
+<div class="dashboard">
+    <div class="dashboard-inner">
+        <div class="stats">
+            <span class="stat-pill" id="stat-answered">Dijawab: 0 / 30</span>
+            <span class="stat-pill correct" id="stat-correct">Benar: 0</span>
+            <span class="stat-pill wrong" id="stat-wrong">Salah: 0</span>
+            <span class="stat-pill score" id="stat-score">Akurasi: 0%</span>
+        </div>
+        <div class="controls">
+            <button class="btn" id="btn-shuffle" onclick="toggleShuffle()">🎲 Acak Urutan</button>
+            <button class="btn btn-primary" onclick="toggleCheatSheet()">📖 Ringkasan Rumus</button>
+            <button class="btn btn-danger" onclick="resetAll()">↺ Reset Semua</button>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- Cheat Sheet Panel -->
+    <div class="cheatsheet" id="cheatsheet">
+        <h3>⚡ Algoritma 3 Langkah & Peta Rumus Modul 1 – 3</h3>
+        <div class="cheatsheet-grid">
+            <div class="cs-box">
+                <h4>Langkah 1: Cek Klausa (Modul 3)</h4>
+                <ul>
+                    <li><b>Rumus Klausa:</b> Jumlah Connector = Jumlah Verb - 1.</li>
+                    <li><b>Appositive</b> (apit 2 koma): hanya frasa benda tanpa Verb baru.</li>
+                    <li><b>Participle</b> (V-ing / V3 tanpa <i>to be</i>): penjelas benda, bukan Verb utama.</li>
+                    <li><b>Noun Clause</b> (<i>How/What...</i>) = 1 Subject utuh (jangan tambah <i>it</i>).</li>
+                    <li><b>Despite / Because of</b> = Preposisi (diikuti frasa benda, bukan klausa).</li>
+                </ul>
+            </div>
+            <div class="cs-box">
+                <h4>Langkah 2: Cek Subject & Pasif (Modul 2)</h4>
+                <ul>
+                    <li><b>Coret Frasa Preposisi</b> (<i>of, in, on, from</i>) untuk melihat Subject asli.</li>
+                    <li><b>One of the</b> + <i>Benda Jamak</i> + <i>Verb Tunggal</i>.</li>
+                    <li><b>To Be</b> + <b>V3</b> (pasif) — dilarang memakai <b>Verb 2</b> (<i>drew, broke, chose</i>).</li>
+                    <li>Tahun lampau spesifik (<i>In 1869, In 1953</i>) wajib <b>Simple Past</b>.</li>
+                </ul>
+            </div>
+            <div class="cs-box">
+                <h4>Langkah 3: Cek Tetangga (Modul 1)</h4>
+                <ul>
+                    <li><b>Urutan Frasa Benda:</b> <i>Determiner + Adverb + Adjective + Noun</i>.</li>
+                    <li><b>Modal</b> (<i>can, will, must</i>) + <b>Verb 1 Murni</b> (<i>measure</i>).</li>
+                    <li><b>Linking Verb</b> (<i>remain, appear, look, seem</i>) + <b>Adjective</b> (<i>stable</i>).</li>
+                    <li><b>Preposisi</b> (<i>for, in, by, of</i>) + <b>Verb-ing / Noun</b> (<i>locating</i>).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterModule('all', this)">Semua Soal (30)</button>
+        <button class="filter-btn" onclick="filterModule(1, this)">Modul 1: Word Forms (10)</button>
+        <button class="filter-btn" onclick="filterModule(2, this)">Modul 2: Tenses & S-V (10)</button>
+        <button class="filter-btn" onclick="filterModule(3, this)">Modul 3: Clauses & Connectors (10)</button>
+        <button class="filter-btn" id="btn-filter-wrong" onclick="filterModule('wrong', this)">❌ Salah Saja (0)</button>
+    </div>
+
+    <!-- Questions Container -->
+    <div id="quiz-container"></div>
+</div>
+
+<script>
+    const questionsData = [{"id": 1, "module": 1, "moduleName": "Modul 1 • Urutan Frasa Benda (Adv + Adj + Noun)", "type": "Structure (Incomplete Sentence)", "sentence": "In the deep ocean, anglerfish rely on a ______ specialized bioluminescent lure to attract prey in complete darkness.", "options": {"A": "highly", "B": "high", "C": "height", "D": "heighten"}, "correct": "A", "whyWrong": {"B": "<b>(B) high</b> adalah <i>Adjective</i> (kata sifat). Untuk menjelaskan kata sifat di sebelah kanannya (<code>specialized</code>), kalimat membutuhkan <i>Adverb</i>, bukan <i>Adjective</i>.", "C": "<b>(C) height</b> adalah <i>Noun</i> (kata benda = ketinggian), tidak dapat menyisip di antara artikel <code>a</code> dan kata sifat <code>specialized</code>.", "D": "<b>(D) heighten</b> adalah <i>Verb</i> (berakhiran <b>-en</b> = meninggikan), tidak sesuai secara tata bahasa di dalam frasa benda."}, "rule": "<b>Aturan Emas Urutan Frasa Benda:</b> <code>Determiner (a) + Adverb + Adjective + Noun</code>. Karena tetangga kanan bagian kosong adalah <i>Adjective</i> (<code>specialized</code>), posisi di depannya wajib diisi <b>Adverb (-ly)</b> &rarr; <i>highly</i>.", "correction": "In the deep ocean, anglerfish rely on a <b>highly</b> specialized bioluminescent lure to attract prey in complete darkness."}, {"id": 2, "module": 1, "moduleName": "Modul 1 • Linking Verb + Adjective", "type": "Structure (Incomplete Sentence)", "sentence": "Even after decades of erosion by coastal winds, the limestone cliffs remain remarkably ______ against ocean waves.", "options": {"A": "stability", "B": "stabilize", "C": "stably", "D": "stable"}, "correct": "D", "whyWrong": {"A": "<b>(A) stability</b> adalah <i>Noun</i> (berakhiran <b>-ity</b>). Setelah <i>Linking Verb</i> (<code>remain</code>), kalimat membutuhkan kata sifat untuk menggambarkan kondisi subjek.", "B": "<b>(B) stabilize</b> adalah <i>Verb</i> (berakhiran <b>-ize</b> = menstabilkan), sehingga tidak dapat mengikuti <i>Linking Verb</i> <code>remain</code>.", "C": "<b>(C) stably</b> adalah <i>Adverb</i> (berakhiran <b>-ly</b>). Kata keterangan <code>remarkably</code> sudah ada di depan; pelengkap setelah <i>Linking Verb</i> wajib berbentuk <i>Adjective</i>."}, "rule": "<b>Aturan Linking Verb:</b> Kata <code>remain</code> (tetap) termasuk anggota <b>Linking Verb</b> (bersama <i>is, was, look, seem, appear, become</i>). Walaupun disisipi <i>Adverb</i> (<code>remarkably</code>), pasangan wajibnya tetap <b>Adjective</b> &rarr; <i>stable</i>.", "correction": "Even after decades of erosion by coastal winds, the limestone cliffs remain remarkably <b>stable</b> against ocean waves."}, {"id": 3, "module": 1, "moduleName": "Modul 1 • Modal Verb + Verb 1 Murni", "type": "Structure (Incomplete Sentence)", "sentence": "High-altitude weather balloons can ______ atmospheric pressure, humidity, and wind speed across the stratosphere.", "options": {"A": "measurement", "B": "measurable", "C": "measuring", "D": "measure"}, "correct": "D", "whyWrong": {"A": "<b>(A) measurement</b> adalah <i>Noun</i> (berakhiran <b>-ment</b> = pengukuran). Setelah <i>Modal Verb</i> (<code>can</code>), kalimat wajib memakai kata kerja dasar.", "B": "<b>(B) measurable</b> adalah <i>Adjective</i> (berakhiran <b>-able</b> = dapat diukur), bukan kata kerja utama setelah <code>can</code>.", "C": "<b>(C) measuring</b> adalah bentuk <b>-ing</b>. Setelah <i>Modal Verb</i>, kata kerja dilarang memakai akhiran <i>-ing, -ed,</i> atau <i>-s</i>."}, "rule": "<b>Aturan Mutlak Modal Verb:</b> Setelah kata bantu modal (<code>can, could, will, would, may, might, must, should</code>), kata kerja wajib berbentuk <b>Verb 1 Murni (Base Form)</b> &rarr; <i>measure</i>.", "correction": "High-altitude weather balloons can <b>measure</b> atmospheric pressure, humidity, and wind speed across the stratosphere."}, {"id": 4, "module": 1, "moduleName": "Modul 1 • Posisi Kursi Noun", "type": "Structure (Incomplete Sentence)", "sentence": "The rapid ______ of lithium-ion battery technology has accelerated the global transition toward electric vehicles.", "options": {"A": "advance", "B": "advancement", "C": "advanced", "D": "advancing"}, "correct": "B", "whyWrong": {"A": "<b>(A) advance</b> umumnya berfungsi sebagai <i>Verb</i> atau kata benda hitungan yang kurang lazim di sini dibanding bentuk nomina proses berakhiran <b>-ment</b>.", "C": "<b>(C) advanced</b> adalah <i>Adjective / Verb 2</i>, sehingga membuat subjek kehilangan inti kata bendanya sebelum preposisi <code>of</code>.", "D": "<b>(D) advancing</b> adalah <i>Participle</i>, padahal posisi di antara artikel + kata sifat (<code>The rapid</code>) dan preposisi <code>of</code> adalah kursi resmi milik <b>Noun</b>."}, "rule": "<b>Detektor Tetangga Kiri & Kanan (Kursi Noun):</b> Jika di sebelah kiri terdapat <code>The + Adjective</code> (<code>The rapid</code>) dan di sebelah kanan terdapat preposisi <code>of</code>, bagian tengah wajib diisi <b>Noun (Kata Benda)</b> berakhiran <b>-ment</b> &rarr; <i>advancement</i>.", "correction": "The rapid <b>advancement</b> of lithium-ion battery technology has accelerated the global transition toward electric vehicles."}, {"id": 5, "module": 1, "moduleName": "Modul 1 • Preposition + Gerund (Verb-ing)", "type": "Structure (Incomplete Sentence)", "sentence": "Archaeologists use ground-penetrating radar for ______ buried temple foundations without disturbing the surrounding soil.", "options": {"A": "locate", "B": "location", "C": "locating", "D": "located"}, "correct": "C", "whyWrong": {"A": "<b>(A) locate</b> adalah <i>Verb 1</i> murni. Setelah kata depan (<i>preposition</i>) seperti <code>for</code>, kata kerja dilarang memakai bentuk V1.", "B": "<b>(B) location</b> adalah <i>Noun</i>. Jika memakai <i>location</i>, perlu preposisi penghubung tambahan (misalnya <i>the location of buried temple foundations</i>).", "D": "<b>(D) located</b> adalah <i>Verb 2 / Verb 3</i>, tidak dapat mengikuti preposisi <code>for</code> untuk mengambil objek langsung."}, "rule": "<b>Aturan Preposition + Gerund:</b> Tetangga kiri adalah preposisi <code>for</code> dan di sebelah kanan terdapat objek benda (<code>buried temple foundations</code>). Setelah preposisi (<i>for, in, on, by, of, without</i>), kata kerja aksi wajib diubah menjadi <b>Verb-ing (Gerund)</b> &rarr; <i>locating</i>.", "correction": "Archaeologists use ground-penetrating radar for <b>locating</b> buried temple foundations without disturbing the surrounding soil."}, {"id": 6, "module": 1, "moduleName": "Modul 1 • Adjective Sebelum Noun", "type": "Structure (Incomplete Sentence)", "sentence": "Coral reefs provide ______ habitats for roughly one-quarter of all known marine fish species.", "options": {"A": "essence", "B": "essentially", "C": "essential", "D": "essentials"}, "correct": "C", "whyWrong": {"A": "<b>(A) essence</b> adalah <i>Noun</i> (intipati/esensi), bukan kata sifat untuk menjelaskan benda <code>habitats</code>.", "B": "<b>(B) essentially</b> adalah <i>Adverb</i> (berakhiran <b>-ly</b>). Kata keterangan tidak digunakan langsung di depan kata benda untuk menerangkan sifat benda tersebut.", "D": "<b>(D) essentials</b> adalah <i>Noun</i> jamak. Ingat aturan emas: <b>Adjective tidak pernah memakai akhiran -s</b>."}, "rule": "<b>Posisi Kursi Adjective:</b> Tetangga kanan bagian kosong adalah kata benda jamak <code>habitats</code> (<i>Noun</i>). Kata yang bertugas menjelaskan kata benda di sebelah kanannya wajib berbentuk <b>Adjective</b> (akhiran <b>-ial</b>) &rarr; <i>essential</i>.", "correction": "Coral reefs provide <b>essential</b> habitats for roughly one-quarter of all known marine fish species."}, {"id": 7, "module": 1, "moduleName": "Modul 1 • Adverb vs Adjective Sebelum Noun", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Botanists discovered that <u>[A] densely</u> forests in tropical lowlands <u>[B] absorb</u> vast <u>[C] amounts</u> of atmospheric <u>[D] carbon</u>.", "options": {"A": "[A] densely", "B": "[B] absorb", "C": "[C] amounts", "D": "[D] carbon"}, "correct": "A", "whyWrong": {"B": "<b>[B] absorb</b> sudah benar sebagai kata kerja jamak (tanpa <i>-s</i>) untuk subjek jamak <i>forests</i>.", "C": "<b>[C] amounts</b> sudah benar sebagai kata benda jamak setelah kata sifat <i>vast</i>.", "D": "<b>[D] carbon</b> sudah benar sebagai kata benda inti setelah kata sifat <i>atmospheric</i>."}, "rule": "<b>Cek Tetangga Kanan:</b> Di sebelah kanan <code>[A] densely</code> terdapat kata benda <code>forests</code> (<i>Noun</i>). Yang berhak menjelaskan kata benda adalah <b>Adjective</b> (<i>dense</i>), bukan <i>Adverb (-ly)</i>.", "correction": "Botanists discovered that <b>dense</b> forests in tropical lowlands absorb vast amounts of atmospheric carbon."}, {"id": 8, "module": 1, "moduleName": "Modul 1 • Parallel Structure (Daftar Sejajar)", "type": "Written Expression (Pilih yang SALAH)", "sentence": "A well-designed architectural <u>[A] blueprint</u> must balance structural <u>[B] safety</u>, aesthetic appeal, and economic <u>[C] feasible</u> before <u>[D] construction</u> begins.", "options": {"A": "[A] blueprint", "B": "[B] safety", "C": "[C] feasible", "D": "[D] construction"}, "correct": "C", "whyWrong": {"A": "<b>[A] blueprint</b> sudah benar sebagai kata benda tunggal subjek kalimat.", "B": "<b>[B] safety</b> sudah benar sebagai <i>Noun</i> (akhiran <b>-ty</b>) setelah kata sifat <i>structural</i>.", "D": "<b>[D] construction</b> sudah benar sebagai <i>Noun</i> (akhiran <b>-tion</b>) yang menjadi subjek klausa setelah <i>before</i>."}, "rule": "<b>Aturan Parallel Structure:</b> Daftar objek yang dihubungkan oleh koma dan <code>and</code> harus memiliki kelas kata yang sama: <code>structural safety</code> (Noun), <code>aesthetic appeal</code> (Noun), dan <code>economic ___</code> (wajib <b>Noun</b>). Kata <code>feasible</code> (akhiran <b>-ible</b>) adalah <i>Adjective</i>, sehingga harus diubah menjadi <b>feasibility</b>.", "correction": "A well-designed architectural blueprint must balance structural safety, aesthetic appeal, and economic <b>feasibility</b> before construction begins."}, {"id": 9, "module": 1, "moduleName": "Modul 1 • Posisi Kursi Noun Setelah Preposisi + Adj", "type": "Written Expression (Pilih yang SALAH)", "sentence": "When volcanic ash <u>[A] settles</u> on agricultural fields, it <u>[B] gradually</u> supplies the soil with <u>[C] vital</u> <u>[D] nutritiously</u>.", "options": {"A": "[A] settles", "B": "[B] gradually", "C": "[C] vital", "D": "[D] nutritiously"}, "correct": "D", "whyWrong": {"A": "<b>[A] settles</b> sudah benar sebagai kata kerja tunggal berakhiran <i>-s</i> untuk subjek tak terhitung <i>volcanic ash</i>.", "B": "<b>[B] gradually</b> sudah benar sebagai <i>Adverb (-ly)</i> yang menjelaskan kata kerja <i>supplies</i>.", "C": "<b>[C] vital</b> sudah benar sebagai <i>Adjective</i> (akhiran <b>-al</b>) yang menjelaskan objek benda di sebelah kanannya."}, "rule": "<b>Posisi Kursi Noun Setelah Preposisi + Adjective:</b> Setelah preposisi <code>with</code> dan kata sifat <code>vital</code>, kalimat membutuhkan objek berupa <b>Noun (Kata Benda)</b> yaitu <b>nutrients</b> (atau <i>nutrition</i>), bukan <i>Adverb (-ly)</i> (<code>nutritiously</code>).", "correction": "When volcanic ash settles on agricultural fields, it gradually supplies the soil with vital <b>nutrients</b>."}, {"id": 10, "module": 1, "moduleName": "Modul 1 • Adverb Menjelaskan Verb", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Modern fiber-optic cables <u>[A] transmit</u> digital data <u>[B] rapid</u> across continents with <u>[C] minimal</u> signal <u>[D] loss</u>.", "options": {"A": "[A] transmit", "B": "[B] rapid", "C": "[C] minimal", "D": "[D] loss"}, "correct": "B", "whyWrong": {"A": "<b>[A] transmit</b> sudah benar sebagai kata kerja jamak untuk subjek jamak <i>Modern fiber-optic cables</i>.", "C": "<b>[C] minimal</b> sudah benar sebagai <i>Adjective</i> (akhiran <b>-al</b>) yang menerangkan <i>signal loss</i>.", "D": "<b>[D] loss</b> sudah benar sebagai kata benda inti di akhir frasa preposisi."}, "rule": "<b>Aturan Adverb Menjelaskan Verb:</b> Kata di posisi <code>[B]</code> menjelaskan cara kerja kata kerja <code>transmit</code> (mengirimkan dengan cepat). Kata sifat (<code>rapid</code>) tidak boleh menerangkan kata kerja; wajib diubah menjadi <b>Adverb (-ly)</b> &rarr; <b>rapidly</b>.", "correction": "Modern fiber-optic cables transmit digital data <b>rapidly</b> across continents with minimal signal loss."}, {"id": 11, "module": 2, "moduleName": "Modul 2 • Subject-Verb Agreement (Frasa Preposisi)", "type": "Structure (Incomplete Sentence)", "sentence": "The chemical composition of meteorites found in Antarctica ______ valuable clues about the early solar system.", "options": {"A": "provides", "B": "provide", "C": "providing", "D": "are providing"}, "correct": "A", "whyWrong": {"B": "<b>(B) provide</b> adalah kata kerja untuk subjek jamak. Kata jamak <i>meteorites</i> bukan subjek karena berada di belakang preposisi <i>of</i>.", "C": "<b>(C) providing</b> adalah <i>Verb-ing</i> tanpa <i>to be</i>, sehingga kalimat kehilangan kata kerja utamanya.", "D": "<b>(D) are providing</b> memakai <i>to be</i> jamak (<i>are</i>), bertentangan dengan subjek tunggal <code>The chemical composition</code>."}, "rule": "<b>Coret Frasa Preposisi:</b> Coret bagian <code>of meteorites found in Antarctica</code>. Inti subjeknya adalah <code>The chemical composition</code> (<b>tunggal</b>), sehingga kata kerja <i>Simple Present</i> wajib memakai akhiran <b>-s</b> &rarr; <i>provides</i>.", "correction": "The chemical composition of meteorites found in Antarctica <b>provides</b> valuable clues about the early solar system."}, {"id": 12, "module": 2, "moduleName": "Modul 2 • Subject-Verb Agreement (Subjek Jamak)", "type": "Structure (Incomplete Sentence)", "sentence": "Recent satellite observations of the shrinking polar ice cap ______ a sharp acceleration in summer melting.", "options": {"A": "indicates", "B": "is indicating", "C": "has indicated", "D": "indicate"}, "correct": "D", "whyWrong": {"A": "<b>(A) indicates</b> adalah kata kerja tunggal berakhiran <i>-s</i>. Jangan terkecoh oleh kata tunggal <i>ice cap</i> yang berada di dalam frasa preposisi <i>of...</i>.", "B": "<b>(B) is indicating</b> memakai <i>to be</i> tunggal (<i>is</i>), tidak cocok dengan subjek jamak <code>observations</code>.", "C": "<b>(C) has indicated</b> memakai kata kerja bantu tunggal (<i>has</i>), tidak cocok dengan subjek jamak."}, "rule": "<b>Coret Frasa Preposisi:</b> Coret <code>of the shrinking polar ice cap</code>. Inti subjeknya adalah <code>Recent satellite observations</code> (<b>jamak</b>, berakhiran <i>-s</i>), sehingga kata kerja <i>Simple Present</i> <b>tidak boleh</b> memakai akhiran <i>-s</i> &rarr; <i>indicate</i>.", "correction": "Recent satellite observations of the shrinking polar ice cap <b>indicate</b> a sharp acceleration in summer melting."}, {"id": 13, "module": 2, "moduleName": "Modul 2 • Passive Voice + Penanda Waktu Lampau", "type": "Structure (Incomplete Sentence)", "sentence": "In 1869, the first periodic table of chemical elements ______ by Russian chemist Dmitri Mendeleev.", "options": {"A": "published", "B": "was publishing", "C": "has been published", "D": "was published"}, "correct": "D", "whyWrong": {"A": "<b>(A) published</b> bermakna aktif ('menerbitkan'). Tabel periodik (<i>the first periodic table</i>) adalah benda yang diterbitkan, bukan pelaku.", "B": "<b>(B) was publishing</b> juga bermakna aktif ('sedang menerbitkan'), bertentangan dengan penanda pelaku <code>by Russian chemist...</code>.", "C": "<b>(C) has been published</b> adalah <i>Present Perfect</i> yang tidak boleh dipasangkan dengan tahun lampau spesifik seperti <code>In 1869</code>."}, "rule": "<b>Detektor Kalimat Pasif + Tahun Lampau:</b> Subjek benda mati (<i>the first periodic table</i>) + penanda pelaku <code>by ...</code> + tahun lampau spesifik <code>In 1869</code> = wajib pola pasif lampau tunggal <b>was + Verb 3</b> &rarr; <i>was published</i>.", "correction": "In 1869, the first periodic table of chemical elements <b>was published</b> by Russian chemist Dmitri Mendeleev."}, {"id": 14, "module": 2, "moduleName": "Modul 2 • Irregular Verbs dalam Kalimat Pasif", "type": "Structure (Incomplete Sentence)", "sentence": "During the Renaissance, hundreds of anatomical sketches ______ by Leonardo da Vinci to study human muscle structure.", "options": {"A": "were drew", "B": "were drawn", "C": "drew", "D": "have drew"}, "correct": "B", "whyWrong": {"A": "<b>(A) were drew</b> melanggar aturan dasar tata bahasa karena memasangkan <i>to be</i> (<code>were</code>) dengan <b>Verb 2</b> (<i>drew</i>).", "C": "<b>(C) drew</b> bermakna aktif ('menggambar'), sedangkan subjeknya adalah sketsa anatomi (benda yang digambar).", "D": "<b>(D) have drew</b> salah karena memasangkan <i>have</i> dengan Verb 2 (seharusnya Verb 3) dan bermakna aktif."}, "rule": "<b>Aturan To Be + Verb 3 (Irregular Verbs):</b> Subjek benda jamak (<i>hundreds of anatomical sketches</i>) + penanda pelaku <code>by Leonardo da Vinci</code> membutuhkan pola pasif lampau jamak <b>were + Verb 3</b> (<i>draw - drew - <b>drawn</b></i>).", "correction": "During the Renaissance, hundreds of anatomical sketches <b>were drawn</b> by Leonardo da Vinci to study human muscle structure."}, {"id": 15, "module": 2, "moduleName": "Modul 2 • Active vs Passive (Subjek Tunggal)", "type": "Structure (Incomplete Sentence)", "sentence": "Every year, a massive plume of mineral dust from the Sahara Desert ______ across the Atlantic Ocean toward the Amazon Basin.", "options": {"A": "blows", "B": "is blown", "C": "are blown", "D": "blowing"}, "correct": "B", "whyWrong": {"A": "<b>(A) blows</b> bermakna aktif ('meniup'). Gumpalan debu (<i>plume of mineral dust</i>) tidak meniup dirinya sendiri, melainkan tertiup/ditiup angin melintasi samudra.", "C": "<b>(C) are blown</b> menggunakan <i>to be</i> jamak (<i>are</i>), tidak cocok dengan subjek tunggal <code>a massive plume</code>.", "D": "<b>(D) blowing</b> adalah <i>Verb-ing</i> tanpa <i>to be</i>, sehingga kalimat tidak memiliki kata kerja utama."}, "rule": "<b>Gabungan Coret Preposisi & Makna Pasif:</b> Coret <code>of mineral dust from the Sahara Desert</code>. Inti subjeknya adalah <code>a massive plume</code> (<b>tunggal</b>) dan bermakna pasif ('tertiup/ditiup'), sehingga wajib menggunakan <b>is + Verb 3</b> &rarr; <i>is blown</i>.", "correction": "Every year, a massive plume of mineral dust from the Sahara Desert <b>is blown</b> across the Atlantic Ocean toward the Amazon Basin."}, {"id": 16, "module": 2, "moduleName": "Modul 2 • Pola 'One of the'", "type": "Structure (Incomplete Sentence)", "sentence": "One of the earliest surviving astronomical instruments ______ an ancient bronze astrolabe preserved in a museum in Oxford.", "options": {"A": "are", "B": "were", "C": "have been", "D": "is"}, "correct": "D", "whyWrong": {"A": "<b>(A) are</b> adalah kata kerja jamak. Jangan terkecoh oleh kata jamak <i>instruments</i> karena inti subjeknya adalah kata <code>One</code>.", "B": "<b>(B) were</b> adalah kata kerja lampau jamak, tidak sesuai dengan subjek tunggal <code>One</code> dan fakta masa kini.", "C": "<b>(C) have been</b> memakai kata kerja bantu jamak (<i>have</i>), bukan bentuk tunggal."}, "rule": "<b>Rumus Wajib 'One of the':</b> <code>One of the + [Kata Benda Jamak: instruments] + [Kata Kerja Tunggal: is]</code>. Inti subjeknya adalah kata paling depan yaitu <b>One</b> (tunggal).", "correction": "One of the earliest surviving astronomical instruments <b>is</b> an ancient bronze astrolabe preserved in a museum in Oxford."}, {"id": 17, "module": 2, "moduleName": "Modul 2 • Pelanggaran To Be + Verb 2", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Several <u>[A] historic</u> stained-glass windows <u>[B] were</u> <u>[C] broke</u> when a severe hailstorm <u>[D] struck</u> the cathedral.", "options": {"A": "[A] historic", "B": "[B] were", "C": "[C] broke", "D": "[D] struck"}, "correct": "C", "whyWrong": {"A": "<b>[A] historic</b> sudah benar sebagai <i>Adjective</i> (akhiran <b>-ic</b>) yang menerangkan <i>stained-glass windows</i>.", "B": "<b>[B] were</b> sudah benar sebagai <i>to be</i> lampau jamak untuk subjek jamak <i>windows</i>.", "D": "<b>[D] struck</b> sudah benar sebagai <b>Verb 2</b> (<i>strike - struck - struck</i>) untuk kejadian lampau."}, "rule": "<b>Pelanggaran Aturan To Be + Verb 2:</b> Keluarga <i>to be</i> (<code>were</code>) dilarang keras dipasangkan dengan <b>Verb 2</b> (<i>broke</i>). Kalimat pasif wajib memakai <b>Verb 3</b> (<i>break - broke - <b>broken</b></i>).", "correction": "Several historic stained-glass windows were <b>broken</b> when a severe hailstorm struck the cathedral."}, {"id": 18, "module": 2, "moduleName": "Modul 2 • Subject-Verb Agreement (Has vs Have)", "type": "Written Expression (Pilih yang SALAH)", "sentence": "The <u>[A] discovery</u> of microscopic fossils in ancient sedimentary rocks <u>[B] have</u> helped <u>[C] geologists</u> reconstruct Earth's <u>[D] early</u> climate.", "options": {"A": "[A] discovery", "B": "[B] have", "C": "[C] geologists", "D": "[D] early"}, "correct": "B", "whyWrong": {"A": "<b>[A] discovery</b> sudah benar sebagai kata benda inti subjek setelah artikel <i>The</i>.", "C": "<b>[C] geologists</b> sudah benar sebagai objek kata benda jamak setelah kata kerja <i>helped</i>.", "D": "<b>[D] early</b> sudah benar sebagai kata sifat yang menerangkan kata benda <i>climate</i>."}, "rule": "<b>Coret Frasa Preposisi:</b> Coret <code>of microscopic fossils in ancient sedimentary rocks</code>. Inti subjeknya adalah <code>The discovery</code> (<b>tunggal</b>), sehingga kata kerja bantu pada <code>[B] have</code> harus diganti menjadi bentuk tunggal <b>has</b>.", "correction": "The discovery of microscopic fossils in ancient sedimentary rocks <b>has</b> helped geologists reconstruct Earth's early climate."}, {"id": 19, "module": 2, "moduleName": "Modul 2 • Penanda Waktu Lampau vs Present Perfect", "type": "Written Expression (Pilih yang SALAH)", "sentence": "In 1953, Rosalind Franklin <u>[A] has</u> captured <u>[B] critical</u> X-ray diffraction images that <u>[C] revealed</u> the helical structure of <u>[D] DNA</u>.", "options": {"A": "[A] has", "B": "[B] critical", "C": "[C] revealed", "D": "[D] DNA"}, "correct": "A", "whyWrong": {"B": "<b>[B] critical</b> sudah benar sebagai <i>Adjective</i> (akhiran <b>-al</b>) yang menerangkan frasa benda <i>X-ray diffraction images</i>.", "C": "<b>[C] revealed</b> sudah benar sebagai kata kerja lampau (<i>Simple Past</i>) di dalam klausa <i>that</i>.", "D": "<b>[D] DNA</b> sudah benar sebagai kata benda inti di akhir frasa preposisi <i>of DNA</i>."}, "rule": "<b>Aturan Penanda Waktu Lampau Spesifik:</b> Keterangan waktu lampau yang pasti seperti <code>In 1953</code> dilarang dipasangkan dengan <i>Present Perfect</i> (<code>has captured</code>). Hapus kata <code>has</code> pada <code>[A]</code> agar menjadi <b>Simple Past (captured)</b>.", "correction": "In 1953, Rosalind Franklin <b>captured</b> critical X-ray diffraction images that revealed the helical structure of DNA."}, {"id": 20, "module": 2, "moduleName": "Modul 2 • Irregular Verbs (Was Chose vs Was Chosen)", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Because of its <u>[A] high</u> melting point, tungsten <u>[B] was</u> <u>[C] chose</u> as the primary filament material in early <u>[D] incandescent</u> lamps.", "options": {"A": "[A] high", "B": "[B] was", "C": "[C] chose", "D": "[D] incandescent"}, "correct": "C", "whyWrong": {"A": "<b>[A] high</b> sudah benar sebagai <i>Adjective</i> yang menerangkan <i>melting point</i>.", "B": "<b>[B] was</b> sudah benar sebagai <i>to be</i> lampau tunggal untuk subjek tunggal <i>tungsten</i>.", "D": "<b>[D] incandescent</b> sudah benar sebagai <i>Adjective</i> yang menerangkan kata benda <i>lamps</i>."}, "rule": "<b>Pelanggaran To Be + Verb 2:</b> Setelah <i>to be</i> (<code>was</code>), kalimat pasif wajib memakai bentuk <b>Verb 3</b> (<i>choose - chose - <b>chosen</b></i>), bukan <i>Verb 2</i> (<code>chose</code>).", "correction": "Because of its high melting point, tungsten was <b>chosen</b> as the primary filament material in early incandescent lamps."}, {"id": 21, "module": 3, "moduleName": "Modul 3 • Appositives (Keterangan Apit Dua Koma)", "type": "Structure (Incomplete Sentence)", "sentence": "Marie Curie, ______, became the first person to win Nobel Prizes in two different scientific fields.", "options": {"A": "she was a Polish-born physicist", "B": "a Polish-born physicist", "C": "was a Polish-born physicist", "D": "who a Polish-born physicist"}, "correct": "B", "whyWrong": {"A": "<b>(A) she was a Polish-born physicist</b> memasukkan Subject (<i>she</i>) dan Verb (<i>was</i>) baru tanpa ada kata hubung (<i>connector</i>), sehingga menyebabkan <i>double subject & double verb</i>.", "C": "<b>(C) was a Polish-born physicist</b> memasukkan kata kerja kedua (<i>was</i>) padahal kalimat sudah memiliki kata kerja utama <code>became</code>.", "D": "<b>(D) who a Polish-born physicist</b> salah karena setelah <i>connector</i> <code>who</code> tidak tersedia kata kerja (<i>was</i>)."}, "rule": "<b>Pola Appositive:</b> Kalimat sudah memiliki Subject (<i>Marie Curie</i>) dan Verb utama (<i>became</i>). Posisi di antara dua koma adalah <b>Appositive</b> yang hanya boleh diisi <b>Frasa Benda (Noun Phrase)</b> tanpa Subject dan tanpa Verb baru &rarr; <i>a Polish-born physicist</i>.", "correction": "Marie Curie, <b>a Polish-born physicist</b>, became the first person to win Nobel Prizes in two different scientific fields."}, {"id": 22, "module": 3, "moduleName": "Modul 3 • Connectors vs Prepositions (2 Klausa)", "type": "Structure (Incomplete Sentence)", "sentence": "Migratory birds can navigate across overcast skies ______ they detect subtle variations in Earth's magnetic field.", "options": {"A": "because", "B": "because of", "C": "despite", "D": "during"}, "correct": "A", "whyWrong": {"B": "<b>(B) because of</b> adalah <i>Preposition</i> yang hanya boleh diikuti frasa benda (<i>Noun Phrase</i>), bukan klausa lengkap (<code>they detect...</code>).", "C": "<b>(C) despite</b> adalah <i>Preposition</i> pertentangan yang diikuti frasa benda, bukan subjek + kata kerja.", "D": "<b>(D) during</b> adalah <i>Preposition</i> penunjuk waktu yang diikuti frasa benda, bukan klausa lengkap."}, "rule": "<b>Rumus Hitung Klausa (Connector = Verb - 1):</b> Kalimat memiliki 2 Verb utama (<code>can navigate</code> dan <code>detect</code>), sehingga wajib ada <b>1 Connector klausa</b> yang menyambungkan keduanya &rarr; <b>because</b>.", "correction": "Migratory birds can navigate across overcast skies <b>because</b> they detect subtle variations in Earth's magnetic field."}, {"id": 23, "module": 3, "moduleName": "Modul 3 • Present Participle vs Main Verb", "type": "Structure (Incomplete Sentence)", "sentence": "The tectonic plates ______ beneath the Pacific Ocean move at a rate of several centimeters per year.", "options": {"A": "lie", "B": "are lying", "C": "they lie", "D": "lying"}, "correct": "D", "whyWrong": {"A": "<b>(A) lie</b> adalah kata kerja utama (<i>Verb 1</i>). Karena di belakang kalimat sudah ada kata kerja utama <code>move</code> tanpa <i>connector</i>, pilihan ini menciptakan <i>double verb</i>.", "B": "<b>(B) are lying</b> juga merupakan kata kerja utama (<i>Present Continuous</i>), sehingga bertabrakan dengan kata kerja utama <code>move</code>.", "C": "<b>(C) they lie</b> menambahkan Subject dan Verb baru tanpa kata hubung."}, "rule": "<b>Detektor Participle (Penjelas Kata Benda):</b> Kalimat sudah memiliki 1 Subject (<i>The tectonic plates</i>) dan 1 Verb utama (<i>move</i>) tanpa <i>connector</i>. Bentuk <b>Verb-ing tanpa to be</b> (<code>lying</code> = 'yang terletak') berfungsi sebagai <i>Adjective / Participle</i>, bukan kata kerja utama.", "correction": "The tectonic plates <b>lying</b> beneath the Pacific Ocean move at a rate of several centimeters per year."}, {"id": 24, "module": 3, "moduleName": "Modul 3 • Past Participle vs Main Verb", "type": "Structure (Incomplete Sentence)", "sentence": "Solar radiation ______ by greenhouse gases warms the lower atmosphere and keeps Earth's surface habitable.", "options": {"A": "traps", "B": "is trapped", "C": "trapping", "D": "trapped"}, "correct": "D", "whyWrong": {"A": "<b>(A) traps</b> adalah kata kerja utama aktif. Kalimat sudah memiliki dua kata kerja utama (<code>warms ... and keeps ...</code>) tanpa <i>connector</i> klausa.", "B": "<b>(B) is trapped</b> adalah kata kerja utama pasif (<i>to be + V3</i>), sehingga menyebabkan <i>double verb</i> dengan <code>warms</code>.", "C": "<b>(C) trapping</b> bermakna aktif ('yang memerangkap'), padahal radiasi matahari dikenai tindakan pasif oleh gas rumah kaca (<code>by greenhouse gases</code>)."}, "rule": "<b>Past Participle (Verb 3 Tanpa To Be):</b> Ketika kata benda dikenai tindakan pasif (<i>radiasi yang terperangkap oleh gas rumah kaca</i>) dan kalimat sudah memiliki kata kerja utama (<code>warms ... and keeps</code>), gunakan <b>Verb 3 tanpa to be</b> &rarr; <i>trapped</i>.", "correction": "Solar radiation <b>trapped</b> by greenhouse gases warms the lower atmosphere and keeps Earth's surface habitable."}, {"id": 25, "module": 3, "moduleName": "Modul 3 • Preposition Sebelum Frasa Benda", "type": "Structure (Incomplete Sentence)", "sentence": "______ the extreme atmospheric pressure on Venus, unmanned space probes can survive on its surface for only a few hours.", "options": {"A": "Although", "B": "Even though", "C": "Despite", "D": "While"}, "correct": "C", "whyWrong": {"A": "<b>(A) Although</b> adalah <i>Connector</i> klausa yang wajib diikuti oleh <code>Subject + Verb</code>, sedangkan <code>the extreme atmospheric pressure on Venus</code> hanyalah frasa benda tanpa kata kerja.", "B": "<b>(B) Even though</b> adalah <i>Connector</i> klausa, sehingga membutuhkan kata kerja di dalam klausa pertamanya.", "D": "<b>(D) While</b> juga berfungsi sebagai <i>Connector</i> yang memerlukan <code>Subject + Verb</code>."}, "rule": "<b>Hitung Jumlah Verb Sebelum Memilih Penghubung:</b> Kalimat ini hanya memiliki <b>1 Verb utama</b> (<code>can survive</code>), dan bagian sebelum koma tidak memiliki kata kerja. Oleh karena itu, wajib memakai <b>Preposition</b> (<code>Despite</code> = meskipun), bukan <i>Connector</i>.", "correction": "<b>Despite</b> the extreme atmospheric pressure on Venus, unmanned space probes can survive on its surface for only a few hours."}, {"id": 26, "module": 3, "moduleName": "Modul 3 • Adjective Clause Connector", "type": "Structure (Incomplete Sentence)", "sentence": "Bioluminescent fungi produce a faint greenish glow ______ attracts nocturnal insects to help disperse their spores.", "options": {"A": "it", "B": "that", "C": "what", "D": "where"}, "correct": "B", "whyWrong": {"A": "<b>(A) it</b> adalah kata ganti (<i>pronoun</i>), bukan <i>connector</i>. Jika memakai <i>it</i>, terdapat 2 Verb (<code>produce</code> dan <code>attracts</code>) tanpa penghubung.", "C": "<b>(C) what</b> tidak digunakan sebagai <i>relative pronoun</i> di belakang kata benda yang sudah disebutkan (<code>a faint greenish glow</code>).", "D": "<b>(D) where</b> adalah penghubung keterangan tempat dan tidak bisa menjadi subjek langsung bagi kata kerja <code>attracts</code>."}, "rule": "<b>Connector + Subject dalam Adjective Clause:</b> Kalimat memiliki 2 Verb utama (<code>produce</code> dan <code>attracts</code>), sehingga membutuhkan <b>1 Connector sekaligus Subject</b> untuk kata kerja kedua yang merujuk pada benda <code>a faint greenish glow</code> &rarr; <b>that</b> (atau <i>which</i>).", "correction": "Bioluminescent fungi produce a faint greenish glow <b>that</b> attracts nocturnal insects to help disperse their spores."}, {"id": 27, "module": 3, "moduleName": "Modul 3 • Double Subject pada Noun Clause", "type": "Written Expression (Pilih yang SALAH)", "sentence": "<u>[A] How</u> monarch butterflies <u>[B] navigate</u> thousands of miles to the same winter roosts <u>[C] it remains</u> a fascinating subject of <u>[D] research</u>.", "options": {"A": "[A] How", "B": "[B] navigate", "C": "[C] it remains", "D": "[D] research"}, "correct": "C", "whyWrong": {"A": "<b>[A] How</b> sudah benar sebagai pembuka <i>Noun Clause</i> yang menjadi subjek kalimat.", "B": "<b>[B] navigate</b> sudah benar sebagai kata kerja jamak untuk subjek jamak <i>monarch butterflies</i>.", "D": "<b>[D] research</b> sudah benar sebagai objek kata benda setelah preposisi <i>of</i>."}, "rule": "<b>Jebakan Double Subject pada Noun Clause:</b> Klausa <code>How monarch butterflies navigate thousands of miles to the same winter roosts</code> sudah dihitung sebagai <b>satu Subject tunggal utuh</b>. Menambahkan kata ganti <code>it</code> pada <code>[C] it remains</code> menciptakan subjek ganda. Cukup gunakan <b>remains</b>.", "correction": "How monarch butterflies navigate thousands of miles to the same winter roosts <b>remains</b> a fascinating subject of research."}, {"id": 28, "module": 3, "moduleName": "Modul 3 • Double Verb Tanpa Connector", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Astronomers <u>[A] observed</u> a distant exoplanet <u>[B] orbits</u> its host star every three <u>[C] terrestrial</u> <u>[D] days</u>.", "options": {"A": "[A] observed", "B": "[B] orbits", "C": "[C] terrestrial", "D": "[D] days"}, "correct": "B", "whyWrong": {"A": "<b>[A] observed</b> sudah benar sebagai kata kerja utama lampau (<i>Simple Past</i>) untuk subjek <i>Astronomers</i>.", "C": "<b>[C] terrestrial</b> sudah benar sebagai <i>Adjective</i> (akhiran <b>-ial</b>) yang menerangkan <i>days</i>.", "D": "<b>[D] days</b> sudah benar dalam bentuk jamak setelah bilangan <i>three</i>."}, "rule": "<b>Pelanggaran Rumus Jumlah Klausa:</b> Kalimat sudah memiliki kata kerja utama <code>observed</code> dan tidak tersedia <i>connector</i>. Menaruh kata kerja utama kedua <code>orbits</code> pada <code>[B]</code> menyebabkan <i>double verb</i>. Ubah menjadi <i>Participle</i> (<b>orbiting</b>) atau tambahkan penghubung (<b>that orbits</b>).", "correction": "Astronomers observed a distant exoplanet <b>orbiting</b> its host star every three terrestrial days."}, {"id": 29, "module": 3, "moduleName": "Modul 3 • Preposition vs Connector (Because of vs Because)", "type": "Written Expression (Pilih yang SALAH)", "sentence": "<u>[A] Because of</u> glacial ice <u>[B] contains</u> trapped air bubbles, scientists can analyze the composition of <u>[C] ancient</u> <u>[D] atmospheres</u>.", "options": {"A": "[A] Because of", "B": "[B] contains", "C": "[C] ancient", "D": "[D] atmospheres"}, "correct": "A", "whyWrong": {"B": "<b>[B] contains</b> sudah benar sebagai kata kerja tunggal berakhiran <i>-s</i> untuk subjek tak terhitung <i>glacial ice</i>.", "C": "<b>[C] ancient</b> sudah benar sebagai <i>Adjective</i> yang menerangkan kata benda <i>atmospheres</i>.", "D": "<b>[D] atmospheres</b> sudah benar sebagai objek kata benda jamak di akhir frasa preposisi."}, "rule": "<b>Perbedaan Preposition dan Connector:</b> Di sebelah kanan <code>[A] Because of</code> terdapat klausa lengkap (Subject <code>glacial ice</code> + Verb <code>contains</code>). <i>Preposition</i> (<code>Because of</code>) hanya boleh diikuti frasa benda; untuk menghubungkan dua klausa wajib memakai <b>Connector (Because)</b>.", "correction": "<b>Because</b> glacial ice contains trapped air bubbles, scientists can analyze the composition of ancient atmospheres."}, {"id": 30, "module": 3, "moduleName": "Modul 3 • Relative Pronoun untuk Manusia (Who vs Which)", "type": "Written Expression (Pilih yang SALAH)", "sentence": "Cartographers <u>[A] which</u> specialize in marine navigation <u>[B] rely</u> on sonar bathymetry to <u>[C] chart</u> underwater <u>[D] ridges</u>.", "options": {"A": "[A] which", "B": "[B] rely", "C": "[C] chart", "D": "[D] ridges"}, "correct": "A", "whyWrong": {"B": "<b>[B] rely</b> sudah benar sebagai kata kerja utama jamak untuk subjek jamak <i>Cartographers</i>.", "C": "<b>[C] chart</b> sudah benar sebagai <i>Verb 1</i> (memetakan) setelah kata <i>to</i>.", "D": "<b>[D] ridges</b> sudah benar sebagai objek kata benda jamak setelah kata sifat <i>underwater</i>."}, "rule": "<b>Aturan Relative Pronoun (Who vs Which):</b> Kata hubung <code>which</code> hanya boleh merujuk pada benda mati, hewan, atau konsep. Karena merujuk pada <code>Cartographers</code> (ahli pemetaan = manusia), wajib menggunakan <b>who</b> (atau <i>that</i>).", "correction": "Cartographers <b>who</b> specialize in marine navigation rely on sonar bathymetry to chart underwater ridges."}];
+    const userAnswers = {};
+    let currentFilter = 'all';
+    let isShuffled = false;
+    let displayOrder = [...questionsData];
+
+    function renderQuestions() {
+        const container = document.getElementById('quiz-container');
+        container.innerHTML = '';
+
+        let filtered = displayOrder;
+        if (currentFilter === 'wrong') {
+            filtered = displayOrder.filter(q => userAnswers[q.id] && userAnswers[q.id] !== q.correct);
+        } else if (currentFilter !== 'all') {
+            filtered = displayOrder.filter(q => q.module === currentFilter);
+        }
+
+        if (filtered.length === 0) {
+            container.innerHTML = `<div class="empty-state">Belum ada soal pada kategori filter ini.</div>`;
+            return;
+        }
+
+        filtered.forEach((q, idx) => {
+            const chosen = userAnswers[q.id];
+            const isAnswered = Boolean(chosen);
+            const isCorrect = chosen === q.correct;
+
+            const card = document.createElement('div');
+            card.className = 'q-card' + (isAnswered ? (isCorrect ? ' answered-correct' : ' answered-wrong') : '');
+            card.id = `q-card-${q.id}`;
+
+            let optionsHtml = '';
+            ['A', 'B', 'C', 'D'].forEach(letter => {
+                let btnClass = 'option-btn';
+                let statusText = '';
+
+                if (isAnswered) {
+                    if (letter === q.correct) {
+                        btnClass += ' opt-correct';
+                        statusText = '✓ Jawaban Benar';
+                    } else if (letter === chosen && chosen !== q.correct) {
+                        btnClass += ' opt-wrong';
+                        statusText = '✗ Pilihan Anda';
+                    }
+                }
+
+                optionsHtml += `
+                    <button class="${btnClass}" ${isAnswered ? 'disabled' : ''} onclick="selectAnswer(${q.id}, '${letter}')">
+                        <span class="opt-left">
+                            <span class="opt-letter">${letter}</span>
+                            <span>${q.options[letter]}</span>
+                        </span>
+                        <span class="opt-status">${statusText}</span>
+                    </button>
+                `;
+            });
+
+            let evalHtml = '';
+            if (isAnswered) {
+                const evalClass = isCorrect ? 'eval-box show is-correct' : 'eval-box show is-wrong';
+                const titleHtml = isCorrect
+                    ? `✅ Tepat Sekali! Jawaban Anda (${chosen}) Benar.`
+                    : `❌ Kurang Tepat! Anda memilih (${chosen}), sedangkan jawaban yang benar adalah (${q.correct}).`;
+
+                const wrongDetailHtml = !isCorrect
+                    ? `<div class="eval-item wrong-reason"><b>Mengapa Pilihan (${chosen}) Salah?</b><br>${q.whyWrong[chosen]}</div>`
+                    : '';
+
+                evalHtml = `
+                    <div class="${evalClass}">
+                        <div class="eval-title">${titleHtml}</div>
+                        ${wrongDetailHtml}
+                        <div class="eval-item rule-box">${q.rule}</div>
+                        <div class="eval-item correct-sentence-box"><b>Kalimat Lengkap yang Tepat:</b><br>${q.correction}</div>
+                    </div>
+                `;
+            }
+
+            const labelNum = isShuffled ? `Soal #${idx + 1} (Asli #${q.id})` : `Soal #${q.id}`;
+
+            card.innerHTML = `
+                <div class="q-header">
+                    <div class="q-badges">
+                        <span class="badge-num">${labelNum}</span>
+                        <span class="badge-mod">${q.moduleName}</span>
+                        <span class="badge-type">${q.type}</span>
+                    </div>
+                    <button class="reset-single" onclick="resetSingle(${q.id})">Ulangi soal ini</button>
+                </div>
+                <div class="q-sentence">${q.sentence}</div>
+                <div class="options-grid">
+                    ${optionsHtml}
+                </div>
+                ${evalHtml}
+            `;
+
+            container.appendChild(card);
+        });
+    }
+
+    function selectAnswer(qId, letter) {
+        if (userAnswers[qId]) return;
+        userAnswers[qId] = letter;
+        updateStats();
+        renderQuestions();
+    }
+
+    function resetSingle(qId) {
+        delete userAnswers[qId];
+        updateStats();
+        renderQuestions();
+    }
+
+    function resetAll() {
+        for (const key in userAnswers) {
+            delete userAnswers[key];
+        }
+        updateStats();
+        renderQuestions();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterModule(mod, btnEl) {
+        currentFilter = mod;
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btnEl.classList.add('active');
+        renderQuestions();
+    }
+
+    function toggleShuffle() {
+        isShuffled = !isShuffled;
+        const btn = document.getElementById('btn-shuffle');
+        if (isShuffled) {
+            displayOrder = [...questionsData].sort(() => Math.random() - 0.5);
+            btn.textContent = '🔢 Urutkan Nomor';
+        } else {
+            displayOrder = [...questionsData];
+            btn.textContent = '🎲 Acak Urutan';
+        }
+        renderQuestions();
+    }
+
+    function toggleCheatSheet() {
+        document.getElementById('cheatsheet').classList.toggle('open');
+    }
+
+    function updateStats() {
+        const total = questionsData.length;
+        let answered = 0;
+        let correct = 0;
+        let wrong = 0;
+
+        questionsData.forEach(q => {
+            if (userAnswers[q.id]) {
+                answered++;
+                if (userAnswers[q.id] === q.correct) {
+                    correct++;
+                } else {
+                    wrong++;
+                }
+            }
+        });
+
+        const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+
+        document.getElementById('stat-answered').textContent = `Dijawab: ${answered} / ${total}`;
+        document.getElementById('stat-correct').textContent = `Benar: ${correct}`;
+        document.getElementById('stat-wrong').textContent = `Salah: ${wrong}`;
+        document.getElementById('stat-score').textContent = `Akurasi: ${pct}%`;
+        document.getElementById('btn-filter-wrong').textContent = `❌ Salah Saja (${wrong})`;
+    }
+
+    renderQuestions();
+</script>
+
+</body>
+</html>

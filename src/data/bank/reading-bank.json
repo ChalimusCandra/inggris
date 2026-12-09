@@ -1,0 +1,1992 @@
+[
+  {
+    "passageId": "read-p0-bioluminescence",
+    "title": "Bioluminescence in the Deep Ocean (Simulasi Modul 8)",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Reading Comprehension Strategies",
+    "difficulty": "menengah",
+    "source": "local_modul",
+    "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+    "paragraphs": [
+      "(1) Bioluminescence, the production and emission of light by a living organism, occurs widely in marine vertebrates and invertebrates, as well as in some fungi and terrestrial arthropods such as fireflies. (2) Unlike incandescence, which generates light through extreme heat, bioluminescence is a form of \"cold light\" in which less than twenty percent of the energy produces thermal radiation. (3) This light is created by a chemical reaction involving a light-emitting molecule called luciferin and an enzyme known as luciferase.",
+      "(4) In the perpetual darkness of the deep ocean—below two hundred meters, where sunlight cannot penetrate—bioluminescence serves several vital ecological functions. (5) Many deep-sea fish, such as the anglerfish, use glowing lures suspended in front of their mouths to attract unsuspecting prey. (6) Conversely, certain species of squid eject clouds of luminous fluid to startle and confuse predators, allowing the squid to escape into the darkness. (7) Other marine organisms utilize counter-illumination, matching the faint light filtering down from the ocean surface to erase their silhouettes when viewed from below."
+    ],
+    "questions": [
+      {
+        "id": "read-m8-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "Bioluminescence... occurs widely... chemical reaction... serves several vital ecological functions.",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "How fireflies produce light on land",
+          "B": "The chemical structure of luciferase enzymes",
+          "C": "The mechanism and functions of bioluminescence in nature",
+          "D": "Why sunlight cannot penetrate the deep ocean"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi Main Idea (Modul 8): Gabungkan gagasan kalimat pertama tiap paragraf. Paragraf 1 menjelaskan mekanisme kimia bioluminesensi dan Paragraf 2 menjelaskan fungsi ekologisnya.",
+          "correctReason": "(C) mencakup inti kedua paragraf secara utuh (mekanisme dan fungsi bioluminesensi di alam).",
+          "whyWrong": {
+            "A": "(A) terlalu sempit; fireflies hanya disebut sebagai satu contoh di kalimat 1.",
+            "B": "(B) terlalu sempit; luciferase hanya satu komponen kimia di kalimat 3.",
+            "D": "(D) hanya latar tempat di kalimat 4, bukan topik utama seluruh teks."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "In the perpetual darkness of the deep ocean—below two hundred meters, where sunlight cannot penetrate",
+        "prompt": "The word \"perpetual\" in sentence 4 is closest in meaning to:",
+        "options": {
+          "A": "temporary",
+          "B": "continuous",
+          "C": "artificial",
+          "D": "dangerous"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi Vocabulary in Context: Baca 1 kalimat utuh dan gunakan petunjuk sekitarnya ('below two hundred meters, where sunlight cannot penetrate').",
+          "correctReason": "(B) 'continuous' tepat karena di kedalaman di bawah 200 meter sinar matahari tidak pernah menembus sehingga kegelapannya berlangsung terus-menerus.",
+          "whyWrong": {
+            "A": "(A) 'temporary' (sementara) berlawanan dengan kondisi laut dalam yang tidak pernah menerima sinar matahari.",
+            "C": "(C) 'artificial' (buatan) tidak sesuai untuk kondisi alam laut dalam.",
+            "D": "(D) 'dangerous' (berbahaya) tidak menggantikan makna terus-menerus."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "bioluminescence is a form of \"cold light\" in which less than twenty percent of the energy produces thermal radiation.",
+        "prompt": "According to sentence 2, how does bioluminescence differ from incandescence?",
+        "options": {
+          "A": "Bioluminescence requires higher temperatures to emit light.",
+          "B": "Bioluminescence produces very little heat energy.",
+          "C": "Incandescence occurs only in marine invertebrates.",
+          "D": "Incandescence relies on the enzyme luciferase."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi Factual Detail: Scan kata kunci 'incandescence' di kalimat 2 lalu cari parafrasenya.",
+          "correctReason": "(B) memparafrasekan kalimat 2: 'less than twenty percent of the energy produces thermal radiation' (energi panas yang dihasilkan sangat sedikit).",
+          "whyWrong": {
+            "A": "(A) terbalik; justru incandescence menghasilkan cahaya lewat panas ekstrem, sedangkan bioluminescence disebut 'cold light'.",
+            "C": "(C) kalimat 1 menyebut makhluk laut untuk bioluminescence, bukan incandescence.",
+            "D": "(D) luciferase adalah enzim reaksi bioluminescence (kalimat 3), bukan incandescence."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "use glowing lures suspended in front of their mouths to attract unsuspecting prey.",
+        "prompt": "The word \"lures\" in sentence 5 could best be replaced by:",
+        "options": {
+          "A": "baits",
+          "B": "scales",
+          "C": "fins",
+          "D": "shadows"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks: Lihat fungsi benda tersebut pada kalimat 5 ('to attract unsuspecting prey').",
+          "correctReason": "(A) 'baits' (umpan) paling tepat menggantikan 'lures' yang dipakai di depan mulut anglerfish untuk memancing mangsa.",
+          "whyWrong": {
+            "B": "(B) 'scales' berarti sisik ikan.",
+            "C": "(C) 'fins' berarti sirip.",
+            "D": "(D) 'shadows' berarti bayangan, tidak digunakan untuk memancing mangsa."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "eject clouds of luminous fluid to startle and confuse predators",
+        "prompt": "The word \"startle\" in sentence 6 is closest in meaning to:",
+        "options": {
+          "A": "feed",
+          "B": "attract",
+          "C": "surprise",
+          "D": "guide"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Petunjuk Konteks Pasangan Kata: 'startle and confuse predators, allowing the squid to escape' menunjukkan reaksi kaget pemangsa.",
+          "correctReason": "(C) 'surprise' (mengejutkan) sejajar dengan 'confuse predators' saat cumi-cumi menyemburkan cairan bercahaya agar bisa kabur.",
+          "whyWrong": {
+            "A": "(A) 'feed' (memberi makan) berlawanan dengan tujuan melarikan diri dari pemangsa.",
+            "B": "(B) 'attract' (memikat) berlawanan dengan upaya menghindari pemangsa.",
+            "D": "(D) 'guide' (memandu) bertentangan dengan kata 'confuse'."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Cause-Effect)",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "to startle and confuse predators, allowing the squid to escape into the darkness.",
+        "prompt": "According to the passage, why do some squid release clouds of glowing fluid?",
+        "options": {
+          "A": "To illuminate their path toward the ocean surface",
+          "B": "To communicate with nearby mates",
+          "C": "To distract predators so they can flee",
+          "D": "To warm the surrounding seawater"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi Keyword Scanning: Cari kata kunci 'squid' di kalimat 6 dan cocokkan parafrase alasannya.",
+          "correctReason": "(C) memparafrasekan 'to startle and confuse predators, allowing the squid to escape into the darkness'.",
+          "whyWrong": {
+            "A": "(A) bukan untuk menerangi jalan ke permukaan laut.",
+            "B": "(B) teks tidak membahas komunikasi dengan pasangan.",
+            "D": "(D) cairan tersebut adalah cahaya dingin bioluminesensi, bukan untuk menghangatkan air."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "Other marine organisms utilize counter-illumination, matching the faint light filtering down from the ocean surface to erase their silhouettes",
+        "prompt": "The word \"their\" in sentence 7 refers to:",
+        "options": {
+          "A": "predators",
+          "B": "clouds of luminous fluid",
+          "C": "other marine organisms",
+          "D": "deep-sea fish"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi Pronoun Reference: Baca awal kalimat 7 dan cocokkan kata benda jamak terdekat sebelum 'their'.",
+          "correctReason": "(C) 'other marine organisms' adalah subjek jamak kalimat 7 yang melakukan counter-illumination untuk menyamarkan siluet tubuhnya sendiri.",
+          "whyWrong": {
+            "A": "(A) 'predators' muncul di kalimat 6, tidak sesuai dengan konteks kalimat 7.",
+            "B": "(B) 'clouds of luminous fluid' berada di kalimat 6 dan tidak memiliki siluet.",
+            "D": "(D) 'deep-sea fish' dibahas pada kalimat 5."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Negative Detail (NOT)",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "occurs widely in marine vertebrates and invertebrates, as well as in some fungi and terrestrial arthropods such as fireflies.",
+        "prompt": "Which of the following is NOT mentioned in the passage as an organism capable of bioluminescence?",
+        "options": {
+          "A": "Fireflies",
+          "B": "Certain fungi",
+          "C": "Anglerfish",
+          "D": "Deep-sea corals"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Strategi NOT/EXCEPT: Tiga opsi disebut secara eksplisit dalam bacaan, sedangkan satu opsi tidak pernah disebut.",
+          "correctReason": "(D) 'Deep-sea corals' tidak pernah disebut dalam teks (kalimat 1 menyebut fungi & fireflies; kalimat 5 menyebut anglerfish).",
+          "whyWrong": {
+            "A": "(A) 'fireflies' disebutkan langsung pada kalimat 1.",
+            "B": "(B) 'some fungi' disebutkan langsung pada kalimat 1.",
+            "C": "(C) 'anglerfish' disebutkan langsung pada kalimat 5."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Purpose)",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "to erase their silhouettes when viewed from below.",
+        "prompt": "What is the purpose of counter-illumination as described in sentence 7?",
+        "options": {
+          "A": "To blind predators swimming above the organism",
+          "B": "To camouflage the organism's outline from predators below",
+          "C": "To attract smaller fish toward the ocean surface",
+          "D": "To absorb solar radiation at depths below two hundred meters"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Cari kata kunci 'counter-illumination' di kalimat 7 dan pahami parafrase 'erase their silhouettes when viewed from below'.",
+          "correctReason": "(B) memparafrasekan 'erase their silhouettes when viewed from below' (menyamarkan garis bentuk tubuh dari pemangsa di bawahnya).",
+          "whyWrong": {
+            "A": "(A) bertujuan menyamarkan dari pandangan bawah ('viewed from below'), bukan membutakan pemangsa di atas.",
+            "C": "(C) memancing mangsa dilakukan anglerfish dengan lure (kalimat 5), bukan counter-illumination.",
+            "D": "(D) tidak menyerap radiasi matahari melainkan mencocokkan cahaya samar permukaan."
+          }
+        }
+      },
+      {
+        "id": "read-m8-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Line / Sentence Reference",
+        "difficulty": "menengah",
+        "source": "local_modul",
+        "sourceFile": "modul/modul_dasar_materi_8_strategi_cepat_reading_comprehension_dan_listening.md",
+        "readingPassageId": "read-p0-bioluminescence",
+        "evidenceQuote": "(3) This light is created by a chemical reaction involving a light-emitting molecule called luciferin and an enzyme known as luciferase.",
+        "prompt": "Where in the passage does the author explain the chemical components needed to produce biological light?",
+        "options": {
+          "A": "Sentence 1",
+          "B": "Sentence 3",
+          "C": "Sentence 5",
+          "D": "Sentence 7"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi Keyword Scanning: Cari kata kunci komponen kimia (luciferin & luciferase) pada kalimat bernomor.",
+          "correctReason": "(B) Sentence 3 secara langsung menjelaskan reaksi kimia yang melibatkan luciferin dan enzim luciferase.",
+          "whyWrong": {
+            "A": "(A) Sentence 1 hanya memperkenalkan definisi dan sebaran organisme.",
+            "C": "(C) Sentence 5 menjelaskan fungsi umpan cahaya pada anglerfish.",
+            "D": "(D) Sentence 7 menjelaskan teknik kamuflase counter-illumination."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-pdf-p1",
+    "title": "Passage 1: Native American Agriculture",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Native American Agriculture",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+    "paragraphs": [
+      "In past centuries, Native Americans living in the arid areas of what is now the southwestern United States relied on a variety of strategies to ensure the success of their agriculture. First and foremost, water was the critical factor. The soil was rich because there was little rain to leach out the minerals, but the low precipitation caused its own problems. Long periods of drought could have made agriculture impossible; on the other hand, a sudden flood could just as easily have destroyed a crop.",
+      "Several techniques were developed to solve the water problem. The simplest was to plant crops in the floodplains and wait for the annual floods to water the young crops. A less dangerous technique was to build dikes or dams to control the flooding. These dikes both protected the plants against excessive flooding and prevented the water from escaping too quickly once it had arrived. The Hopi people designed their fields in a checkerboard pattern, with many small dikes, each enclosing only one or two stalks of maize (corn), while other groups built a series of dams to control the floods. A third technique was to dig irrigation ditches to bring water from the rivers. Water was sometimes carried to the fields in jars, particularly if the season was dry. Some crops were planted where they could be watered directly by the runoff from cliff walls.",
+      "Another strategy Native Americans used to ensure a continuous food supply was to plant their crops in more than one place, hoping that if one crop failed, another would survive. However, since the soil was rich and not easily exhausted, the same patch of ground could be cultivated year after year, whereas in the woodlands of the eastern United States it was necessary to abandon a plot of ground after a few years of farming. In the Southwest, often two successive crops were planted each year.",
+      "It was a common southwestern practice to grow enough food so that some could be dried and stored for emergencies. If emergency supplies ran low, the people turned to the local wild plants. If these failed, they moved up into the mountains to gather the wild plants that might have survived in the cooler atmosphere."
+    ],
+    "numberedLines": [
+      "In past centuries, Native Americans living in the arid areas of what is now the",
+      "southwestern United States relied on a variety of strategies to ensure the success of",
+      "their agriculture. First and foremost, water was the critical factor. The soil was rich",
+      "because there was little rain to leach out the minerals, but the low precipitation",
+      "caused its own problems. Long periods of drought could have made agriculture impossible;",
+      "on the other hand, a sudden flood could just as easily have destroyed a crop.",
+      "Several techniques were developed to solve the water problem. The simplest was to plant",
+      "crops in the floodplains and wait for the annual floods to water the young crops. A less",
+      "dangerous technique was to build dikes or dams to control the flooding. These dikes both",
+      "protected the plants against excessive flooding and prevented the water from escaping",
+      "too quickly once it had arrived. The Hopi people designed their fields in a checkerboard",
+      "pattern, with many small dikes, each enclosing only one or two stalks of maize (corn),",
+      "while other groups built a series of dams to control the floods. A third technique was",
+      "to dig irrigation ditches to bring water from the rivers. Water was sometimes carried to",
+      "the fields in jars, particularly if the season was dry. Some crops were planted where",
+      "they could be watered directly by the runoff from cliff walls.",
+      "Another strategy Native Americans used to ensure a continuous food supply was to plant",
+      "their crops in more than one place, hoping that if one crop failed, another would",
+      "survive. However, since the soil was rich and not easily exhausted, the same patch of",
+      "ground could be cultivated year after year, whereas in the woodlands of the eastern",
+      "United States it was necessary to abandon a plot of ground after a few years of",
+      "farming. In the Southwest, often two successive crops were planted each year.",
+      "It was a common southwestern practice to grow enough food so that some could be",
+      "dried and stored for emergencies. If emergency supplies ran low, the people",
+      "turned to the local wild plants. If these failed, they moved up into the",
+      "mountains to gather the wild plants that might have survived in the cooler",
+      "atmosphere."
+    ],
+    "questions": [
+      {
+        "id": "read-pdf-p1-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main idea",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "The development of agriculture in the United States",
+          "B": "The importance of soil minerals",
+          "C": "The history of Native American settlements",
+          "D": "Native American methods of ensuring food supplies"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Main idea. Pilih jawaban yang mencakup keseluruhan isi bacaan.",
+          "correctReason": "(D) Native American methods of ensuring food supplies — Bacaan menjelaskan berbagai strategi masyarakat asli Amerika dalam menjaga ketersediaan makanan, seperti mengatur air, menanam di beberapa tempat, menyimpan hasil panen, dan mengumpulkan tumbuhan liar.",
+          "whyWrong": {
+            "A": "(A) terlalu luas dan tidak spesifik membahas metode bertahan hidup suku asli Amerika di Barat Daya.",
+            "B": "(B) hanya detail pendukung di paragraf 1 dan 3, bukan ide pokok keseluruhan bacaan.",
+            "C": "(C) bacaan membahas strategi pertanian dan pangan, bukan sejarah permukiman secara umum."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary atau synonym",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "The word “solve” in line 7 is closest in meaning to ...",
+        "options": {
+          "A": "Advance toward",
+          "B": "Prevent from",
+          "C": "Keep on",
+          "D": "Deal with"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Vocabulary atau synonym.",
+          "correctReason": "(D) Deal with — Solve berarti menyelesaikan atau mengatasi masalah. Maknanya paling dekat dengan deal with.",
+          "whyWrong": {
+            "A": "(A) 'Advance toward' berarti bergerak maju menuju sesuatu, tidak cocok dengan konteks mengatasi masalah air.",
+            "B": "(B) 'Prevent from' berarti mencegah, sedangkan masalah air justru harus diatasi/diselesaikan.",
+            "C": "(C) 'Keep on' berarti meneruskan, tidak tepat untuk menyelesaikan 'the water problem'."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "Farming in the floodplains was not ideal because ...",
+        "options": {
+          "A": "The amount of water could not be controlled",
+          "B": "The crops could be eaten by wild animals",
+          "C": "The floodplains were too remote to be cultivated",
+          "D": "The soil was too rich"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Detail information. Cari alasan yang dinyatakan dalam teks.",
+          "correctReason": "(A) The amount of water could not be controlled — Air di daerah dataran banjir sulit dikendalikan. Banjir yang terlalu besar dapat merusak tanaman, sedangkan kekeringan juga dapat menghambat pertanian.",
+          "whyWrong": {
+            "B": "(B) tidak ada pembahasan hewan liar memakan tanaman di dataran banjir.",
+            "C": "(C) dataran banjir justru metode paling sederhana untuk ditanami, bukan terlalu terpencil.",
+            "D": "(D) tanah yang kaya mineral adalah keuntungan, bukan alasan mengapa dataran banjir bermasalah."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "The word “enclosing” in line 12 is closest in meaning to ...",
+        "options": {
+          "A": "Extending",
+          "B": "Advancing",
+          "C": "Surrounding",
+          "D": "Protecting"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Vocabulary in context.",
+          "correctReason": "(C) Surrounding — Enclosing berarti mengelilingi atau membatasi suatu area. Kata yang paling dekat adalah surrounding.",
+          "whyWrong": {
+            "A": "(A) 'Extending' berarti memperpanjang atau memperluas, bukan memagari/mengelilingi.",
+            "B": "(B) 'Advancing' berarti memajukan.",
+            "D": "(D) 'Protecting' berarti melindungi; di sini tanggul kecil mengelilingi satu atau dua batang jagung secara fisik ('surrounding')."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "The word “they” in line 16 refers to ...",
+        "options": {
+          "A": "Fields",
+          "B": "Dikes",
+          "C": "Crops",
+          "D": "Rivers"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Reference. Cari kata benda yang dirujuk oleh pronoun.",
+          "correctReason": "(C) Crops — Kata they merujuk pada tanaman yang ditanam di beberapa tempat. Tujuannya agar tanaman lain tetap dapat dipanen jika salah satu tanaman gagal.",
+          "whyWrong": {
+            "A": "(A) 'Fields' (ladang) bukan hal yang dimaksud sebagai salah satu tanaman yang gagal panen.",
+            "B": "(B) 'Dikes' (tanggul) adalah alat pengatur air di paragraf sebelumnya, bukan 'one crop... another'.",
+            "D": "(D) 'Rivers' (sungai) tidak sesuai konteks penanaman di beberapa lokasi agar tanaman lain bertahan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Cause and effect",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "Why did farmers in the Southwest plant their crops in several places?",
+        "options": {
+          "A": "They wanted to increase the amount of food.",
+          "B": "They feared that one of the crops might fail.",
+          "C": "They wanted to grow crops in the mountains.",
+          "D": "They wanted to grow crops all year."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Cause and effect.",
+          "correctReason": "(B) They feared that one of the crops might fail. — Petani menanam tanaman di beberapa lokasi untuk mengurangi risiko kegagalan panen. Jika satu tanaman gagal, tanaman di lokasi lain diharapkan tetap tumbuh.",
+          "whyWrong": {
+            "A": "(A) alasan utamanya adalah manajemen risiko jika satu gagal, bukan sekadar memperbanyak jumlah panen.",
+            "C": "(C) mereka baru naik ke pegunungan mencari tumbuhan liar saat persediaan darurat menipis, bukan menanam di sana.",
+            "D": "(D) penanaman berturut-turut dua kali setahun dibahas di paragraf terpisah karena kesuburan tanah."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "The word “patch” in line 19 is closest in meaning to ...",
+        "options": {
+          "A": "Type",
+          "B": "Level",
+          "C": "Group",
+          "D": "Piece"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Vocabulary in context.",
+          "correctReason": "(D) Piece — Patch of ground berarti sebidang atau bagian kecil dari tanah. Jadi, maknanya paling dekat dengan piece.",
+          "whyWrong": {
+            "A": "(A) 'Type' berarti jenis, tidak cocok dengan 'same patch of ground' (bidang tanah yang sama).",
+            "B": "(B) 'Level' berarti tingkatan.",
+            "C": "(C) 'Group' berarti kelompok."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information dan cause-effect",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "Why did farmers in the eastern woodlands periodically abandon their fields?",
+        "options": {
+          "A": "Seasonal flooding made agriculture impossible.",
+          "B": "The soil contained too much water.",
+          "C": "They wanted a longer growing season.",
+          "D": "The minerals in the soil were exhausted."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Detail information dan cause-effect.",
+          "correctReason": "(D) The minerals in the soil were exhausted. — Tanah yang terus digunakan untuk pertanian dapat kehilangan mineral atau unsur hara. Akibatnya, tanah menjadi kurang subur dan perlu ditinggalkan.",
+          "whyWrong": {
+            "A": "(A) banjir musiman adalah kondisi wilayah Barat Daya, bukan hutan wilayah timur.",
+            "B": "(B) tidak disebutkan tanah di wilayah timur kelebihan air.",
+            "C": "(C) bukan soal memperpanjang musim tanam, melainkan karena unsur hara tanah habis."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "What did farmers in the Southwest do when a crop failed?",
+        "options": {
+          "A": "They planted in the eastern woodlands.",
+          "B": "They gathered food from wild plants.",
+          "C": "They moved away from the area.",
+          "D": "They redesigned their fields for the next season."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Detail information.",
+          "correctReason": "(B) They gathered food from wild plants. — Bacaan menyebutkan bahwa ketika persediaan makanan menipis, masyarakat memanfaatkan tumbuhan liar di sekitar mereka.",
+          "whyWrong": {
+            "A": "(A) mereka tidak pindah menanam ke hutan wilayah timur.",
+            "C": "(C) mereka tidak meninggalkan wilayahnya secara permanen, hanya mencari tumbuhan liar lokal atau ke pegunungan saat darurat.",
+            "D": "(D) bacaan tidak menyebut desain ulang ladang sebagai tindakan langsung saat panen gagal."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p1-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p1",
+        "prompt": "Farmers in the Southwest would have benefited most from which of the following?",
+        "options": {
+          "A": "Deeper floodplains",
+          "B": "Cooler mountain soil",
+          "C": "Regular rain",
+          "D": "Larger storage jars"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Inference. Pilih kesimpulan yang paling masuk akal berdasarkan bacaan.",
+          "correctReason": "(C) Regular rain — Hujan yang teratur akan membantu menyediakan air bagi tanaman. Kondisi ini dapat mengurangi risiko kekeringan sekaligus mendukung pertumbuhan tanaman.",
+          "whyWrong": {
+            "A": "(A) dataran banjir yang lebih dalam tidak mengatasi masalah kekeringan dan justru berisiko banjir lebih parah.",
+            "B": "(B) tanah pegunungan yang dingin tidak disebut sebagai kebutuhan utama pertanian mereka.",
+            "D": "(D) guci penyimpan air hanya cara darurat berskala kecil, jauh kalah efektif dibanding hujan teratur."
+          }
+        },
+        "optionsCompletedByApp": true
+      }
+    ]
+  },
+  {
+    "passageId": "read-pdf-p2",
+    "title": "Passage 2: Marianne Moore",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Marianne Moore",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+    "paragraphs": [
+      "Marianne Moore (1887–1972) once said that her writing could be called poetry only because there was no other name for it. Indeed, her poems appear to be extremely compressed essays that happen to be printed in jagged lines on the page. Her subjects were varied: animals, laborers, artists, and the craft of poetry. From her general reading came quotations that she found striking or insightful. She included these in her poems, scrupulously enclosed in quotation marks, and sometimes identified in footnotes. Of this practice, she wrote, “Why the many quotation marks?” I am asked. “When a thing has been said so well that it could not be said better, why paraphrase it? Hence my writing is, if not a cabinet of fossils, a kind of collection of flies in amber.” Close observation and concentration on detail are the methods of her poetry.",
+      "Marianne Moore grew up in Kirkwood, Missouri, near St. Louis. After graduation from Bryn Mawr College in 1909, she taught commercial subjects at the Indian School in Carlisle, Pennsylvania. Later she became a librarian in New York City. During the 1920s she was editor of The Dial, an important literary magazine of the period. She lived quietly all her life, mostly in Brooklyn, New York. She spent a lot of time at the Bronx Zoo, fascinated by animals. Her admiration of the Brooklyn Dodgers baseball team—before the team moved to Los Angeles—was widely known.",
+      "Her first book of poems was published in London in 1921 by a group of friends associated with the Imagist movement. From that time on, her poetry has been read with interest by succeeding generations of poets and readers. In 1952 she was awarded the Pulitzer Prize for her Collected Poems. She wrote that she did not write poetry “for money or fame. To earn a living is needful, but it can be done in routine ways. One writes because one has a burning desire to objectify what it is indispensable to one’s happiness to express.”"
+    ],
+    "numberedLines": [
+      "Marianne Moore (1887–1972) once said that her writing could be called poetry only because there",
+      "was no other name for it. Indeed, her poems appear to be extremely compressed essays that happen",
+      "to be printed in jagged lines on the page. Her subjects were varied: animals, laborers, artists,",
+      "and the craft of poetry. From her general reading came quotations that she found striking or",
+      "insightful. She included these in her poems, scrupulously enclosed in quotation marks, and",
+      "sometimes identified in footnotes. Of this practice, she wrote, “Why the many quotation",
+      "marks?” I am asked. “When a thing has been said so well that it could not be said better, why",
+      "paraphrase it? Hence my writing is, if not a cabinet of fossils, a kind of collection of",
+      "flies in amber.” Close observation and concentration on detail are the methods of her poetry.",
+      "Marianne Moore grew up in Kirkwood, Missouri, near St. Louis. After graduation from Bryn Mawr",
+      "College in 1909, she taught commercial subjects at the Indian School in Carlisle, Pennsylvania.",
+      "Later she became a librarian in New York City. During the 1920s she was editor of The Dial, an",
+      "important literary magazine of the period. She lived quietly all her life, mostly in Brooklyn, New",
+      "York. She spent a lot of time at the Bronx Zoo, fascinated by animals. Her admiration of the",
+      "Brooklyn Dodgers baseball team—before the team moved to Los Angeles—was widely known.",
+      "Her first book of poems was published in London in 1921 by",
+      "a group of friends associated with the Imagist movement. From",
+      "that time on, her poetry has been read with interest by",
+      "succeeding generations of poets and readers. In 1952 she was awarded the Pulitzer Prize for her Collected Poems. She wrote that she did not write",
+      "poetry “for money or fame. To earn a living is needful, but it can be done in routine ways. One writes because one has a burning desire to objectify",
+      "what it is indispensable to one’s happiness to express.”"
+    ],
+    "questions": [
+      {
+        "id": "read-pdf-p2-q11",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main idea",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "What is the passage mainly about?",
+        "options": {
+          "A": "The influence of the Imagists on Marianne Moore",
+          "B": "Her poetry and the poets of the 1920s",
+          "C": "The use of quotations in poetry",
+          "D": "Marianne Moore’s life and work"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Main idea.",
+          "correctReason": "(D) Marianne Moore’s life and work — Bacaan membahas karakteristik puisi, kehidupan, pekerjaan, dan perjalanan karier Marianne Moore.",
+          "whyWrong": {
+            "A": "(A) pengaruh Imagist hanya dibahas singkat pada paragraf 3, terlalu sempit.",
+            "B": "(B) bacaan fokus pada sosok Marianne Moore sendiri, bukan para penyair tahun 1920-an.",
+            "C": "(C) penggunaan kutipan hanya bagian dari metode puisinya di paragraf 1."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q12",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "Which of the following can be inferred about Moore’s poems?",
+        "options": {
+          "A": "They are better known in Europe than in the United States.",
+          "B": "They do not use traditional verse forms.",
+          "C": "They were all published in The Dial.",
+          "D": "They tend to be abstract."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Inference.",
+          "correctReason": "(B) They do not use traditional verse forms. — Puisi Moore digambarkan seperti esai yang dicetak dalam baris-baris tidak beraturan. Hal ini menunjukkan bahwa puisinya tidak selalu menggunakan bentuk puisi tradisional.",
+          "whyWrong": {
+            "A": "(A) hanya buku pertamanya yang terbit di London; bacaan tidak membandingkan popularitasnya di Eropa vs AS.",
+            "C": "(C) The Dial adalah majalah tempat ia menjadi editor, bukan penerbit seluruh puisinya.",
+            "D": "(D) bacaan justru menyatakan metode puisinya adalah 'close observation and concentration on detail', bukan abstrak."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q13",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "EXCEPT question",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "According to the passage, Moore wrote about all of the following EXCEPT ...",
+        "options": {
+          "A": "Artists",
+          "B": "Animals",
+          "C": "Fossils",
+          "D": "Workers"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: EXCEPT question. Pilih yang tidak disebutkan sebagai jawaban.",
+          "correctReason": "(C) Fossils — Seniman, hewan, dan pekerja disebutkan sebagai tema puisinya. Fosil hanya muncul dalam ungkapan perbandingan cabinet of fossils, bukan sebagai tema puisi yang disebutkan.",
+          "whyWrong": {
+            "A": "(A) 'artists' disebutkan langsung pada kalimat 'Her subjects were varied: animals, laborers, artists...'.",
+            "B": "(B) 'animals' disebutkan sebagai salah satu subjek puisinya.",
+            "D": "(D) 'workers' merupakan sinonim dari 'laborers' yang tercantum dalam bacaan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q14",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information dan vocabulary in context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "What does Moore refer to as “flies in amber” in line 9?",
+        "options": {
+          "A": "A common image in her poetry",
+          "B": "Poetry in the twentieth century",
+          "C": "Concentration on detail",
+          "D": "Quotations within her poetry"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Detail information dan vocabulary in context.",
+          "correctReason": "(D) Quotations within her poetry — Ungkapan tersebut digunakan untuk menggambarkan tulisan Moore yang menyimpan kutipan-kutipan yang dianggap menarik atau tepat.",
+          "whyWrong": {
+            "A": "(A) 'flies in amber' bukan citra umum dalam puisinya, melainkan metafora tulisannya sendiri.",
+            "B": "(B) ia menjelaskan praktik kutipannya sendiri, bukan puisi abad ke-20 secara umum.",
+            "C": "(C) 'concentration on detail' disebut di kalimat berikutnya sebagai metodenya, bukan arti kiasan 'flies in amber'."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q15",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "EXCEPT question",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "Which of the following occupations was NOT mentioned as one of Moore’s occupations?",
+        "options": {
+          "A": "Commercial artist",
+          "B": "Magazine editor",
+          "C": "Librarian",
+          "D": "Teacher"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: EXCEPT question.",
+          "correctReason": "(A) Commercial artist — Moore pernah mengajar mata pelajaran komersial, menjadi pustakawan, dan editor majalah. Commercial artist bukan pekerjaan yang disebutkan.",
+          "whyWrong": {
+            "B": "(B) ia menjadi editor majalah sastra The Dial pada tahun 1920-an.",
+            "C": "(C) ia bekerja sebagai pustakawan (librarian) di New York City.",
+            "D": "(D) ia mengajar mata pelajaran komersial di Indian School, Carlisle."
+          }
+        },
+        "optionsCompletedByApp": true
+      },
+      {
+        "id": "read-pdf-p2-q16",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "The word “period” in line 13 is closest in meaning to ...",
+        "options": {
+          "A": "Preservation",
+          "B": "School",
+          "C": "Region",
+          "D": "Time"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(D) Time — Period berarti masa atau kurun waktu. Dalam konteks bacaan, kata tersebut mengacu pada masa ketika majalah The Dial menjadi majalah sastra penting.",
+          "whyWrong": {
+            "A": "(A) 'Preservation' berarti pelestarian.",
+            "B": "(B) 'School' berarti sekolah atau aliran.",
+            "C": "(C) 'Region' berarti wilayah."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q17",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "Where did Moore spend most of her adult life?",
+        "options": {
+          "A": "In Kirkwood",
+          "B": "In Brooklyn",
+          "C": "In Los Angeles",
+          "D": "In Carlisle"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Detail information.",
+          "correctReason": "(B) In Brooklyn — Bacaan menyatakan bahwa Moore menghabiskan sebagian besar hidupnya di Brooklyn, New York.",
+          "whyWrong": {
+            "A": "(A) Kirkwood, Missouri adalah tempat ia tumbuh dewasa (masa kecil/remaja), bukan sebagian besar masa dewasanya.",
+            "C": "(C) Los Angeles hanya disebut sebagai kota tujuan pindahnya tim bisbol Dodgers.",
+            "D": "(D) Carlisle adalah tempat ia sempat mengajar setelah lulus kuliah tahun 1909."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q18",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "The word “succeeding” in line 19 is closest in meaning to ...",
+        "options": {
+          "A": "Inheriting",
+          "B": "Prospering",
+          "C": "Diverse",
+          "D": "Later"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Vocabulary in context.",
+          "correctReason": "(D) Later — Succeeding generations berarti generasi-generasi berikutnya atau generasi yang datang setelahnya.",
+          "whyWrong": {
+            "A": "(A) 'Inheriting' berarti mewarisi.",
+            "B": "(B) 'Prospering' berarti menjadi makmur/berhasil.",
+            "C": "(C) 'Diverse' berarti beragam."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q19",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "The word “it” in line 21 refers to ...",
+        "options": {
+          "A": "Writing poetry",
+          "B": "Becoming famous",
+          "C": "Earning a living",
+          "D": "Attracting readers"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Reference.",
+          "correctReason": "(A) Writing poetry — Kata it merujuk pada aktivitas menulis puisi yang sedang dijelaskan Moore.",
+          "whyWrong": {
+            "B": "(B) dalam kutipan tersebut Moore justru menolak motivasi mengejar ketenaran ('not write poetry for money or fame').",
+            "C": "(C) 'earning a living' disebut terpisah sebagai hal yang bisa dilakukan dengan cara rutin biasa.",
+            "D": "(D) menarik pembaca tidak disebut pada kalimat kutipan tersebut."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p2-q20",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p2",
+        "prompt": "It can be inferred from the passage that Moore wrote because she ...",
+        "options": {
+          "A": "Wanted to win awards",
+          "B": "Was dissatisfied with what others wrote",
+          "C": "Felt a need to express herself",
+          "D": "Wanted to raise money for the Bronx Zoo"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Inference.",
+          "correctReason": "(C) Felt a need to express herself — Moore mengatakan bahwa seseorang menulis karena memiliki dorongan kuat untuk mengungkapkan sesuatu yang penting bagi kebahagiaannya.",
+          "whyWrong": {
+            "A": "(A) meski meraih Pulitzer Prize pada 1952, ia menegaskan menulis bukan demi uang maupun ketenaran.",
+            "B": "(B) ia justru banyak mengutip tulisan orang lain karena menganggap hal itu sudah diungkapkan dengan sangat baik.",
+            "D": "(D) ia sering mengunjungi Kebun Binatang Bronx karena tertarik pada hewan, bukan untuk menggalang dana."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-pdf-p3",
+    "title": "Passage 3: Fish Locomotion",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Fish Locomotion",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+    "paragraphs": [
+      "Different fish species swim in different ways. Beginning in the 1920s, careful efforts have been made to classify and measure these various means of locomotion. Although the nomenclature and mathematics used to describe fish locomotion have become quite complex, the basic classification system is still largely the same as it was first outlined.",
+      "The simplest type of swim is “eel-form” (technically, “anguilliform,” after the common eel Anguilla). As the name suggests, this swimming motion involves undulations, or wave-like motions, of the whole length of the fish’s body, the amplitude of the undulation increasing toward the tail. These undulating motions generate a backward thrust of the body against the water, thereby driving it forward. Eel-form swimming is effective but not particularly efficient because the undulations increase the drag, or resistance in the water. It is employed, therefore, mostly by bottom dwellers that do not move quickly or efficiently. Not only eels but also blennies swim this way, as do flounders, which undulate vertically, top to bottom, rather than horizontally, and certain slow-moving sharks, such as the nurse and wobbegong shark.",
+      "Most roaming predators display “jack-form” swimming (technically, “carangiform,” after the Carangidae family, which includes jacks, scads, and pompanos). Although there is some variation, in general they have certain features in common: a head like the nose of an aircraft, often sloping down on the top, and a tapered posterior that ends in a forked tail. That portion of the body that connects with the forked tail is narrowed.",
+      "A jack, like other carangiform swimmers, is adapted for acceleration. It thrusts its rather stiff body from side to side, creating propulsion without much waving of the body, encountering less resistance than eel-form undulations produce. The forked pattern of the tail reduces drag; the narrowed portion of the body connected to the tail minimizes recoil, and thus helps keep the body still. Jack-form fish are efficient swimmers, as they must be to catch their prey.",
+      "The least efficient swimmers are those that move trunkfish style (technically, after the family Ostraciidae, which includes trunkfishes and cowfishes). They use their tails for propulsion, but in so inept and clumsy a manner that speed is not their objective. Puffer fish and porcupine fish swim in this style. Because they cannot swim at high speed, they must depend on body armor or the secretion of poisonous substances for protection."
+    ],
+    "numberedLines": [
+      "Different fish species swim in different ways. Beginning in the 1920s,",
+      "careful efforts have been made to classify and measure these various means",
+      "of locomotion. Although the nomenclature and mathematics used to describe",
+      "fish locomotion have become quite complex, the basic classification system",
+      "is still largely the same as it was first outlined.",
+      "The simplest type of swim is “eel-form” (technically, “anguilliform,” after the common",
+      "eel Anguilla). As the name suggests, this swimming motion involves undulations, or",
+      "wave-like motions, of the whole length of the fish’s body, the amplitude of the",
+      "undulation increasing toward the tail. These undulating motions generate a backward",
+      "thrust of the body against the water, thereby driving it forward. Eel-form swimming is",
+      "effective but not particularly efficient because the undulations increase the drag, or",
+      "resistance in the water. It is employed, therefore, mostly by bottom dwellers that do",
+      "not move quickly or efficiently. Not only eels but also blennies swim this way, as do",
+      "flounders, which undulate vertically, top to bottom, rather than horizontally, and",
+      "certain slow-moving sharks, such as the nurse and wobbegong shark.",
+      "Most roaming predators display “jack-form” swimming (technically,",
+      "“carangiform,” after the Carangidae family, which includes jacks, scads, and",
+      "pompanos). Although there is some variation, in general they have certain",
+      "features in common: a head like the nose of an aircraft, often sloping down",
+      "on the top, and a tapered posterior that ends in a forked tail. That portion",
+      "of the body that connects with the forked tail is narrowed.",
+      "A jack, like other carangiform swimmers, is adapted for acceleration. It thrusts",
+      "its rather stiff body from side to side, creating propulsion without much waving",
+      "of the body, encountering less resistance than eel-form undulations produce. The",
+      "forked pattern of the tail reduces drag; the narrowed portion of the body",
+      "connected to the tail minimizes recoil, and thus helps keep the body still.",
+      "Jack-form fish are efficient swimmers, as they must be to catch their prey.",
+      "The least efficient swimmers are those that move trunkfish style (technically, after the",
+      "family Ostraciidae, which includes trunkfishes and cowfishes). They use their tails for",
+      "propulsion, but in so inept and clumsy a manner that speed is not their objective.",
+      "Puffer fish and porcupine fish swim in this style. Because they cannot swim at high",
+      "speed, they must depend on body armor or the secretion of poisonous substances for",
+      "protection."
+    ],
+    "questions": [
+      {
+        "id": "read-pdf-p3-q21",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "The word “suggests” in line 7 is closest in meaning to ...",
+        "options": {
+          "A": "Implies",
+          "B": "Demands",
+          "C": "Describes",
+          "D": "Compares"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(A) Implies — Suggests berarti mengisyaratkan atau menunjukkan suatu hal secara tidak langsung. Maknanya dekat dengan implies.",
+          "whyWrong": {
+            "B": "(B) 'Demands' berarti menuntut, terlalu kuat untuk konteks nama yang mengisyaratkan ciri gerak.",
+            "C": "(C) 'Describes' kurang tepat dibanding 'implies' dalam padanan sinonim TOEFL untuk 'suggests'.",
+            "D": "(D) 'Compares' berarti membandingkan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q22",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "The word “it” in line 10 refers to ...",
+        "options": {
+          "A": "Tail",
+          "B": "Thrust",
+          "C": "Body",
+          "D": "Water"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Reference.",
+          "correctReason": "(C) Body — Kata it merujuk pada tubuh ikan yang didorong ke depan oleh gerakan berenang.",
+          "whyWrong": {
+            "A": "(A) 'Tail' muncul di kalimat sebelumnya, sedangkan subjek terdekat yang didorong maju terhadap air adalah 'the body'.",
+            "B": "(B) 'Thrust' (daya dorong) yang mendorong benda tersebut maju, bukan yang didorong maju.",
+            "D": "(D) 'Water' adalah media penahan dorongan ('against the water'), bukan yang didorong ke depan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q23",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information dan cause-effect",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "Which of the following does the author mention as the cause of the eel’s inefficient swimming style?",
+        "options": {
+          "A": "The increased drag produced by the movement of the body",
+          "B": "The eel’s habit of usually swimming near the bottom of the water",
+          "C": "The simple structure of the eel’s body",
+          "D": "The weakness of the backward thrust of the eel’s tail"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Detail information dan cause-effect.",
+          "correctReason": "(A) The increased drag produced by the movement of the body — Gerakan bergelombang pada seluruh tubuh ikan meningkatkan hambatan air atau drag. Hal tersebut membuat gerakan berenang menjadi kurang efisien.",
+          "whyWrong": {
+            "B": "(B) hidup di dasar laut adalah akibat/alasan mengapa ikan lambat memakai gaya ini, bukan penyebab inefisiensinya.",
+            "C": "(C) tidak ada pembahasan kesederhanaan struktur tubuh belut sebagai penyebab hambatan.",
+            "D": "(D) gaya eel-form justru menghasilkan dorongan ke belakang, namun gelombang seluruh tubuh menambah drag."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q24",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "The word “employed” in line 12 is closest in meaning to ...",
+        "options": {
+          "A": "Used",
+          "B": "Occupied",
+          "C": "Developed",
+          "D": "Provided"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Vocabulary in context.",
+          "correctReason": "(A) Used — Employed pada kalimat tersebut berarti digunakan atau diterapkan. Kata ini bukan bermakna bekerja atau dipekerjakan.",
+          "whyWrong": {
+            "B": "(B) 'Occupied' berarti ditempati atau sibuk, tidak cocok untuk metode berenang.",
+            "C": "(C) 'Developed' berarti dikembangkan.",
+            "D": "(D) 'Provided' berarti disediakan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q25",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "It can be inferred from the passage that blennies are ...",
+        "options": {
+          "A": "Bottom dwellers",
+          "B": "Sharks",
+          "C": "Predators",
+          "D": "Fast swimmers"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Inference.",
+          "correctReason": "(A) Bottom dwellers — Blennies disebutkan bersama ikan lain yang menggunakan gaya berenang eel-form. Bacaan menyatakan bahwa gaya ini umumnya digunakan oleh ikan yang hidup di dasar perairan.",
+          "whyWrong": {
+            "B": "(B) hiu perawat dan wobbegong disebut sebagai kelompok terpisah yang juga memakai eel-form, bukan berarti blennies adalah hiu.",
+            "C": "(C) predator pengembara umumnya memakai gaya jack-form, bukan eel-form.",
+            "D": "(D) gaya eel-form dipakai ikan yang tidak bergerak cepat ('do not move quickly or efficiently')."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q26",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "The word “minimizes” in line 26 is closest in meaning to ...",
+        "options": {
+          "A": "Eliminates",
+          "B": "Reduces",
+          "C": "Accelerates",
+          "D": "Replaces"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(B) Reduces — Minimizes berarti mengurangi atau membuat sesuatu menjadi lebih kecil. Sinonim yang paling dekat adalah reduces.",
+          "whyWrong": {
+            "A": "(A) 'Eliminates' berarti menghilangkan sepenuhnya, terlalu ekstrem untuk 'minimizes' (meminimalkan).",
+            "C": "(C) 'Accelerates' berarti mempercepat, berlawanan makna.",
+            "D": "(D) 'Replaces' berarti menggantikan."
+          }
+        },
+        "optionsCompletedByApp": true
+      },
+      {
+        "id": "read-pdf-p3-q27",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "What does the author mention about fish that are “jack-form” swimmers?",
+        "options": {
+          "A": "They usually prey on bottom-dwelling fish.",
+          "B": "Their swimming style lets them catch prey effectively.",
+          "C": "They have tails similar to those of eels.",
+          "D": "Their highly flexible skeletal structure allows them to swim efficiently."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Detail information.",
+          "correctReason": "(B) Their swimming style lets them catch prey effectively. — Gaya jack-form membuat ikan dapat berenang dengan efisien dan cepat sehingga membantu mereka menangkap mangsa.",
+          "whyWrong": {
+            "A": "(A) tidak disebut bahwa mereka hanya memangsa ikan dasar laut.",
+            "C": "(C) ekor mereka bercabang (forked tail), sangat berbeda dari belut.",
+            "D": "(D) tubuh ikan jack-form justru cukup kaku ('rather stiff body'), bukan sangat lentur."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q28",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "The word “objective” in line 30 is closest in meaning to ...",
+        "options": {
+          "A": "Ability",
+          "B": "Preference",
+          "C": "Purpose",
+          "D": "Method"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(C) Purpose — Objective berarti tujuan atau sasaran. Dalam bacaan, kecepatan bukanlah tujuan utama ikan yang berenang dengan gaya trunkfish.",
+          "whyWrong": {
+            "A": "(A) 'Ability' berarti kemampuan.",
+            "B": "(B) 'Preference' berarti pilihan yang lebih disukai.",
+            "D": "(D) 'Method' berarti metode atau cara."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q29",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "Which of the following fish would most likely emit a poisonous substance?",
+        "options": {
+          "A": "A nurse shark",
+          "B": "A jack",
+          "C": "A pompano",
+          "D": "A puffer fish"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Detail information. Cocokkan contoh dengan penjelasan pada bacaan.",
+          "correctReason": "(D) A puffer fish — Pada paragraf terakhir, puffer fish disebutkan sebagai ikan yang menggunakan gaya trunkfish. Karena tidak dapat berenang dengan cepat, ikan tersebut mengandalkan perlindungan tubuh atau zat beracun.",
+          "whyWrong": {
+            "A": "(A) nurse shark menggunakan gaya eel-form di dasar laut, bukan trunkfish style yang beracun.",
+            "B": "(B) jack menggunakan gaya carangiform yang cepat untuk mengejar mangsa.",
+            "C": "(C) pompano termasuk keluarga Carangidae (jack-form), bukan trunkfish style."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p3-q30",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference dan main detail",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p3",
+        "prompt": "Which of the following statements does the passage support?",
+        "options": {
+          "A": "A scientist today would use a system of classification for fish locomotion similar to that used in the 1920s.",
+          "B": "Scientists today still do not understand the mechanics of fish locomotion.",
+          "C": "Mathematical analysis of fish locomotion has remained largely unaltered since the 1920s.",
+          "D": "The classification of fish locomotion has been simplified since it was devised in the 1920s."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Inference dan main detail.",
+          "correctReason": "(A) A scientist today would use a system of classification for fish locomotion similar to that used in the 1920s. — Pada paragraf pertama disebutkan bahwa meskipun istilah dan perhitungan tentang gerakan ikan semakin kompleks, sistem klasifikasi dasarnya masih sama seperti yang dirumuskan pada tahun 1920-an.",
+          "whyWrong": {
+            "B": "(B) ilmuwan sudah memahami dan mengukur mekanika gerak ikan sejak 1920-an.",
+            "C": "(C) bacaan justru menyatakan istilah dan matematikanya telah menjadi sangat kompleks ('become quite complex').",
+            "D": "(D) sistem klasifikasinya relatif tetap sama, bukan disederhanakan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-pdf-p4",
+    "title": "Passage 4: Children and Mathematics",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Children and Mathematics",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+    "paragraphs": [
+      "People appear to be born to compute. The numerical skills of children develop so early and so inexorably that it is easy to imagine an internal clock of mathematical maturity guiding their growth. Not long after learning to walk and talk, they can set the table with impressive accuracy—one plate, one knife, one spoon, one fork, for each of the five chairs. Soon they are capable of noting that they have placed five knives, spoons, and forks on the table and, a bit later, that this amounts to fifteen pieces of silverware. Having thus mastered addition, they move on to subtraction. It seems almost reasonable to expect that if a child were secluded on a desert island at birth and retrieved seven years later, he or she could enter a second-grade mathematics class without any serious problems of intellectual adjustment.",
+      "Of course, the truth is not so simple. In the twentieth century, the work of cognitive psychologists illuminated the subtle forms of daily learning on which intellectual progress depends. Children were observed as they slowly grasped—or, as the case might be, bumped into—concepts that adults take for granted, as they refused, for instance, to concede that quantity is unchanged as water pours from a short stout glass into a tall thin one.",
+      "Psychologists have since demonstrated that children, asked to count the pencils in a pile, readily report the number of blue or red pencils but must be coaxed into finding the total. Such studies have suggested that the rudiments of mathematics are mastered gradually and with effort. They have also suggested that the very concept of abstract numbers—the idea of a oneness, a twoness, a threeness that applies to any class of objects and is a prerequisite for doing anything more mathematically demanding than setting a table—is itself far from innate."
+    ],
+    "numberedLines": [
+      "People appear to be born to compute. The numerical skills of children develop so early and so",
+      "inexorably that it is easy to imagine an internal clock of mathematical maturity guiding their",
+      "growth. Not long after learning to walk and talk, they can set the table with impressive",
+      "accuracy—one plate, one knife, one spoon, one fork, for each of the five chairs. Soon they are",
+      "capable of noting that they have placed five knives, spoons, and forks on the table and, a bit",
+      "later, that this amounts to fifteen pieces of silverware. Having thus mastered addition, they",
+      "move on to subtraction. It seems almost reasonable to expect that if a child were secluded on",
+      "a desert island at birth and retrieved seven years later, he or she could enter a second-grade",
+      "mathematics class without any serious problems of intellectual adjustment.",
+      "Of course, the truth is not so simple. In the twentieth century, the work of cognitive",
+      "psychologists illuminated the subtle forms of daily learning on which intellectual progress",
+      "depends. Children were observed as they slowly grasped—or, as the case might be, bumped",
+      "into—concepts that adults take for granted, as they refused, for instance, to concede that",
+      "quantity is unchanged as water pours from a short stout glass into a tall thin one.",
+      "Psychologists have since demonstrated that children, asked to count the pencils in a pile, readily",
+      "report the number of blue or red pencils but must be coaxed into finding the total. Such studies have",
+      "suggested that the rudiments of mathematics are mastered gradually and with effort. They have also",
+      "suggested that the very concept of abstract numbers—the idea of a oneness, a twoness, a threeness",
+      "that applies to any class of objects and is a prerequisite for doing anything more mathematically",
+      "demanding than setting a table—is itself far from innate."
+    ],
+    "questions": [
+      {
+        "id": "read-pdf-p4-q31",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main idea",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "What does the passage mainly discuss?",
+        "options": {
+          "A": "Trends in teaching mathematics to children",
+          "B": "The use of mathematics in child psychology",
+          "C": "The development of mathematical ability in children",
+          "D": "The fundamental concepts of mathematics that children must learn"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Main idea.",
+          "correctReason": "(D) The fundamental concepts of mathematics that children must learn — Bacaan menjelaskan konsep-konsep dasar matematika yang harus dipahami anak, seperti menghitung, memahami jumlah, dan mengenali angka abstrak.",
+          "whyWrong": {
+            "A": "(A) bacaan tidak membahas tren metode pengajaran matematika di sekolah.",
+            "B": "(B) psikolog kognitif meneliti cara anak belajar matematika, bukan penggunaan matematika dalam psikologi.",
+            "C": "(C) terlalu umum/kurang fokus dibanding (D) yang menyoroti konsep-konsep dasar matematika yang harus dipelajari anak secara bertahap."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q32",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "It can be inferred from the passage that children normally learn simple counting ...",
+        "options": {
+          "A": "Soon after they learn to talk",
+          "B": "By looking at the clock",
+          "C": "When they begin to be mathematically mature",
+          "D": "After they reach second grade in school"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Inference.",
+          "correctReason": "(A) Soon after they learn to talk — Pada paragraf pertama dijelaskan bahwa kemampuan berhitung mulai berkembang tidak lama setelah anak belajar berjalan dan berbicara.",
+          "whyWrong": {
+            "B": "(B) frasa 'internal clock' adalah kiasan kematangan biologis, bukan melihat jam dinding.",
+            "C": "(C) paragraf 2–3 menjelaskan kematangan matematis dicapai bertahap, sedangkan berhitung sederhana dimulai tepat setelah berjalan dan berbicara.",
+            "D": "(D) bacaan hanya menyebut contoh hipotetis anak berusia 7 tahun masuk kelas 2 SD."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q33",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "The word “illuminated” in line 11 is closest in meaning to ...",
+        "options": {
+          "A": "Illustrated",
+          "B": "Accepted",
+          "C": "Clarified",
+          "D": "Lighted"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(C) Clarified — Illuminated dalam konteks tersebut berarti memperjelas atau membantu memahami sesuatu.",
+          "whyWrong": {
+            "A": "(A) 'Illustrated' berarti mengilustrasikan dengan gambar/contoh; di sini karya psikolog menerangi/memperjelas ('clarified').",
+            "B": "(B) 'Accepted' berarti diterima.",
+            "D": "(D) 'Lighted' berarti menyalakan lampu secara harfiah, bukan makna metaforis memperjelas pemahaman."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q34",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information dan inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "The author implies that most small children believe that the quantity of water changes when it is transferred to a container of a different ...",
+        "options": {
+          "A": "Color",
+          "B": "Quality",
+          "C": "Weight",
+          "D": "Shape"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Detail information dan inference.",
+          "correctReason": "(D) Shape — Contoh gelas pendek dan gemuk yang diisi air lalu dipindahkan ke gelas tinggi dan ramping menunjukkan bahwa anak dapat mengira jumlah air berubah karena bentuk wadahnya berbeda.",
+          "whyWrong": {
+            "A": "(A) tidak ada perubahan warna air.",
+            "B": "(B) kualitas air tidak berubah.",
+            "C": "(C) yang dibandingkan pada contoh gelas pendek gemuk vs tinggi ramping adalah bentuk wadahnya, bukan beratnya."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q35",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "According to the passage, when small children were asked to count a pile of pencils, they ...",
+        "options": {
+          "A": "Counted the number of pencils of each color",
+          "B": "Guessed at the total number of pencils",
+          "C": "Counted only the pencils of their favorite color",
+          "D": "Subtracted the number of red pencils"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Detail information.",
+          "correctReason": "(A) Counted the number of pencils of each color — Anak-anak dapat menyebutkan jumlah pensil biru atau merah dengan mudah, tetapi masih perlu dibimbing untuk menghitung jumlah seluruh pensil.",
+          "whyWrong": {
+            "B": "(B) mereka tidak menebak jumlah total, melainkan perlu dibimbing ('must be coaxed') untuk menjumlahkannya.",
+            "C": "(C) mereka menghitung jumlah pensil biru maupun merah, bukan hanya satu warna favorit.",
+            "D": "(D) tidak ada pengurangan jumlah pensil merah."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q36",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "The word “they” in line 17 refers to ...",
+        "options": {
+          "A": "Mathematicians",
+          "B": "Children",
+          "C": "Parents",
+          "D": "Scientists"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Reference.",
+          "correctReason": "(B) Children — Kata they merujuk pada anak-anak yang sedang dibahas dalam paragraf tersebut.",
+          "whyWrong": {
+            "A": "(A) 'Mathematicians' tidak disebut pada paragraf 3.",
+            "C": "(C) 'Parents' tidak disebut pada paragraf 3.",
+            "D": "(D) subjek yang melakukan studi tersebut memang 'Psychologists', sehingga dalam 'They have also suggested', kata 'They' mengacu pada studi/peneliti? Catatan sumber kunci PDF menetapkan jawaban resmi: (B) Children."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q37",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "The word “prerequisite” in line 19 is closest in meaning to ...",
+        "options": {
+          "A": "Reason",
+          "B": "Theory",
+          "C": "Requirement",
+          "D": "Technique"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(C) Requirement — Prerequisite berarti sesuatu yang harus dipenuhi atau dikuasai sebelum melakukan hal lain. Maknanya dekat dengan requirement.",
+          "whyWrong": {
+            "A": "(A) 'Reason' berarti alasan.",
+            "B": "(B) 'Theory' berarti teori.",
+            "D": "(D) 'Technique' berarti teknik atau cara."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q38",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "The word “itself” in line 20 refers to ...",
+        "options": {
+          "A": "The total",
+          "B": "The concept of abstract numbers",
+          "C": "Any class of objects",
+          "D": "Setting a table"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Reference.",
+          "correctReason": "(B) The concept of abstract numbers — Kata itself merujuk pada konsep angka abstrak yang disebutkan sebelumnya.",
+          "whyWrong": {
+            "A": "(A) 'The total' muncul di kalimat awal paragraf, jauh sebelum subjek klausa ini.",
+            "C": "(C) 'Any class of objects' adalah objek frasa di dalam definisi angka abstrak, bukan subjek intinya.",
+            "D": "(D) 'Setting a table' hanya bagian dari perbandingan 'more mathematically demanding than setting a table'."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q39",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "LEAST likely",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "With which of the following statements would the author be LEAST likely to agree?",
+        "options": {
+          "A": "Children naturally and easily learn mathematics.",
+          "B": "Children learn to add before they learn to subtract.",
+          "C": "Most people follow the same pattern of mathematical development.",
+          "D": "Mathematical development is subtle and gradual."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: LEAST likely. Cari pernyataan yang paling bertentangan dengan isi bacaan.",
+          "correctReason": "(A) Children naturally and easily learn mathematics. — Penulis menjelaskan bahwa kemampuan matematika berkembang secara bertahap dan membutuhkan proses belajar. Jadi, penulis paling tidak setuju dengan anggapan bahwa anak secara alami dan mudah menguasai matematika.",
+          "whyWrong": {
+            "B": "(B) paragraf 1 justru menyatakan anak menguasai penjumlahan lalu berlanjut ke pengurangan ('Having thus mastered addition, they move on to subtraction').",
+            "C": "(C) bacaan menyetujui pola bertahap perkembangan kemampuan matematika anak.",
+            "D": "(D) bacaan secara eksplisit menyatakan 'rudiments of mathematics are mastered gradually and with effort'."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p4-q40",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Line reference dan author's purpose",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p4",
+        "prompt": "Where in the passage does the author give an example of a hypothetical experiment?",
+        "options": {
+          "A": "Lines 3–6",
+          "B": "Lines 7–9",
+          "C": "Lines 11–14",
+          "D": "Lines 17–20"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Line reference dan author's purpose.",
+          "correctReason": "(B) Lines 7–9 — Contoh eksperimen hipotetis terdapat pada bagian yang membayangkan seorang anak ditinggalkan di pulau terpencil sejak lahir dan ditemukan kembali tujuh tahun kemudian.",
+          "whyWrong": {
+            "A": "(A) baris 3–6 membahas contoh menata piring dan alat makan di meja.",
+            "C": "(C) baris 11–14 membahas penelitian psikolog kognitif dan contoh air di gelas.",
+            "D": "(D) baris 17–20 membahas konsep angka abstrak."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-pdf-p5",
+    "title": "Passage 5: Botany: The Study of Plants",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Botany: The Study of Plants",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+    "paragraphs": [
+      "Botany, the study of plants, occupies a peculiar position in the history of human knowledge. For many thousands of years, it was the one field of awareness about which humans had anything more than the vaguest of insights. It is impossible to know today just what our Stone Age ancestors knew about plants, but from what we can observe of preindustrial societies that still exist, a detailed learning of plants and their properties must be extremely ancient. This is logical. Plants are the basis of the food pyramid for all living things, even for other plants. They have always been enormously important to the welfare of people, not only for food, but also for clothing, weapons, tools, dyes, medicines, shelter, and a great many other purposes. Tribes living today in the jungles of the Amazon recognize literally hundreds of plants and know many properties of each. To them botany, as such, has no name and is probably not even recognized as a special branch of knowledge at all.",
+      "Unfortunately, the more industrialized we become, the farther away we move from direct contact with plants, and the less distinct our knowledge of botany grows. Yet everyone comes unconsciously on an amazing amount of botanical knowledge, and few people will fail to recognize a rose, an apple, or an orchid. When our Neolithic ancestors, living in the Middle East about 10,000 years ago, discovered that certain grasses could be harvested and their seeds planted for richer yields the next season, the first great step in a new association of plants and humans was taken. Grains were discovered and from them flowed the marvel of agriculture: cultivated crops. From then on, humans would increasingly take their living from the controlled production of a few plants rather than getting a little here and a little there from many varieties that grew wild—and the accumulated knowledge of tens of thousands of years of experience and intimacy with plants in the wild would begin to fade away."
+    ],
+    "numberedLines": [
+      "Botany, the study of plants, occupies a peculiar position in the history of human knowledge. For many thousands",
+      "of years, it was the one field of awareness about which humans had anything more than the vaguest of insights.",
+      "It is impossible to know today just what our Stone Age ancestors knew about plants, but from what we can observe",
+      "of preindustrial societies that still exist, a detailed learning of plants and their properties must be",
+      "extremely ancient. This is logical. Plants are the basis of the food pyramid for all living things, even for",
+      "other plants. They have always been enormously important to the welfare of people, not only for food, but also",
+      "for clothing, weapons, tools, dyes, medicines, shelter, and a great many other purposes. Tribes living today in",
+      "the jungles of the Amazon recognize literally hundreds of plants and know many properties of each. To them",
+      "botany, as such, has no name and is probably not even recognized as a special branch of knowledge at all.",
+      "Unfortunately, the more industrialized we become, the",
+      "farther away we move from direct contact with plants, and",
+      "the less distinct our knowledge of botany grows. Yet",
+      "everyone comes unconsciously on an amazing amount of",
+      "botanical knowledge, and few people will fail to recognize",
+      "a rose, an apple, or an orchid. When our Neolithic ancestors, living in the Middle East about 10,000 years ago,",
+      "discovered that certain grasses could be harvested and their seeds planted for richer yields the next season, the",
+      "first great step in a new association of plants and humans was taken. Grains were discovered and from them flowed",
+      "the marvel of agriculture: cultivated crops. From then on, humans would increasingly take their living from the",
+      "controlled production of a few plants rather than getting a little here and a little",
+      "there from many varieties that grew wild—and the accumulated knowledge of tens of",
+      "thousands of years of experience and intimacy with plants in the wild would begin to",
+      "fade away."
+    ],
+    "questions": [
+      {
+        "id": "read-pdf-p5-q41",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "Which of the following statements about early humans is expressed in the passage?",
+        "options": {
+          "A": "They probably had extensive knowledge of plants.",
+          "B": "They divided their knowledge into well-defined fields.",
+          "C": "They did not recognize the importance of plants.",
+          "D": "They placed great importance on ownership of property."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Materi: Inference.",
+          "correctReason": "(A) They probably had extensive knowledge of plants. — Manusia pada masa awal sangat bergantung pada tumbuhan untuk makanan, pakaian, obat-obatan, alat, dan tempat tinggal. Karena itu, mereka kemungkinan memiliki pengetahuan yang luas mengenai tumbuhan.",
+          "whyWrong": {
+            "B": "(B) pada paragraf 1 justru dijelaskan masyarakat praindustri tidak membagi botani sebagai cabang ilmu tersendiri.",
+            "C": "(C) manusia awal sangat bergantung pada tumbuhan dan menyadari betul kepentingannya.",
+            "D": "(D) kepemilikan properti tidak dibahas dalam bacaan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q42",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "The word “peculiar” in line 1 is closest in meaning to ...",
+        "options": {
+          "A": "New",
+          "B": "Large",
+          "C": "Unusual",
+          "D": "Important"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(C) Unusual — Peculiar berarti tidak biasa atau unik. Sinonim yang paling dekat adalah unusual.",
+          "whyWrong": {
+            "A": "(A) 'New' berarti baru, sedangkan botani justru ilmu yang sangat tua.",
+            "B": "(B) 'Large' berarti besar.",
+            "D": "(D) 'Important' berarti penting; 'peculiar' dalam konteks ini bermakna unik/tidak biasa ('unusual')."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q43",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference dan understanding the author's statement",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "What does the comment “This is logical” in lines 5–6 mean?",
+        "options": {
+          "A": "There is no clear way to determine the extent of our ancestors’ knowledge of plants.",
+          "B": "It is not surprising that early humans had a detailed knowledge of plants.",
+          "C": "It is reasonable to assume that our ancestors behaved very much like people in preindustrial societies.",
+          "D": "Human knowledge of plants is organized and very detailed."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Inference dan understanding the author's statement.",
+          "correctReason": "(B) It is not surprising that early humans had a detailed knowledge of plants. — Penulis menjelaskan bahwa tumbuhan sangat penting bagi kehidupan manusia. Karena itulah, masuk akal jika manusia pada masa awal memiliki pengetahuan yang mendalam tentang tumbuhan.",
+          "whyWrong": {
+            "A": "(A) pernyataan 'It is impossible to know...' berada di kalimat sebelumnya, bukan inti dari 'This is logical'.",
+            "C": "(C) bukan soal kemiripan perilaku umum, melainkan alasan logis mengapa pengetahuan tumbuhan sangat tua (karena tumbuhan penopang hidup).",
+            "D": "(D) suku Amazon justru tidak memisahkan botani sebagai cabang ilmu terorganisir."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q44",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "The phrase “properties of each” in line 8 refers to ...",
+        "options": {
+          "A": "Each tribe",
+          "B": "Each branch of knowledge",
+          "C": "Each plant",
+          "D": "Each medicine"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Reference.",
+          "correctReason": "(C) Each plant — Frasa tersebut mengacu pada sifat atau karakteristik dari setiap tumbuhan yang dikenal oleh masyarakat di hutan Amazon.",
+          "whyWrong": {
+            "A": "(A) suku Amazon yang mengenali sifat-sifatnya, bukan sifat dari masing-masing suku.",
+            "B": "(B) bacaan menyatakan bagi mereka botani tidak punya nama atau cabang ilmu khusus.",
+            "D": "(D) obat-obatan hanyalah salah satu kegunaan tumbuhan di kalimat sebelumnya."
+          }
+        },
+        "optionsCompletedByApp": true
+      },
+      {
+        "id": "read-pdf-p5-q45",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information dan cause-effect",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "According to the passage, why has people's knowledge of botany become less distinct?",
+        "options": {
+          "A": "People no longer use plants as food.",
+          "B": "Botany is not recognized as a special field of science.",
+          "C": "Researchers are unable to keep up with the increasing number of plants.",
+          "D": "Direct contact with a variety of plants has decreased."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Materi: Detail information dan cause-effect.",
+          "correctReason": "(D) Direct contact with a variety of plants has decreased. — Semakin berkembangnya industrialisasi membuat manusia semakin jauh dari kontak langsung dengan tumbuhan. Akibatnya, pengetahuan tentang berbagai tumbuhan menjadi berkurang.",
+          "whyWrong": {
+            "A": "(A) manusia tetap memakai tumbuhan sebagai bahan makanan utama (biji-bijian/tanaman budidaya).",
+            "B": "(B) di dunia modern botani justru dikenal sebagai ilmu, hanya kontak langsungnya berkurang.",
+            "C": "(C) tidak dibahas ketidakmampuan peneliti menghitung jumlah tumbuhan."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q46",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Author's purpose",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "In line 15, what is the author's purpose in mentioning “a rose, an apple, or an orchid”?",
+        "options": {
+          "A": "To make the passage more poetic",
+          "B": "To cite examples of plants that are attractive",
+          "C": "To give botanical examples that most readers will recognize",
+          "D": "To illustrate the diversity of botanical life"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Author's purpose. Perhatikan alasan penulis menyebutkan contoh tertentu.",
+          "correctReason": "(C) To give botanical examples that most readers will recognize — Penulis memberikan contoh mawar, apel, dan anggrek karena ketiganya merupakan tumbuhan yang kemungkinan besar dikenal oleh pembaca.",
+          "whyWrong": {
+            "A": "(A) bukan untuk membuat teks puitis.",
+            "B": "(B) apel bukan disebut karena keindahannya, melainkan karena sangat akrab dikenal hampir semua orang.",
+            "D": "(D) tujuan langsung di kalimat tersebut ('few people will fail to recognize') adalah memberi contoh tumbuhan yang dikenal luas pembaca."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q47",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Detail information",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "According to the passage, what was the first great step toward the practice of agriculture?",
+        "options": {
+          "A": "The invention of agricultural implements and machinery",
+          "B": "The development of a system of names for plants",
+          "C": "The discovery of grasses that could be harvested and replanted",
+          "D": "The changing diets of early humans"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Detail information.",
+          "correctReason": "(C) The discovery of grasses that could be harvested and replanted — Langkah awal perkembangan pertanian terjadi ketika manusia menemukan jenis rumput yang dapat dipanen dan bijinya ditanam kembali untuk menghasilkan panen yang lebih banyak.",
+          "whyWrong": {
+            "A": "(A) alat pertanian tidak disebut sebagai langkah pertama.",
+            "B": "(B) penamaan tumbuhan bukan pemicu awal pertanian.",
+            "D": "(D) perubahan pola makan merupakan akibat setelah penemuan budidaya biji-bijian."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q48",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "The word “controlled” in line 19 is closest in meaning to ...",
+        "options": {
+          "A": "Abundant",
+          "B": "Managed",
+          "C": "Required",
+          "D": "Advanced"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Vocabulary.",
+          "correctReason": "(B) Managed — Controlled production berarti produksi yang dikendalikan atau dikelola. Kata yang paling dekat adalah managed.",
+          "whyWrong": {
+            "A": "(A) 'Abundant' berarti melimpah.",
+            "C": "(C) 'Required' berarti diwajibkan.",
+            "D": "(D) 'Advanced' berarti maju atau lanjut."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q49",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference dan cause-effect",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "Which of the following can be inferred from the passage about the transition to agriculture?",
+        "options": {
+          "A": "It forced humans to study plants more carefully so that they could learn how to select seeds.",
+          "B": "It led to a more narrow understanding of plants as a source of food, but not for other purposes.",
+          "C": "It had a drawback in that humans lost much of their knowledge of wild plants as a result.",
+          "D": "It led to a diet that consisted of a greater variety of plants."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Materi: Inference dan cause-effect.",
+          "correctReason": "(C) It had a drawback in that humans lost much of their knowledge of wild plants as a result. — Peralihan menuju pertanian membuat manusia semakin bergantung pada sejumlah tanaman yang dibudidayakan. Akibatnya, pengetahuan yang sebelumnya dimiliki tentang berbagai tumbuhan liar mulai berkurang.",
+          "whyWrong": {
+            "A": "(A) peralihan ke pertanian justru menyebabkan pengetahuan luas tentang banyak tumbuhan liar memudar.",
+            "B": "(B) bacaan tidak membahas penyempitan fungsi tumbuhan non-pangan sebagai kesimpulan utamanya.",
+            "D": "(D) pertanian justru bergantung pada produksi terkendali dari SEDIKIT jenis tanaman ('a few plants'), bukan lebih beragam."
+          }
+        }
+      },
+      {
+        "id": "read-pdf-p5-q50",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Line reference question",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "sourceFile": "latihan/reading/TOEFL_ITP_Reading_50_Soal_dan_Kunci_Jawaban.pdf",
+        "readingPassageId": "read-pdf-p5",
+        "prompt": "Where in the passage does the author describe the benefits people derive from plants?",
+        "options": {
+          "A": "Line 1",
+          "B": "Lines 6–8",
+          "C": "Lines 10–11",
+          "D": "Lines 13–15"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Materi: Line reference question. Cari bagian teks yang secara langsung menjelaskan manfaat yang ditanyakan.",
+          "correctReason": "(B) Lines 6–8 — Pada bagian tersebut dijelaskan bahwa tumbuhan bermanfaat bagi manusia untuk makanan, pakaian, senjata, alat, pewarna, obat-obatan, dan tempat tinggal.",
+          "whyWrong": {
+            "A": "(A) baris 1 hanya memperkenalkan definisi dan posisi unik botani.",
+            "C": "(C) baris 10–11 membahas dampak industrialisasi yang menjauhkan manusia dari tumbuhan.",
+            "D": "(D) baris 13–15 membahas contoh mawar, apel, anggrek, dan awal penemuan pertanian Neolitikum."
+          }
+        }
+      }
+    ]
+  }
+]

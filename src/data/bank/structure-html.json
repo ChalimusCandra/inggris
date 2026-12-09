@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "html-a-m1-q1",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Urutan Frasa Benda (Adv + Adj + Noun)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "In the deep ocean, anglerfish rely on a ______ specialized bioluminescent lure to attract prey in complete darkness.",
+    "options": {
+      "A": "highly",
+      "B": "high",
+      "C": "height",
+      "D": "heighten"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Aturan Emas Urutan Frasa Benda: Determiner (a) + Adverb + Adjective + Noun. Karena tetangga kanan bagian kosong adalah Adjective (specialized), posisi di depannya wajib diisi Adverb (-ly) → highly.",
+      "correctReason": "Pilihan (A) \"highly\" paling tepat melengkapi kalimat. Aturan Emas Urutan Frasa Benda: Determiner (a) + Adverb + Adjective + Noun. Karena tetangga kanan bagian kosong adalah Adjective (specialized), posisi di depannya wajib diisi Adverb (-ly) → highly.",
+      "whyWrong": {
+        "B": "(B) high adalah Adjective (kata sifat). Untuk menjelaskan kata sifat di sebelah kanannya (specialized), kalimat membutuhkan Adverb, bukan Adjective.",
+        "C": "(C) height adalah Noun (kata benda = ketinggian), tidak dapat menyisip di antara artikel a dan kata sifat specialized.",
+        "D": "(D) heighten adalah Verb (berakhiran -en = meninggikan), tidak sesuai secara tata bahasa di dalam frasa benda."
+      },
+      "correction": "In the deep ocean, anglerfish rely on a highly specialized bioluminescent lure to attract prey in complete darkness."
+    }
+  },
+  {
+    "id": "html-a-m1-q2",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Linking Verb + Adjective",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Even after decades of erosion by coastal winds, the limestone cliffs remain remarkably ______ against ocean waves.",
+    "options": {
+      "A": "stability",
+      "B": "stabilize",
+      "C": "stably",
+      "D": "stable"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Aturan Linking Verb: Kata remain (tetap) termasuk anggota Linking Verb (bersama is, was, look, seem, appear, become). Walaupun disisipi Adverb (remarkably), pasangan wajibnya tetap Adjective → stable.",
+      "correctReason": "Pilihan (D) \"stable\" paling tepat melengkapi kalimat. Aturan Linking Verb: Kata remain (tetap) termasuk anggota Linking Verb (bersama is, was, look, seem, appear, become). Walaupun disisipi Adverb (remarkably), pasangan wajibnya tetap Adjective → stable.",
+      "whyWrong": {
+        "A": "(A) stability adalah Noun (berakhiran -ity). Setelah Linking Verb (remain), kalimat membutuhkan kata sifat untuk menggambarkan kondisi subjek.",
+        "B": "(B) stabilize adalah Verb (berakhiran -ize = menstabilkan), sehingga tidak dapat mengikuti Linking Verb remain.",
+        "C": "(C) stably adalah Adverb (berakhiran -ly). Kata keterangan remarkably sudah ada di depan; pelengkap setelah Linking Verb wajib berbentuk Adjective."
+      },
+      "correction": "Even after decades of erosion by coastal winds, the limestone cliffs remain remarkably stable against ocean waves."
+    }
+  },
+  {
+    "id": "html-a-m1-q3",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal Verb + Verb 1 Murni",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "High-altitude weather balloons can ______ atmospheric pressure, humidity, and wind speed across the stratosphere.",
+    "options": {
+      "A": "measurement",
+      "B": "measurable",
+      "C": "measuring",
+      "D": "measure"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Aturan Mutlak Modal Verb: Setelah kata bantu modal (can, could, will, would, may, might, must, should), kata kerja wajib berbentuk Verb 1 Murni (Base Form) → measure.",
+      "correctReason": "Pilihan (D) \"measure\" paling tepat melengkapi kalimat. Aturan Mutlak Modal Verb: Setelah kata bantu modal (can, could, will, would, may, might, must, should), kata kerja wajib berbentuk Verb 1 Murni (Base Form) → measure.",
+      "whyWrong": {
+        "A": "(A) measurement adalah Noun (berakhiran -ment = pengukuran). Setelah Modal Verb (can), kalimat wajib memakai kata kerja dasar.",
+        "B": "(B) measurable adalah Adjective (berakhiran -able = dapat diukur), bukan kata kerja utama setelah can.",
+        "C": "(C) measuring adalah bentuk -ing. Setelah Modal Verb, kata kerja dilarang memakai akhiran -ing, -ed, atau -s."
+      },
+      "correction": "High-altitude weather balloons can measure atmospheric pressure, humidity, and wind speed across the stratosphere."
+    }
+  },
+  {
+    "id": "html-a-m1-q4",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Posisi Kursi Noun",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "The rapid ______ of lithium-ion battery technology has accelerated the global transition toward electric vehicles.",
+    "options": {
+      "A": "advance",
+      "B": "advancement",
+      "C": "advanced",
+      "D": "advancing"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Detektor Tetangga Kiri & Kanan (Kursi Noun): Jika di sebelah kiri terdapat The + Adjective (The rapid) dan di sebelah kanan terdapat preposisi of, bagian tengah wajib diisi Noun (Kata Benda) berakhiran -ment → advancement.",
+      "correctReason": "Pilihan (B) \"advancement\" paling tepat melengkapi kalimat. Detektor Tetangga Kiri & Kanan (Kursi Noun): Jika di sebelah kiri terdapat The + Adjective (The rapid) dan di sebelah kanan terdapat preposisi of, bagian tengah wajib diisi Noun (Kata Benda) berakhiran -ment → advancement.",
+      "whyWrong": {
+        "A": "(A) advance umumnya berfungsi sebagai Verb atau kata benda hitungan yang kurang lazim di sini dibanding bentuk nomina proses berakhiran -ment.",
+        "C": "(C) advanced adalah Adjective / Verb 2, sehingga membuat subjek kehilangan inti kata bendanya sebelum preposisi of.",
+        "D": "(D) advancing adalah Participle, padahal posisi di antara artikel + kata sifat (The rapid) dan preposisi of adalah kursi resmi milik Noun."
+      },
+      "correction": "The rapid advancement of lithium-ion battery technology has accelerated the global transition toward electric vehicles."
+    }
+  },
+  {
+    "id": "html-a-m1-q5",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Preposition + Gerund (Verb-ing)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Archaeologists use ground-penetrating radar for ______ buried temple foundations without disturbing the surrounding soil.",
+    "options": {
+      "A": "locate",
+      "B": "location",
+      "C": "locating",
+      "D": "located"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Aturan Preposition + Gerund: Tetangga kiri adalah preposisi for dan di sebelah kanan terdapat objek benda (buried temple foundations). Setelah preposisi (for, in, on, by, of, without), kata kerja aksi wajib diubah menjadi Verb-ing (Gerund) → locating.",
+      "correctReason": "Pilihan (C) \"locating\" paling tepat melengkapi kalimat. Aturan Preposition + Gerund: Tetangga kiri adalah preposisi for dan di sebelah kanan terdapat objek benda (buried temple foundations). Setelah preposisi (for, in, on, by, of, without), kata kerja aksi wajib diubah menjadi Verb-ing (Gerund) → locating.",
+      "whyWrong": {
+        "A": "(A) locate adalah Verb 1 murni. Setelah kata depan (preposition) seperti for, kata kerja dilarang memakai bentuk V1.",
+        "B": "(B) location adalah Noun. Jika memakai location, perlu preposisi penghubung tambahan (misalnya the location of buried temple foundations).",
+        "D": "(D) located adalah Verb 2 / Verb 3, tidak dapat mengikuti preposisi for untuk mengambil objek langsung."
+      },
+      "correction": "Archaeologists use ground-penetrating radar for locating buried temple foundations without disturbing the surrounding soil."
+    }
+  },
+  {
+    "id": "html-a-m1-q6",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adjective Sebelum Noun",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Coral reefs provide ______ habitats for roughly one-quarter of all known marine fish species.",
+    "options": {
+      "A": "essence",
+      "B": "essentially",
+      "C": "essential",
+      "D": "essentials"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Posisi Kursi Adjective: Tetangga kanan bagian kosong adalah kata benda jamak habitats (Noun). Kata yang bertugas menjelaskan kata benda di sebelah kanannya wajib berbentuk Adjective (akhiran -ial) → essential.",
+      "correctReason": "Pilihan (C) \"essential\" paling tepat melengkapi kalimat. Posisi Kursi Adjective: Tetangga kanan bagian kosong adalah kata benda jamak habitats (Noun). Kata yang bertugas menjelaskan kata benda di sebelah kanannya wajib berbentuk Adjective (akhiran -ial) → essential.",
+      "whyWrong": {
+        "A": "(A) essence adalah Noun (intipati/esensi), bukan kata sifat untuk menjelaskan benda habitats.",
+        "B": "(B) essentially adalah Adverb (berakhiran -ly). Kata keterangan tidak digunakan langsung di depan kata benda untuk menerangkan sifat benda tersebut.",
+        "D": "(D) essentials adalah Noun jamak. Ingat aturan emas: Adjective tidak pernah memakai akhiran -s."
+      },
+      "correction": "Coral reefs provide essential habitats for roughly one-quarter of all known marine fish species."
+    }
+  },
+  {
+    "id": "html-a-m1-q7",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adverb vs Adjective Sebelum Noun",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Botanists discovered that [[A|densely]] forests in tropical lowlands [[B|absorb]] vast [[C|amounts]] of atmospheric [[D|carbon]].",
+    "options": {
+      "A": "densely",
+      "B": "absorb",
+      "C": "amounts",
+      "D": "carbon"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Cek Tetangga Kanan: Di sebelah kanan [A] densely terdapat kata benda forests (Noun). Yang berhak menjelaskan kata benda adalah Adjective (dense), bukan Adverb (-ly).",
+      "correctReason": "Bagian [A] (densely) merupakan bagian yang salah secara tata bahasa. Cek Tetangga Kanan: Di sebelah kanan [A] densely terdapat kata benda forests (Noun). Yang berhak menjelaskan kata benda adalah Adjective (dense), bukan Adverb (-ly).",
+      "whyWrong": {
+        "B": "[B] absorb sudah benar sebagai kata kerja jamak (tanpa -s) untuk subjek jamak forests.",
+        "C": "[C] amounts sudah benar sebagai kata benda jamak setelah kata sifat vast.",
+        "D": "[D] carbon sudah benar sebagai kata benda inti setelah kata sifat atmospheric."
+      },
+      "correction": "Botanists discovered that dense forests in tropical lowlands absorb vast amounts of atmospheric carbon."
+    }
+  },
+  {
+    "id": "html-a-m1-q8",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parallel Structure (Daftar Sejajar)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "A well-designed architectural [[A|blueprint]] must balance structural [[B|safety]], aesthetic appeal, and economic [[C|feasible]] before [[D|construction]] begins.",
+    "options": {
+      "A": "blueprint",
+      "B": "safety",
+      "C": "feasible",
+      "D": "construction"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Aturan Parallel Structure: Daftar objek yang dihubungkan oleh koma dan and harus memiliki kelas kata yang sama: structural safety (Noun), aesthetic appeal (Noun), dan economic ___ (wajib Noun). Kata feasible (akhiran -ible) adalah Adjective, sehingga harus diubah menjadi feasibility.",
+      "correctReason": "Bagian [C] (feasible) merupakan bagian yang salah secara tata bahasa. Aturan Parallel Structure: Daftar objek yang dihubungkan oleh koma dan and harus memiliki kelas kata yang sama: structural safety (Noun), aesthetic appeal (Noun), dan economic ___ (wajib Noun). Kata feasible (akhiran -ible) adalah Adjective, sehingga harus diubah menjadi feasibility.",
+      "whyWrong": {
+        "A": "[A] blueprint sudah benar sebagai kata benda tunggal subjek kalimat.",
+        "B": "[B] safety sudah benar sebagai Noun (akhiran -ty) setelah kata sifat structural.",
+        "D": "[D] construction sudah benar sebagai Noun (akhiran -tion) yang menjadi subjek klausa setelah before."
+      },
+      "correction": "A well-designed architectural blueprint must balance structural safety, aesthetic appeal, and economic feasibility before construction begins."
+    }
+  },
+  {
+    "id": "html-a-m1-q9",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Posisi Kursi Noun Setelah Preposisi + Adj",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "When volcanic ash [[A|settles]] on agricultural fields, it [[B|gradually]] supplies the soil with [[C|vital]] [[D|nutritiously]].",
+    "options": {
+      "A": "settles",
+      "B": "gradually",
+      "C": "vital",
+      "D": "nutritiously"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Posisi Kursi Noun Setelah Preposisi + Adjective: Setelah preposisi with dan kata sifat vital, kalimat membutuhkan objek berupa Noun (Kata Benda) yaitu nutrients (atau nutrition), bukan Adverb (-ly) (nutritiously).",
+      "correctReason": "Bagian [D] (nutritiously) merupakan bagian yang salah secara tata bahasa. Posisi Kursi Noun Setelah Preposisi + Adjective: Setelah preposisi with dan kata sifat vital, kalimat membutuhkan objek berupa Noun (Kata Benda) yaitu nutrients (atau nutrition), bukan Adverb (-ly) (nutritiously).",
+      "whyWrong": {
+        "A": "[A] settles sudah benar sebagai kata kerja tunggal berakhiran -s untuk subjek tak terhitung volcanic ash.",
+        "B": "[B] gradually sudah benar sebagai Adverb (-ly) yang menjelaskan kata kerja supplies.",
+        "C": "[C] vital sudah benar sebagai Adjective (akhiran -al) yang menjelaskan objek benda di sebelah kanannya."
+      },
+      "correction": "When volcanic ash settles on agricultural fields, it gradually supplies the soil with vital nutrients."
+    }
+  },
+  {
+    "id": "html-a-m1-q10",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adverb Menjelaskan Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Modern fiber-optic cables [[A|transmit]] digital data [[B|rapid]] across continents with [[C|minimal]] signal [[D|loss]].",
+    "options": {
+      "A": "transmit",
+      "B": "rapid",
+      "C": "minimal",
+      "D": "loss"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Aturan Adverb Menjelaskan Verb: Kata di posisi [B] menjelaskan cara kerja kata kerja transmit (mengirimkan dengan cepat). Kata sifat (rapid) tidak boleh menerangkan kata kerja; wajib diubah menjadi Adverb (-ly) → rapidly.",
+      "correctReason": "Bagian [B] (rapid) merupakan bagian yang salah secara tata bahasa. Aturan Adverb Menjelaskan Verb: Kata di posisi [B] menjelaskan cara kerja kata kerja transmit (mengirimkan dengan cepat). Kata sifat (rapid) tidak boleh menerangkan kata kerja; wajib diubah menjadi Adverb (-ly) → rapidly.",
+      "whyWrong": {
+        "A": "[A] transmit sudah benar sebagai kata kerja jamak untuk subjek jamak Modern fiber-optic cables.",
+        "C": "[C] minimal sudah benar sebagai Adjective (akhiran -al) yang menerangkan signal loss.",
+        "D": "[D] loss sudah benar sebagai kata benda inti di akhir frasa preposisi."
+      },
+      "correction": "Modern fiber-optic cables transmit digital data rapidly across continents with minimal signal loss."
+    }
+  },
+  {
+    "id": "html-a-m2-q11",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement (Frasa Preposisi)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "The chemical composition of meteorites found in Antarctica ______ valuable clues about the early solar system.",
+    "options": {
+      "A": "provides",
+      "B": "provide",
+      "C": "providing",
+      "D": "are providing"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Coret Frasa Preposisi: Coret bagian of meteorites found in Antarctica. Inti subjeknya adalah The chemical composition (tunggal), sehingga kata kerja Simple Present wajib memakai akhiran -s → provides.",
+      "correctReason": "Pilihan (A) \"provides\" paling tepat melengkapi kalimat. Coret Frasa Preposisi: Coret bagian of meteorites found in Antarctica. Inti subjeknya adalah The chemical composition (tunggal), sehingga kata kerja Simple Present wajib memakai akhiran -s → provides.",
+      "whyWrong": {
+        "B": "(B) provide adalah kata kerja untuk subjek jamak. Kata jamak meteorites bukan subjek karena berada di belakang preposisi of.",
+        "C": "(C) providing adalah Verb-ing tanpa to be, sehingga kalimat kehilangan kata kerja utamanya.",
+        "D": "(D) are providing memakai to be jamak (are), bertentangan dengan subjek tunggal The chemical composition."
+      },
+      "correction": "The chemical composition of meteorites found in Antarctica provides valuable clues about the early solar system."
+    }
+  },
+  {
+    "id": "html-a-m2-q12",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement (Subjek Jamak)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Recent satellite observations of the shrinking polar ice cap ______ a sharp acceleration in summer melting.",
+    "options": {
+      "A": "indicates",
+      "B": "is indicating",
+      "C": "has indicated",
+      "D": "indicate"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Coret Frasa Preposisi: Coret of the shrinking polar ice cap. Inti subjeknya adalah Recent satellite observations (jamak, berakhiran -s), sehingga kata kerja Simple Present tidak boleh memakai akhiran -s → indicate.",
+      "correctReason": "Pilihan (D) \"indicate\" paling tepat melengkapi kalimat. Coret Frasa Preposisi: Coret of the shrinking polar ice cap. Inti subjeknya adalah Recent satellite observations (jamak, berakhiran -s), sehingga kata kerja Simple Present tidak boleh memakai akhiran -s → indicate.",
+      "whyWrong": {
+        "A": "(A) indicates adalah kata kerja tunggal berakhiran -s. Jangan terkecoh oleh kata tunggal ice cap yang berada di dalam frasa preposisi of....",
+        "B": "(B) is indicating memakai to be tunggal (is), tidak cocok dengan subjek jamak observations.",
+        "C": "(C) has indicated memakai kata kerja bantu tunggal (has), tidak cocok dengan subjek jamak."
+      },
+      "correction": "Recent satellite observations of the shrinking polar ice cap indicate a sharp acceleration in summer melting."
+    }
+  },
+  {
+    "id": "html-a-m2-q13",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Passive Voice + Penanda Waktu Lampau",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "In 1869, the first periodic table of chemical elements ______ by Russian chemist Dmitri Mendeleev.",
+    "options": {
+      "A": "published",
+      "B": "was publishing",
+      "C": "has been published",
+      "D": "was published"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Detektor Kalimat Pasif + Tahun Lampau: Subjek benda mati (the first periodic table) + penanda pelaku by ... + tahun lampau spesifik In 1869 = wajib pola pasif lampau tunggal was + Verb 3 → was published.",
+      "correctReason": "Pilihan (D) \"was published\" paling tepat melengkapi kalimat. Detektor Kalimat Pasif + Tahun Lampau: Subjek benda mati (the first periodic table) + penanda pelaku by ... + tahun lampau spesifik In 1869 = wajib pola pasif lampau tunggal was + Verb 3 → was published.",
+      "whyWrong": {
+        "A": "(A) published bermakna aktif ('menerbitkan'). Tabel periodik (the first periodic table) adalah benda yang diterbitkan, bukan pelaku.",
+        "B": "(B) was publishing juga bermakna aktif ('sedang menerbitkan'), bertentangan dengan penanda pelaku by Russian chemist....",
+        "C": "(C) has been published adalah Present Perfect yang tidak boleh dipasangkan dengan tahun lampau spesifik seperti In 1869."
+      },
+      "correction": "In 1869, the first periodic table of chemical elements was published by Russian chemist Dmitri Mendeleev."
+    }
+  },
+  {
+    "id": "html-a-m2-q14",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Irregular Verbs dalam Kalimat Pasif",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "During the Renaissance, hundreds of anatomical sketches ______ by Leonardo da Vinci to study human muscle structure.",
+    "options": {
+      "A": "were drew",
+      "B": "were drawn",
+      "C": "drew",
+      "D": "have drew"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Aturan To Be + Verb 3 (Irregular Verbs): Subjek benda jamak (hundreds of anatomical sketches) + penanda pelaku by Leonardo da Vinci membutuhkan pola pasif lampau jamak were + Verb 3 (draw - drew - drawn).",
+      "correctReason": "Pilihan (B) \"were drawn\" paling tepat melengkapi kalimat. Aturan To Be + Verb 3 (Irregular Verbs): Subjek benda jamak (hundreds of anatomical sketches) + penanda pelaku by Leonardo da Vinci membutuhkan pola pasif lampau jamak were + Verb 3 (draw - drew - drawn).",
+      "whyWrong": {
+        "A": "(A) were drew melanggar aturan dasar tata bahasa karena memasangkan to be (were) dengan Verb 2 (drew).",
+        "C": "(C) drew bermakna aktif ('menggambar'), sedangkan subjeknya adalah sketsa anatomi (benda yang digambar).",
+        "D": "(D) have drew salah karena memasangkan have dengan Verb 2 (seharusnya Verb 3) dan bermakna aktif."
+      },
+      "correction": "During the Renaissance, hundreds of anatomical sketches were drawn by Leonardo da Vinci to study human muscle structure."
+    }
+  },
+  {
+    "id": "html-a-m2-q15",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Active vs Passive (Subjek Tunggal)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Every year, a massive plume of mineral dust from the Sahara Desert ______ across the Atlantic Ocean toward the Amazon Basin.",
+    "options": {
+      "A": "blows",
+      "B": "is blown",
+      "C": "are blown",
+      "D": "blowing"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Gabungan Coret Preposisi & Makna Pasif: Coret of mineral dust from the Sahara Desert. Inti subjeknya adalah a massive plume (tunggal) dan bermakna pasif ('tertiup/ditiup'), sehingga wajib menggunakan is + Verb 3 → is blown.",
+      "correctReason": "Pilihan (B) \"is blown\" paling tepat melengkapi kalimat. Gabungan Coret Preposisi & Makna Pasif: Coret of mineral dust from the Sahara Desert. Inti subjeknya adalah a massive plume (tunggal) dan bermakna pasif ('tertiup/ditiup'), sehingga wajib menggunakan is + Verb 3 → is blown.",
+      "whyWrong": {
+        "A": "(A) blows bermakna aktif ('meniup'). Gumpalan debu (plume of mineral dust) tidak meniup dirinya sendiri, melainkan tertiup/ditiup angin melintasi samudra.",
+        "C": "(C) are blown menggunakan to be jamak (are), tidak cocok dengan subjek tunggal a massive plume.",
+        "D": "(D) blowing adalah Verb-ing tanpa to be, sehingga kalimat tidak memiliki kata kerja utama."
+      },
+      "correction": "Every year, a massive plume of mineral dust from the Sahara Desert is blown across the Atlantic Ocean toward the Amazon Basin."
+    }
+  },
+  {
+    "id": "html-a-m2-q16",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Pola 'One of the'",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "One of the earliest surviving astronomical instruments ______ an ancient bronze astrolabe preserved in a museum in Oxford.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "have been",
+      "D": "is"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Rumus Wajib 'One of the': One of the + [Kata Benda Jamak: instruments] + [Kata Kerja Tunggal: is]. Inti subjeknya adalah kata paling depan yaitu One (tunggal).",
+      "correctReason": "Pilihan (D) \"is\" paling tepat melengkapi kalimat. Rumus Wajib 'One of the': One of the + [Kata Benda Jamak: instruments] + [Kata Kerja Tunggal: is]. Inti subjeknya adalah kata paling depan yaitu One (tunggal).",
+      "whyWrong": {
+        "A": "(A) are adalah kata kerja jamak. Jangan terkecoh oleh kata jamak instruments karena inti subjeknya adalah kata One.",
+        "B": "(B) were adalah kata kerja lampau jamak, tidak sesuai dengan subjek tunggal One dan fakta masa kini.",
+        "C": "(C) have been memakai kata kerja bantu jamak (have), bukan bentuk tunggal."
+      },
+      "correction": "One of the earliest surviving astronomical instruments is an ancient bronze astrolabe preserved in a museum in Oxford."
+    }
+  },
+  {
+    "id": "html-a-m2-q17",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Pelanggaran To Be + Verb 2",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Several [[A|historic]] stained-glass windows [[B|were]] [[C|broke]] when a severe hailstorm [[D|struck]] the cathedral.",
+    "options": {
+      "A": "historic",
+      "B": "were",
+      "C": "broke",
+      "D": "struck"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pelanggaran Aturan To Be + Verb 2: Keluarga to be (were) dilarang keras dipasangkan dengan Verb 2 (broke). Kalimat pasif wajib memakai Verb 3 (break - broke - broken).",
+      "correctReason": "Bagian [C] (broke) merupakan bagian yang salah secara tata bahasa. Pelanggaran Aturan To Be + Verb 2: Keluarga to be (were) dilarang keras dipasangkan dengan Verb 2 (broke). Kalimat pasif wajib memakai Verb 3 (break - broke - broken).",
+      "whyWrong": {
+        "A": "[A] historic sudah benar sebagai Adjective (akhiran -ic) yang menerangkan stained-glass windows.",
+        "B": "[B] were sudah benar sebagai to be lampau jamak untuk subjek jamak windows.",
+        "D": "[D] struck sudah benar sebagai Verb 2 (strike - struck - struck) untuk kejadian lampau."
+      },
+      "correction": "Several historic stained-glass windows were broken when a severe hailstorm struck the cathedral."
+    }
+  },
+  {
+    "id": "html-a-m2-q18",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement (Has vs Have)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "The [[A|discovery]] of microscopic fossils in ancient sedimentary rocks [[B|have]] helped [[C|geologists]] reconstruct Earth's [[D|early]] climate.",
+    "options": {
+      "A": "discovery",
+      "B": "have",
+      "C": "geologists",
+      "D": "early"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Coret Frasa Preposisi: Coret of microscopic fossils in ancient sedimentary rocks. Inti subjeknya adalah The discovery (tunggal), sehingga kata kerja bantu pada [B] have harus diganti menjadi bentuk tunggal has.",
+      "correctReason": "Bagian [B] (have) merupakan bagian yang salah secara tata bahasa. Coret Frasa Preposisi: Coret of microscopic fossils in ancient sedimentary rocks. Inti subjeknya adalah The discovery (tunggal), sehingga kata kerja bantu pada [B] have harus diganti menjadi bentuk tunggal has.",
+      "whyWrong": {
+        "A": "[A] discovery sudah benar sebagai kata benda inti subjek setelah artikel The.",
+        "C": "[C] geologists sudah benar sebagai objek kata benda jamak setelah kata kerja helped.",
+        "D": "[D] early sudah benar sebagai kata sifat yang menerangkan kata benda climate."
+      },
+      "correction": "The discovery of microscopic fossils in ancient sedimentary rocks has helped geologists reconstruct Earth's early climate."
+    }
+  },
+  {
+    "id": "html-a-m2-q19",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Penanda Waktu Lampau vs Present Perfect",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "In 1953, Rosalind Franklin [[A|has]] captured [[B|critical]] X-ray diffraction images that [[C|revealed]] the helical structure of [[D|DNA]].",
+    "options": {
+      "A": "has",
+      "B": "critical",
+      "C": "revealed",
+      "D": "DNA"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Aturan Penanda Waktu Lampau Spesifik: Keterangan waktu lampau yang pasti seperti In 1953 dilarang dipasangkan dengan Present Perfect (has captured). Hapus kata has pada [A] agar menjadi Simple Past (captured).",
+      "correctReason": "Bagian [A] (has) merupakan bagian yang salah secara tata bahasa. Aturan Penanda Waktu Lampau Spesifik: Keterangan waktu lampau yang pasti seperti In 1953 dilarang dipasangkan dengan Present Perfect (has captured). Hapus kata has pada [A] agar menjadi Simple Past (captured).",
+      "whyWrong": {
+        "B": "[B] critical sudah benar sebagai Adjective (akhiran -al) yang menerangkan frasa benda X-ray diffraction images.",
+        "C": "[C] revealed sudah benar sebagai kata kerja lampau (Simple Past) di dalam klausa that.",
+        "D": "[D] DNA sudah benar sebagai kata benda inti di akhir frasa preposisi of DNA."
+      },
+      "correction": "In 1953, Rosalind Franklin captured critical X-ray diffraction images that revealed the helical structure of DNA."
+    }
+  },
+  {
+    "id": "html-a-m2-q20",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Irregular Verbs (Was Chose vs Was Chosen)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Because of its [[A|high]] melting point, tungsten [[B|was]] [[C|chose]] as the primary filament material in early [[D|incandescent]] lamps.",
+    "options": {
+      "A": "high",
+      "B": "was",
+      "C": "chose",
+      "D": "incandescent"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pelanggaran To Be + Verb 2: Setelah to be (was), kalimat pasif wajib memakai bentuk Verb 3 (choose - chose - chosen), bukan Verb 2 (chose).",
+      "correctReason": "Bagian [C] (chose) merupakan bagian yang salah secara tata bahasa. Pelanggaran To Be + Verb 2: Setelah to be (was), kalimat pasif wajib memakai bentuk Verb 3 (choose - chose - chosen), bukan Verb 2 (chose).",
+      "whyWrong": {
+        "A": "[A] high sudah benar sebagai Adjective yang menerangkan melting point.",
+        "B": "[B] was sudah benar sebagai to be lampau tunggal untuk subjek tunggal tungsten.",
+        "D": "[D] incandescent sudah benar sebagai Adjective yang menerangkan kata benda lamps."
+      },
+      "correction": "Because of its high melting point, tungsten was chosen as the primary filament material in early incandescent lamps."
+    }
+  },
+  {
+    "id": "html-a-m3-q21",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Appositives (Keterangan Apit Dua Koma)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Marie Curie, ______, became the first person to win Nobel Prizes in two different scientific fields.",
+    "options": {
+      "A": "she was a Polish-born physicist",
+      "B": "a Polish-born physicist",
+      "C": "was a Polish-born physicist",
+      "D": "who a Polish-born physicist"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Pola Appositive: Kalimat sudah memiliki Subject (Marie Curie) dan Verb utama (became). Posisi di antara dua koma adalah Appositive yang hanya boleh diisi Frasa Benda (Noun Phrase) tanpa Subject dan tanpa Verb baru → a Polish-born physicist.",
+      "correctReason": "Pilihan (B) \"a Polish-born physicist\" paling tepat melengkapi kalimat. Pola Appositive: Kalimat sudah memiliki Subject (Marie Curie) dan Verb utama (became). Posisi di antara dua koma adalah Appositive yang hanya boleh diisi Frasa Benda (Noun Phrase) tanpa Subject dan tanpa Verb baru → a Polish-born physicist.",
+      "whyWrong": {
+        "A": "(A) she was a Polish-born physicist memasukkan Subject (she) dan Verb (was) baru tanpa ada kata hubung (connector), sehingga menyebabkan double subject & double verb.",
+        "C": "(C) was a Polish-born physicist memasukkan kata kerja kedua (was) padahal kalimat sudah memiliki kata kerja utama became.",
+        "D": "(D) who a Polish-born physicist salah karena setelah connector who tidak tersedia kata kerja (was)."
+      },
+      "correction": "Marie Curie, a Polish-born physicist, became the first person to win Nobel Prizes in two different scientific fields."
+    }
+  },
+  {
+    "id": "html-a-m3-q22",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Connectors vs Prepositions (2 Klausa)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Migratory birds can navigate across overcast skies ______ they detect subtle variations in Earth's magnetic field.",
+    "options": {
+      "A": "because",
+      "B": "because of",
+      "C": "despite",
+      "D": "during"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Rumus Hitung Klausa (Connector = Verb - 1): Kalimat memiliki 2 Verb utama (can navigate dan detect), sehingga wajib ada 1 Connector klausa yang menyambungkan keduanya → because.",
+      "correctReason": "Pilihan (A) \"because\" paling tepat melengkapi kalimat. Rumus Hitung Klausa (Connector = Verb - 1): Kalimat memiliki 2 Verb utama (can navigate dan detect), sehingga wajib ada 1 Connector klausa yang menyambungkan keduanya → because.",
+      "whyWrong": {
+        "B": "(B) because of adalah Preposition yang hanya boleh diikuti frasa benda (Noun Phrase), bukan klausa lengkap (they detect...).",
+        "C": "(C) despite adalah Preposition pertentangan yang diikuti frasa benda, bukan subjek + kata kerja.",
+        "D": "(D) during adalah Preposition penunjuk waktu yang diikuti frasa benda, bukan klausa lengkap."
+      },
+      "correction": "Migratory birds can navigate across overcast skies because they detect subtle variations in Earth's magnetic field."
+    }
+  },
+  {
+    "id": "html-a-m3-q23",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Present Participle vs Main Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "The tectonic plates ______ beneath the Pacific Ocean move at a rate of several centimeters per year.",
+    "options": {
+      "A": "lie",
+      "B": "are lying",
+      "C": "they lie",
+      "D": "lying"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Detektor Participle (Penjelas Kata Benda): Kalimat sudah memiliki 1 Subject (The tectonic plates) dan 1 Verb utama (move) tanpa connector. Bentuk Verb-ing tanpa to be (lying = 'yang terletak') berfungsi sebagai Adjective / Participle, bukan kata kerja utama.",
+      "correctReason": "Pilihan (D) \"lying\" paling tepat melengkapi kalimat. Detektor Participle (Penjelas Kata Benda): Kalimat sudah memiliki 1 Subject (The tectonic plates) dan 1 Verb utama (move) tanpa connector. Bentuk Verb-ing tanpa to be (lying = 'yang terletak') berfungsi sebagai Adjective / Participle, bukan kata kerja utama.",
+      "whyWrong": {
+        "A": "(A) lie adalah kata kerja utama (Verb 1). Karena di belakang kalimat sudah ada kata kerja utama move tanpa connector, pilihan ini menciptakan double verb.",
+        "B": "(B) are lying juga merupakan kata kerja utama (Present Continuous), sehingga bertabrakan dengan kata kerja utama move.",
+        "C": "(C) they lie menambahkan Subject dan Verb baru tanpa kata hubung."
+      },
+      "correction": "The tectonic plates lying beneath the Pacific Ocean move at a rate of several centimeters per year."
+    }
+  },
+  {
+    "id": "html-a-m3-q24",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Past Participle vs Main Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Solar radiation ______ by greenhouse gases warms the lower atmosphere and keeps Earth's surface habitable.",
+    "options": {
+      "A": "traps",
+      "B": "is trapped",
+      "C": "trapping",
+      "D": "trapped"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Past Participle (Verb 3 Tanpa To Be): Ketika kata benda dikenai tindakan pasif (radiasi yang terperangkap oleh gas rumah kaca) dan kalimat sudah memiliki kata kerja utama (warms ... and keeps), gunakan Verb 3 tanpa to be → trapped.",
+      "correctReason": "Pilihan (D) \"trapped\" paling tepat melengkapi kalimat. Past Participle (Verb 3 Tanpa To Be): Ketika kata benda dikenai tindakan pasif (radiasi yang terperangkap oleh gas rumah kaca) dan kalimat sudah memiliki kata kerja utama (warms ... and keeps), gunakan Verb 3 tanpa to be → trapped.",
+      "whyWrong": {
+        "A": "(A) traps adalah kata kerja utama aktif. Kalimat sudah memiliki dua kata kerja utama (warms ... and keeps ...) tanpa connector klausa.",
+        "B": "(B) is trapped adalah kata kerja utama pasif (to be + V3), sehingga menyebabkan double verb dengan warms.",
+        "C": "(C) trapping bermakna aktif ('yang memerangkap'), padahal radiasi matahari dikenai tindakan pasif oleh gas rumah kaca (by greenhouse gases)."
+      },
+      "correction": "Solar radiation trapped by greenhouse gases warms the lower atmosphere and keeps Earth's surface habitable."
+    }
+  },
+  {
+    "id": "html-a-m3-q25",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Preposition Sebelum Frasa Benda",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "______ the extreme atmospheric pressure on Venus, unmanned space probes can survive on its surface for only a few hours.",
+    "options": {
+      "A": "Although",
+      "B": "Even though",
+      "C": "Despite",
+      "D": "While"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Hitung Jumlah Verb Sebelum Memilih Penghubung: Kalimat ini hanya memiliki 1 Verb utama (can survive), dan bagian sebelum koma tidak memiliki kata kerja. Oleh karena itu, wajib memakai Preposition (Despite = meskipun), bukan Connector.",
+      "correctReason": "Pilihan (C) \"Despite\" paling tepat melengkapi kalimat. Hitung Jumlah Verb Sebelum Memilih Penghubung: Kalimat ini hanya memiliki 1 Verb utama (can survive), dan bagian sebelum koma tidak memiliki kata kerja. Oleh karena itu, wajib memakai Preposition (Despite = meskipun), bukan Connector.",
+      "whyWrong": {
+        "A": "(A) Although adalah Connector klausa yang wajib diikuti oleh Subject + Verb, sedangkan the extreme atmospheric pressure on Venus hanyalah frasa benda tanpa kata kerja.",
+        "B": "(B) Even though adalah Connector klausa, sehingga membutuhkan kata kerja di dalam klausa pertamanya.",
+        "D": "(D) While juga berfungsi sebagai Connector yang memerlukan Subject + Verb."
+      },
+      "correction": "Despite the extreme atmospheric pressure on Venus, unmanned space probes can survive on its surface for only a few hours."
+    }
+  },
+  {
+    "id": "html-a-m3-q26",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Adjective Clause Connector",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Bioluminescent fungi produce a faint greenish glow ______ attracts nocturnal insects to help disperse their spores.",
+    "options": {
+      "A": "it",
+      "B": "that",
+      "C": "what",
+      "D": "where"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Connector + Subject dalam Adjective Clause: Kalimat memiliki 2 Verb utama (produce dan attracts), sehingga membutuhkan 1 Connector sekaligus Subject untuk kata kerja kedua yang merujuk pada benda a faint greenish glow → that (atau which).",
+      "correctReason": "Pilihan (B) \"that\" paling tepat melengkapi kalimat. Connector + Subject dalam Adjective Clause: Kalimat memiliki 2 Verb utama (produce dan attracts), sehingga membutuhkan 1 Connector sekaligus Subject untuk kata kerja kedua yang merujuk pada benda a faint greenish glow → that (atau which).",
+      "whyWrong": {
+        "A": "(A) it adalah kata ganti (pronoun), bukan connector. Jika memakai it, terdapat 2 Verb (produce dan attracts) tanpa penghubung.",
+        "C": "(C) what tidak digunakan sebagai relative pronoun di belakang kata benda yang sudah disebutkan (a faint greenish glow).",
+        "D": "(D) where adalah penghubung keterangan tempat dan tidak bisa menjadi subjek langsung bagi kata kerja attracts."
+      },
+      "correction": "Bioluminescent fungi produce a faint greenish glow that attracts nocturnal insects to help disperse their spores."
+    }
+  },
+  {
+    "id": "html-a-m3-q27",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Double Subject pada Noun Clause",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "[[A|How]] monarch butterflies [[B|navigate]] thousands of miles to the same winter roosts [[C|it remains]] a fascinating subject of [[D|research]].",
+    "options": {
+      "A": "How",
+      "B": "navigate",
+      "C": "it remains",
+      "D": "research"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Jebakan Double Subject pada Noun Clause: Klausa How monarch butterflies navigate thousands of miles to the same winter roosts sudah dihitung sebagai satu Subject tunggal utuh. Menambahkan kata ganti it pada [C] it remains menciptakan subjek ganda. Cukup gunakan remains.",
+      "correctReason": "Bagian [C] (it remains) merupakan bagian yang salah secara tata bahasa. Jebakan Double Subject pada Noun Clause: Klausa How monarch butterflies navigate thousands of miles to the same winter roosts sudah dihitung sebagai satu Subject tunggal utuh. Menambahkan kata ganti it pada [C] it remains menciptakan subjek ganda. Cukup gunakan remains.",
+      "whyWrong": {
+        "A": "[A] How sudah benar sebagai pembuka Noun Clause yang menjadi subjek kalimat.",
+        "B": "[B] navigate sudah benar sebagai kata kerja jamak untuk subjek jamak monarch butterflies.",
+        "D": "[D] research sudah benar sebagai objek kata benda setelah preposisi of."
+      },
+      "correction": "How monarch butterflies navigate thousands of miles to the same winter roosts remains a fascinating subject of research."
+    }
+  },
+  {
+    "id": "html-a-m3-q28",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Double Verb Tanpa Connector",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Astronomers [[A|observed]] a distant exoplanet [[B|orbits]] its host star every three [[C|terrestrial]] [[D|days]].",
+    "options": {
+      "A": "observed",
+      "B": "orbits",
+      "C": "terrestrial",
+      "D": "days"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Pelanggaran Rumus Jumlah Klausa: Kalimat sudah memiliki kata kerja utama observed dan tidak tersedia connector. Menaruh kata kerja utama kedua orbits pada [B] menyebabkan double verb. Ubah menjadi Participle (orbiting) atau tambahkan penghubung (that orbits).",
+      "correctReason": "Bagian [B] (orbits) merupakan bagian yang salah secara tata bahasa. Pelanggaran Rumus Jumlah Klausa: Kalimat sudah memiliki kata kerja utama observed dan tidak tersedia connector. Menaruh kata kerja utama kedua orbits pada [B] menyebabkan double verb. Ubah menjadi Participle (orbiting) atau tambahkan penghubung (that orbits).",
+      "whyWrong": {
+        "A": "[A] observed sudah benar sebagai kata kerja utama lampau (Simple Past) untuk subjek Astronomers.",
+        "C": "[C] terrestrial sudah benar sebagai Adjective (akhiran -ial) yang menerangkan days.",
+        "D": "[D] days sudah benar dalam bentuk jamak setelah bilangan three."
+      },
+      "correction": "Astronomers observed a distant exoplanet orbiting its host star every three terrestrial days."
+    }
+  },
+  {
+    "id": "html-a-m3-q29",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Preposition vs Connector (Because of vs Because)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "[[A|Because of]] glacial ice [[B|contains]] trapped air bubbles, scientists can analyze the composition of [[C|ancient]] [[D|atmospheres]].",
+    "options": {
+      "A": "Because of",
+      "B": "contains",
+      "C": "ancient",
+      "D": "atmospheres"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Perbedaan Preposition dan Connector: Di sebelah kanan [A] Because of terdapat klausa lengkap (Subject glacial ice + Verb contains). Preposition (Because of) hanya boleh diikuti frasa benda; untuk menghubungkan dua klausa wajib memakai Connector (Because).",
+      "correctReason": "Bagian [A] (Because of) merupakan bagian yang salah secara tata bahasa. Perbedaan Preposition dan Connector: Di sebelah kanan [A] Because of terdapat klausa lengkap (Subject glacial ice + Verb contains). Preposition (Because of) hanya boleh diikuti frasa benda; untuk menghubungkan dua klausa wajib memakai Connector (Because).",
+      "whyWrong": {
+        "B": "[B] contains sudah benar sebagai kata kerja tunggal berakhiran -s untuk subjek tak terhitung glacial ice.",
+        "C": "[C] ancient sudah benar sebagai Adjective yang menerangkan kata benda atmospheres.",
+        "D": "[D] atmospheres sudah benar sebagai objek kata benda jamak di akhir frasa preposisi."
+      },
+      "correction": "Because glacial ice contains trapped air bubbles, scientists can analyze the composition of ancient atmospheres."
+    }
+  },
+  {
+    "id": "html-a-m3-q30",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Pronoun untuk Manusia (Who vs Which)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_gabungan_30_soal.html",
+    "prompt": "Cartographers [[A|which]] specialize in marine navigation [[B|rely]] on sonar bathymetry to [[C|chart]] underwater [[D|ridges]].",
+    "options": {
+      "A": "which",
+      "B": "rely",
+      "C": "chart",
+      "D": "ridges"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Aturan Relative Pronoun (Who vs Which): Kata hubung which hanya boleh merujuk pada benda mati, hewan, atau konsep. Karena merujuk pada Cartographers (ahli pemetaan = manusia), wajib menggunakan who (atau that).",
+      "correctReason": "Bagian [A] (which) merupakan bagian yang salah secara tata bahasa. Aturan Relative Pronoun (Who vs Which): Kata hubung which hanya boleh merujuk pada benda mati, hewan, atau konsep. Karena merujuk pada Cartographers (ahli pemetaan = manusia), wajib menggunakan who (atau that).",
+      "whyWrong": {
+        "B": "[B] rely sudah benar sebagai kata kerja utama jamak untuk subjek jamak Cartographers.",
+        "C": "[C] chart sudah benar sebagai Verb 1 (memetakan) setelah kata to.",
+        "D": "[D] ridges sudah benar sebagai objek kata benda jamak setelah kata sifat underwater."
+      },
+      "correction": "Cartographers who specialize in marine navigation rely on sonar bathymetry to chart underwater ridges."
+    }
+  },
+  {
+    "id": "html-b-m1-q1",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parts of Speech",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The widespread ______ of commercial aviation in the mid-twentieth century dramatically shortened international travel times.",
+    "options": {
+      "A": "expand",
+      "B": "expansive",
+      "C": "expansion",
+      "D": "expansively"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Teknik Cek Tetangga (Pola #4): Bagian kosong diapit oleh The + Adjective (widespread) di kiri dan preposisi of di kanan. Posisi ini mutlak milik Noun (Kata Benda). Akhiran -sion pada expansion adalah penanda pasti Noun.",
+      "correctReason": "Pilihan (C) \"expansion\" paling tepat melengkapi kalimat. Teknik Cek Tetangga (Pola #4): Bagian kosong diapit oleh The + Adjective (widespread) di kiri dan preposisi of di kanan. Posisi ini mutlak milik Noun (Kata Benda). Akhiran -sion pada expansion adalah penanda pasti Noun.",
+      "whyWrong": {
+        "A": "(A) expand adalah Verb 1 (kata kerja dasar). Posisi yang diapit oleh The widespread dan kata depan of tidak boleh diisi kata kerja.",
+        "B": "(B) expansive adalah Adjective (berakhiran -ive). Di antara kata sifat widespread dan preposisi of dibutuhkan kata benda inti (Noun).",
+        "D": "(D) expansively adalah Adverb (berakhiran -ly). Kata keterangan tidak dapat berdiri sebagai inti subjek di depan preposisi of."
+      },
+      "correction": "The widespread expansion of commercial aviation in the mid-twentieth century dramatically shortened international travel times."
+    }
+  },
+  {
+    "id": "html-b-m1-q2",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parts of Speech",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Archaeologists uncovered a ______ preserved Roman mosaic beneath the courtyard of the ancient villa.",
+    "options": {
+      "A": "remark",
+      "B": "remarkable",
+      "C": "remarkably",
+      "D": "remarked"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Teknik Cek Tetangga (Adverb + Participle Adjective): Kata preserved (yang terawetkan) berdiri di depan kata benda Roman mosaic sehingga berfungsi sebagai Adjective. Kata penjelas di sebelah kirinya wajib berbentuk Adverb (-ly) → remarkably.",
+      "correctReason": "Pilihan (C) \"remarkably\" paling tepat melengkapi kalimat. Teknik Cek Tetangga (Adverb + Participle Adjective): Kata preserved (yang terawetkan) berdiri di depan kata benda Roman mosaic sehingga berfungsi sebagai Adjective. Kata penjelas di sebelah kirinya wajib berbentuk Adverb (-ly) → remarkably.",
+      "whyWrong": {
+        "A": "(A) remark adalah Noun / Verb 1. Kata benda atau kata kerja dasar tidak dapat menerangkan kata sifat partisipial preserved.",
+        "B": "(B) remarkable adalah Adjective (akhiran -able). Untuk menerangkan kata sifat preserved di sebelahnya, dibutuhkan Adverb.",
+        "D": "(D) remarked adalah Verb 2 / Verb 3, sehingga salah secara struktur di depan kata preserved."
+      },
+      "correction": "Archaeologists uncovered a remarkably preserved Roman mosaic beneath the courtyard of the ancient villa."
+    }
+  },
+  {
+    "id": "html-b-m1-q3",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal vs Linking Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Without adequate insulation, residential buildings cannot ______ indoor heat efficiently during subzero winters.",
+    "options": {
+      "A": "retention",
+      "B": "retentive",
+      "C": "retaining",
+      "D": "retain"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Aturan Mutlak Modal Verb: Tetangga kiri adalah cannot (Modal Verb). Setelah modal (can, could, will, must, may, should), wajib diikuti Verb 1 Murni tanpa akhiran apa pun → retain.",
+      "correctReason": "Pilihan (D) \"retain\" paling tepat melengkapi kalimat. Aturan Mutlak Modal Verb: Tetangga kiri adalah cannot (Modal Verb). Setelah modal (can, could, will, must, may, should), wajib diikuti Verb 1 Murni tanpa akhiran apa pun → retain.",
+      "whyWrong": {
+        "A": "(A) retention adalah Noun (akhiran -tion). Setelah kata bantu modal cannot, kalimat membutuhkan kata kerja aksi, bukan kata benda.",
+        "B": "(B) retentive adalah Adjective (akhiran -ive), tidak dapat diletakkan langsung setelah modal cannot.",
+        "C": "(C) retaining adalah Verb-ing. Modal verb tidak pernah boleh diikuti akhiran -ing secara langsung."
+      },
+      "correction": "Without adequate insulation, residential buildings cannot retain indoor heat efficiently during subzero winters."
+    }
+  },
+  {
+    "id": "html-b-m1-q4",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal vs Linking Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Although early prototypes of the electric telegraph seemed ______ to investors, the invention soon transformed global news.",
+    "options": {
+      "A": "impractical",
+      "B": "impracticality",
+      "C": "impractically",
+      "D": "practice"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Aturan Linking Verb: Kata seemed (tampaknya) termasuk kelompok Linking Verb (sama seperti is, was, look, appear, remain). Pasangan wajib di sebelah kanannya adalah Adjective → impractical.",
+      "correctReason": "Pilihan (A) \"impractical\" paling tepat melengkapi kalimat. Aturan Linking Verb: Kata seemed (tampaknya) termasuk kelompok Linking Verb (sama seperti is, was, look, appear, remain). Pasangan wajib di sebelah kanannya adalah Adjective → impractical.",
+      "whyWrong": {
+        "B": "(B) impracticality adalah Noun (akhiran -ity). Setelah Linking Verb (seemed), pasangan wajibnya adalah kata sifat, bukan kata benda.",
+        "C": "(C) impractically adalah Adverb (-ly). Kata keterangan tidak dipakai untuk menggambarkan kondisi subjek setelah seemed.",
+        "D": "(D) practice adalah Noun / Verb, tidak sesuai secara makna maupun jenis kata setelah seemed."
+      },
+      "correction": "Although early prototypes of the electric telegraph seemed impractical to investors, the invention soon transformed global news."
+    }
+  },
+  {
+    "id": "html-b-m1-q5",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Preposition + Gerund",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Symphony conductors guide dozens of musicians simultaneously by ______ precise hand gestures and facial expressions.",
+    "options": {
+      "A": "use",
+      "B": "useful",
+      "C": "using",
+      "D": "usefully"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Teknik Cek Tetangga (Pola #3): Tetangga kiri adalah preposisi by dan di sebelah kanan terdapat objek benda. Setelah preposisi (in, on, for, by, of, without), kata kerja wajib diubah menjadi Verb-ing (Gerund) → using.",
+      "correctReason": "Pilihan (C) \"using\" paling tepat melengkapi kalimat. Teknik Cek Tetangga (Pola #3): Tetangga kiri adalah preposisi by dan di sebelah kanan terdapat objek benda. Setelah preposisi (in, on, for, by, of, without), kata kerja wajib diubah menjadi Verb-ing (Gerund) → using.",
+      "whyWrong": {
+        "A": "(A) use adalah Verb 1 murni. Setelah kata depan (preposition) seperti by, kata kerja dilarang memakai bentuk dasar V1.",
+        "B": "(B) useful adalah Adjective (akhiran -ful). Kata sifat tidak bisa langsung mengambil objek benda precise hand gestures.",
+        "D": "(D) usefully adalah Adverb (-ly), tidak dapat berfungsi sebagai objek dari preposisi by."
+      },
+      "correction": "Symphony conductors guide dozens of musicians simultaneously by using precise hand gestures and facial expressions."
+    }
+  },
+  {
+    "id": "html-b-m1-q6",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parts of Speech",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Contemporary [[A|architectural]] designs often incorporate [[B|naturally]] [[C|lighting]] to [[D|minimize]] daytime electricity consumption.",
+    "options": {
+      "A": "architectural",
+      "B": "naturally",
+      "C": "lighting",
+      "D": "minimize"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Cek Tetangga Kanan (Adjective vs Adverb): Di sebelah kanan [B] naturally terdapat kata benda lighting (Noun). Di depan Noun wajib diisi Adjective (natural), bukan Adverb (-ly).",
+      "correctReason": "Bagian [B] (naturally) merupakan bagian yang salah secara tata bahasa. Cek Tetangga Kanan (Adjective vs Adverb): Di sebelah kanan [B] naturally terdapat kata benda lighting (Noun). Di depan Noun wajib diisi Adjective (natural), bukan Adverb (-ly).",
+      "whyWrong": {
+        "A": "[A] architectural sudah benar sebagai Adjective (akhiran -al) yang menerangkan kata benda jamak designs.",
+        "C": "[C] lighting sudah benar sebagai kata benda (Noun = pencahayaan) yang menjadi objek dari kata kerja incorporate.",
+        "D": "[D] minimize sudah benar karena mengikuti pola to + Verb 1 murni (to minimize)."
+      },
+      "correction": "Contemporary architectural designs often incorporate natural lighting to minimize daytime electricity consumption."
+    }
+  },
+  {
+    "id": "html-b-m1-q7",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal vs Linking Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "When exposed to high humidity for several months, untreated wooden beams often [[A|become]] [[B|susceptibility]] to [[C|fungal]] [[D|decay]].",
+    "options": {
+      "A": "become",
+      "B": "susceptibility",
+      "C": "fungal",
+      "D": "decay"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Jebakan Linking Verb + Noun (-ity): Tetangga kiri [B] adalah become (Linking Verb). Setelah Linking Verb wajib diikuti Adjective (susceptible = rentan), bukan Noun berakhiran -ity (susceptibility).",
+      "correctReason": "Bagian [B] (susceptibility) merupakan bagian yang salah secara tata bahasa. Jebakan Linking Verb + Noun (-ity): Tetangga kiri [B] adalah become (Linking Verb). Setelah Linking Verb wajib diikuti Adjective (susceptible = rentan), bukan Noun berakhiran -ity (susceptibility).",
+      "whyWrong": {
+        "A": "[A] become sudah benar sebagai Linking Verb bentuk jamak yang cocok dengan subjek jamak wooden beams.",
+        "C": "[C] fungal sudah benar sebagai Adjective (akhiran -al) yang menjelaskan kata benda decay.",
+        "D": "[D] decay sudah benar sebagai Noun (pembusukan) yang jatuh setelah preposisi to."
+      },
+      "correction": "When exposed to high humidity for several months, untreated wooden beams often become susceptible to fungal decay."
+    }
+  },
+  {
+    "id": "html-b-m1-q8",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parallel Word Forms",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "A successful orchestral [[A|performance]] demands rhythmic [[B|accuracy]], emotional [[C|expressive]], and seamless [[D|coordination]].",
+    "options": {
+      "A": "performance",
+      "B": "accuracy",
+      "C": "expressive",
+      "D": "coordination"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Parallel Structure (Kesetaraan Frasa Benda): Ketiga unsur objek memiliki pola Adjective + Noun: rhythmic accuracy dan seamless coordination. Maka setelah emotional (Adjective), kata [C] expressive (Adjective) wajib diubah menjadi Noun: expression.",
+      "correctReason": "Bagian [C] (expressive) merupakan bagian yang salah secara tata bahasa. Parallel Structure (Kesetaraan Frasa Benda): Ketiga unsur objek memiliki pola Adjective + Noun: rhythmic accuracy dan seamless coordination. Maka setelah emotional (Adjective), kata [C] expressive (Adjective) wajib diubah menjadi Noun: expression.",
+      "whyWrong": {
+        "A": "[A] performance sudah benar sebagai kata benda inti (Noun) yang dijelaskan oleh kata sifat orchestral.",
+        "B": "[B] accuracy sudah benar sebagai Noun setelah kata sifat rhythmic.",
+        "D": "[D] coordination sudah benar sebagai Noun (akhiran -tion) setelah kata sifat seamless."
+      },
+      "correction": "A successful orchestral performance demands rhythmic accuracy, emotional expression, and seamless coordination."
+    }
+  },
+  {
+    "id": "html-b-m1-q9",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parts of Speech",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Botanical gardens maintain [[A|extensive]] seed banks to [[B|preserve]] [[C|genetics]] [[D|diversity]] among endangered plant species.",
+    "options": {
+      "A": "extensive",
+      "B": "preserve",
+      "C": "genetics",
+      "D": "diversity"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Jebakan Noun di Depan Noun: Kata [C] genetics adalah Noun (ilmu genetika). Karena menempel di depan kata benda diversity, wajib diubah menjadi Adjective → genetic (genetic diversity = keanekaragaman genetik).",
+      "correctReason": "Bagian [C] (genetics) merupakan bagian yang salah secara tata bahasa. Jebakan Noun di Depan Noun: Kata [C] genetics adalah Noun (ilmu genetika). Karena menempel di depan kata benda diversity, wajib diubah menjadi Adjective → genetic (genetic diversity = keanekaragaman genetik).",
+      "whyWrong": {
+        "A": "[A] extensive sudah benar sebagai Adjective (akhiran -ive) yang menerangkan frasa benda seed banks.",
+        "B": "[B] preserve sudah benar karena mengikuti pola to + Verb 1 murni.",
+        "D": "[D] diversity sudah benar sebagai Noun (akhiran -ity) yang menjadi objek utama kata kerja preserve."
+      },
+      "correction": "Botanical gardens maintain extensive seed banks to preserve genetic diversity among endangered plant species."
+    }
+  },
+  {
+    "id": "html-b-m1-q10",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Modal + Adverb + V1",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Targeted fiscal [[A|policies]] can [[B|effectively]] [[C|stimulation]] economic [[D|recovery]] during periods of recession.",
+    "options": {
+      "A": "policies",
+      "B": "effectively",
+      "C": "stimulation",
+      "D": "recovery"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pola Modal + Adverb + Verb 1: Sisipan keterangan effectively tidak membatalkan aturan modal can. Kata kerja utama setelah can tetap wajib Verb 1 Murni (stimulate), bukan Noun berakhiran -tion (stimulation).",
+      "correctReason": "Bagian [C] (stimulation) merupakan bagian yang salah secara tata bahasa. Pola Modal + Adverb + Verb 1: Sisipan keterangan effectively tidak membatalkan aturan modal can. Kata kerja utama setelah can tetap wajib Verb 1 Murni (stimulate), bukan Noun berakhiran -tion (stimulation).",
+      "whyWrong": {
+        "A": "[A] policies sudah benar sebagai subjek jamak kalimat.",
+        "B": "[B] effectively sudah benar sebagai Adverb (-ly) yang menyisip di antara modal can dan kata kerja utama.",
+        "D": "[D] recovery sudah benar sebagai Noun setelah kata sifat economic."
+      },
+      "correction": "Targeted fiscal policies can effectively stimulate economic recovery during periods of recession."
+    }
+  },
+  {
+    "id": "html-b-m2-q11",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The acoustic resonance of classical concert halls ______ heavily on the geometry of the ceiling panels.",
+    "options": {
+      "A": "depend",
+      "B": "depends",
+      "C": "depending",
+      "D": "are depending"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Coret Frasa Preposisi: Coret bagian of classical concert halls karena diawali preposisi of. Inti subjeknya adalah The acoustic resonance (tunggal), sehingga kata kerja Simple Present wajib memakai akhiran -s → depends.",
+      "correctReason": "Pilihan (B) \"depends\" paling tepat melengkapi kalimat. Coret Frasa Preposisi: Coret bagian of classical concert halls karena diawali preposisi of. Inti subjeknya adalah The acoustic resonance (tunggal), sehingga kata kerja Simple Present wajib memakai akhiran -s → depends.",
+      "whyWrong": {
+        "A": "(A) depend adalah kata kerja untuk subjek jamak. Jangan terkecoh oleh kata halls karena berada di belakang preposisi of.",
+        "C": "(C) depending adalah Verb-ing yang berdiri sendiri tanpa to be, sehingga kalimat tidak memiliki kata kerja utama.",
+        "D": "(D) are depending menggunakan to be jamak (are), padahal subjek intinya tunggal (The acoustic resonance)."
+      },
+      "correction": "The acoustic resonance of classical concert halls depends heavily on the geometry of the ceiling panels."
+    }
+  },
+  {
+    "id": "html-b-m2-q12",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Tenses & Time Signals",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "In 1903, Wilbur and Orville Wright ______ the first controlled, sustained flight of a powered airplane.",
+    "options": {
+      "A": "achieve",
+      "B": "achieved",
+      "C": "have achieved",
+      "D": "were achieved"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Time Signal Masa Lampau Spesifik: Kehadiran tahun lampau In 1903 mewajibkan penggunaan Simple Past Tense (Verb 2) aktif → achieved.",
+      "correctReason": "Pilihan (B) \"achieved\" paling tepat melengkapi kalimat. Time Signal Masa Lampau Spesifik: Kehadiran tahun lampau In 1903 mewajibkan penggunaan Simple Past Tense (Verb 2) aktif → achieved.",
+      "whyWrong": {
+        "A": "(A) achieve adalah Simple Present (masa sekarang), tidak sesuai dengan penanda tahun lampau In 1903.",
+        "C": "(C) have achieved adalah Present Perfect. Pola have/has + V3 tidak boleh dipasangkan dengan keterangan tahun lampau yang spesifik (In 1903).",
+        "D": "(D) were achieved bermakna pasif ('dicapai'), padahal Wright bersaudara adalah pelaku aktif yang berhasil menerbangkan pesawat."
+      },
+      "correction": "In 1903, Wilbur and Orville Wright achieved the first controlled, sustained flight of a powered airplane."
+    }
+  },
+  {
+    "id": "html-b-m2-q13",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Passive Voice",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The ceiling frescoes of the Sistine Chapel ______ by Italian Renaissance artist Michelangelo between 1508 and 1512.",
+    "options": {
+      "A": "painted",
+      "B": "were painting",
+      "C": "were painted",
+      "D": "have painted"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Detektor Kalimat Pasif: Subjek benda jamak (The ceiling frescoes) + pelaku by ... + waktu lampau (1508 and 1512) = wajib pola pasif lampau jamak were + Verb 3 → were painted.",
+      "correctReason": "Pilihan (C) \"were painted\" paling tepat melengkapi kalimat. Detektor Kalimat Pasif: Subjek benda jamak (The ceiling frescoes) + pelaku by ... + waktu lampau (1508 and 1512) = wajib pola pasif lampau jamak were + Verb 3 → were painted.",
+      "whyWrong": {
+        "A": "(A) painted bermakna aktif ('melukis'). Lukisan dinding (frescoes) tidak mungkin melukis dirinya sendiri.",
+        "B": "(B) were painting juga bermakna aktif ('sedang melukis'), bertentangan dengan penanda pelaku by ... Michelangelo.",
+        "D": "(D) have painted selain bermakna aktif juga salah tense karena ada rentang waktu lampau spesifik between 1508 and 1512."
+      },
+      "correction": "The ceiling frescoes of the Sistine Chapel were painted by Italian Renaissance artist Michelangelo between 1508 and 1512."
+    }
+  },
+  {
+    "id": "html-b-m2-q14",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Each of the archaeological artifacts excavated from the royal tomb ______ carefully cataloged before museum display.",
+    "options": {
+      "A": "were",
+      "B": "are",
+      "C": "was",
+      "D": "have been"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Rumus Utuh 'Each of the': Each of the + [Kata Benda Jamak: artifacts] + [Kata Kerja Tunggal: was]. Inti subjeknya adalah kata paling depan yaitu Each (tunggal = masing-masing satu).",
+      "correctReason": "Pilihan (C) \"was\" paling tepat melengkapi kalimat. Rumus Utuh 'Each of the': Each of the + [Kata Benda Jamak: artifacts] + [Kata Kerja Tunggal: was]. Inti subjeknya adalah kata paling depan yaitu Each (tunggal = masing-masing satu).",
+      "whyWrong": {
+        "A": "(A) were adalah kata kerja jamak. Jangan terkecoh oleh kata artifacts karena berada di belakang preposisi of.",
+        "B": "(B) are adalah kata kerja jamak, tidak cocok dengan kata ganti subjek tunggal Each.",
+        "D": "(D) have been menggunakan kata bantu jamak have, sedangkan inti subjeknya tunggal (Each)."
+      },
+      "correction": "Each of the archaeological artifacts excavated from the royal tomb was carefully cataloged before museum display."
+    }
+  },
+  {
+    "id": "html-b-m2-q15",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Tenses & Time Signals",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Economists ______ the correlation between central bank interest rates and housing affordability since the 1980s.",
+    "options": {
+      "A": "have analyzed",
+      "B": "has analyzed",
+      "C": "analyzing",
+      "D": "were analyzed"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Time Signal 'Since + Tahun': Penanda waktu since the 1980s (sejak tahun 1980-an hingga sekarang) mewajibkan Present Perfect Tense (have/has + Verb 3). Karena subjek jamak, gunakan have analyzed.",
+      "correctReason": "Pilihan (A) \"have analyzed\" paling tepat melengkapi kalimat. Time Signal 'Since + Tahun': Penanda waktu since the 1980s (sejak tahun 1980-an hingga sekarang) mewajibkan Present Perfect Tense (have/has + Verb 3). Karena subjek jamak, gunakan have analyzed.",
+      "whyWrong": {
+        "B": "(B) has analyzed menggunakan kata bantu tunggal has, padahal subjeknya jamak (Economists).",
+        "C": "(C) analyzing adalah Verb-ing tanpa kata bantu, sehingga kalimat kehilangan kata kerja utamanya.",
+        "D": "(D) were analyzed bermakna pasif ('dianalisis'), padahal para ekonom adalah pelaku aktif yang menganalisis data."
+      },
+      "correction": "Economists have analyzed the correlation between central bank interest rates and housing affordability since the 1980s."
+    }
+  },
+  {
+    "id": "html-b-m2-q16",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Subject-Verb Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The [[A|steady]] [[B|decline]] in global honeybee populations [[C|have alarmed]] agricultural [[D|scientists]] worldwide.",
+    "options": {
+      "A": "steady",
+      "B": "decline",
+      "C": "have alarmed",
+      "D": "scientists"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "S-V Agreement (Coret Preposisi): Jika frasa in global honeybee populations dicoret, subjek utamanya adalah The steady decline (tunggal). Maka kata kerjanya harus memakai has alarmed, bukan have alarmed.",
+      "correctReason": "Bagian [C] (have alarmed) merupakan bagian yang salah secara tata bahasa. S-V Agreement (Coret Preposisi): Jika frasa in global honeybee populations dicoret, subjek utamanya adalah The steady decline (tunggal). Maka kata kerjanya harus memakai has alarmed, bukan have alarmed.",
+      "whyWrong": {
+        "A": "[A] steady sudah benar sebagai Adjective yang menerangkan kata benda decline.",
+        "B": "[B] decline sudah benar sebagai kata benda tunggal inti subjek kalimat.",
+        "D": "[D] scientists sudah benar sebagai objek kata benda jamak setelah kata sifat agricultural."
+      },
+      "correction": "The steady decline in global honeybee populations has alarmed agricultural scientists worldwide."
+    }
+  },
+  {
+    "id": "html-b-m2-q17",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Pola 'One of the'",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Mount Tambora [[A|produced]] one of the [[B|largest]] volcanic [[C|eruption]] in recorded human [[D|history]].",
+    "options": {
+      "A": "produced",
+      "B": "largest",
+      "C": "eruption",
+      "D": "history"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Aturan Benda Setelah 'One of the': Frasa one of the berarti 'salah satu dari banyak...'. Oleh karena itu, kata benda yang mengikutinya wajib berbentuk jamak → eruptions (bukan eruption).",
+      "correctReason": "Bagian [C] (eruption) merupakan bagian yang salah secara tata bahasa. Aturan Benda Setelah 'One of the': Frasa one of the berarti 'salah satu dari banyak...'. Oleh karena itu, kata benda yang mengikutinya wajib berbentuk jamak → eruptions (bukan eruption).",
+      "whyWrong": {
+        "A": "[A] produced sudah benar sebagai kata kerja lampau (Verb 2) untuk peristiwa letusan Gunung Tambora tahun 1815.",
+        "B": "[B] largest sudah benar sebagai bentuk superlative setelah kata sandang the.",
+        "D": "[D] history sudah benar sebagai kata benda setelah kata sifat human."
+      },
+      "correction": "Mount Tambora produced one of the largest volcanic eruptions in recorded human history."
+    }
+  },
+  {
+    "id": "html-b-m2-q18",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Passive Voice",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Faint [[A|signals]] from distant quasars can [[B|only]] be [[C|detect]] using large radio [[D|telescopes]].",
+    "options": {
+      "A": "signals",
+      "B": "only",
+      "C": "detect",
+      "D": "telescopes"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Pelanggaran Aturan To Be + Kata Kerja: Setelah kombinasi can + be (kalimat pasif), kata kerja tidak boleh berbentuk Verb 1 (detect), melainkan wajib Verb 3 → detected.",
+      "correctReason": "Bagian [C] (detect) merupakan bagian yang salah secara tata bahasa. Pelanggaran Aturan To Be + Kata Kerja: Setelah kombinasi can + be (kalimat pasif), kata kerja tidak boleh berbentuk Verb 1 (detect), melainkan wajib Verb 3 → detected.",
+      "whyWrong": {
+        "A": "[A] signals sudah benar sebagai inti subjek jamak sebelum preposisi from.",
+        "B": "[B] only sudah benar sebagai Adverb yang menyisip di antara can dan be.",
+        "D": "[D] telescopes sudah benar sebagai kata benda jamak setelah radio."
+      },
+      "correction": "Faint signals from distant quasars can only be detected using large radio telescopes."
+    }
+  },
+  {
+    "id": "html-b-m2-q19",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Irregular Verbs & Passive",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Several [[A|rare]] manuscripts from the medieval library [[B|were]] [[C|stole]] during the [[D|nineteenth]] century.",
+    "options": {
+      "A": "rare",
+      "B": "were",
+      "C": "stole",
+      "D": "nineteenth"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Jebakan To Be + Verb 2 (Irregular Verbs): Keluarga to be (were) dilarang keras diikuti oleh Verb 2 (stole). Bentuk pasif wajib memakai Verb 3 (steal - stole - stolen).",
+      "correctReason": "Bagian [C] (stole) merupakan bagian yang salah secara tata bahasa. Jebakan To Be + Verb 2 (Irregular Verbs): Keluarga to be (were) dilarang keras diikuti oleh Verb 2 (stole). Bentuk pasif wajib memakai Verb 3 (steal - stole - stolen).",
+      "whyWrong": {
+        "A": "[A] rare sudah benar sebagai Adjective yang menerangkan kata benda jamak manuscripts.",
+        "B": "[B] were sudah benar sebagai to be lampau jamak untuk subjek Several rare manuscripts.",
+        "D": "[D] nineteenth sudah benar sebagai kata bilangan tingkat (ordinal adjective) sebelum century."
+      },
+      "correction": "Several rare manuscripts from the medieval library were stolen during the nineteenth century."
+    }
+  },
+  {
+    "id": "html-b-m2-q20",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Irregular Verbs & Perfect",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "In recent decades, urban planners [[A|have]] [[B|chose]] to convert abandoned [[C|railway]] tracks into [[D|public]] parks.",
+    "options": {
+      "A": "have",
+      "B": "chose",
+      "C": "railway",
+      "D": "public"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Aturan Present Perfect (Have/Has + Verb 3): Setelah kata bantu have, kata kerja tidak boleh berbentuk Verb 2 (chose), melainkan wajib Verb 3 (choose - chose - chosen).",
+      "correctReason": "Bagian [B] (chose) merupakan bagian yang salah secara tata bahasa. Aturan Present Perfect (Have/Has + Verb 3): Setelah kata bantu have, kata kerja tidak boleh berbentuk Verb 2 (chose), melainkan wajib Verb 3 (choose - chose - chosen).",
+      "whyWrong": {
+        "A": "[A] have sudah benar sebagai kata bantu untuk subjek jamak urban planners dengan penanda waktu In recent decades.",
+        "C": "[C] railway sudah benar sebagai kata benda penjelas di depan tracks.",
+        "D": "[D] public sudah benar sebagai Adjective yang menerangkan kata benda parks."
+      },
+      "correction": "In recent decades, urban planners have chosen to convert abandoned railway tracks into public parks."
+    }
+  },
+  {
+    "id": "html-b-m3-q21",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Appositives",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Ludwig van Beethoven, ______, composed his famous Ninth Symphony after becoming completely deaf.",
+    "options": {
+      "A": "he was a German composer",
+      "B": "a towering figure in Western music",
+      "C": "who a towering figure in music",
+      "D": "was a towering figure in music"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Pola Appositive (Keterangan Apit Dua Koma): Kalimat sudah memiliki Subject (Ludwig van Beethoven) dan Verb utama (composed). Posisi di antara dua koma hanya boleh diisi Frasa Benda (Noun Phrase) tanpa Subject dan tanpa Verb baru.",
+      "correctReason": "Pilihan (B) \"a towering figure in Western music\" paling tepat melengkapi kalimat. Pola Appositive (Keterangan Apit Dua Koma): Kalimat sudah memiliki Subject (Ludwig van Beethoven) dan Verb utama (composed). Posisi di antara dua koma hanya boleh diisi Frasa Benda (Noun Phrase) tanpa Subject dan tanpa Verb baru.",
+      "whyWrong": {
+        "A": "(A) he was a German composer menambahkan Subject (he) dan Verb (was) baru tanpa ada kata hubung (connector), sehingga menyebabkan double subject & double verb.",
+        "C": "(C) who a towering figure in music salah karena setelah connector who tidak tersedia kata kerja (was).",
+        "D": "(D) was a towering figure in music menambahkan kata kerja kedua (was) padahal kalimat sudah memiliki kata kerja utama composed."
+      },
+      "correction": "Ludwig van Beethoven, a towering figure in Western music, composed his famous Ninth Symphony after becoming completely deaf."
+    }
+  },
+  {
+    "id": "html-b-m3-q22",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Participles (Reduced Clause)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The suspension bridge ______ across the strait in 1998 remains one of the longest in the region.",
+    "options": {
+      "A": "was completed",
+      "B": "completed",
+      "C": "completing",
+      "D": "it was completed"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Past Participle sebagai Penjelas (Bukan Main Verb): Kata kerja utama kalimat sudah ada di belakang, yaitu remains. Maka bagian kosong cukup diisi Verb 3 tanpa to be (completed = yang diselesaikan) yang berfungsi sebagai kata sifat.",
+      "correctReason": "Pilihan (B) \"completed\" paling tepat melengkapi kalimat. Past Participle sebagai Penjelas (Bukan Main Verb): Kata kerja utama kalimat sudah ada di belakang, yaitu remains. Maka bagian kosong cukup diisi Verb 3 tanpa to be (completed = yang diselesaikan) yang berfungsi sebagai kata sifat.",
+      "whyWrong": {
+        "A": "(A) was completed adalah kata kerja utama penuh. Jika dipilih, kalimat akan memiliki dua kata kerja utama (was completed dan remains) tanpa kata hubung.",
+        "C": "(C) completing bermakna aktif ('yang menyelesaikan'), padahal jembatan diselesaikan pembangunannya (pasif).",
+        "D": "(D) it was completed menambahkan klausa penuh baru tanpa kata hubung, membuat struktur kalimat bertabrakan."
+      },
+      "correction": "The suspension bridge completed across the strait in 1998 remains one of the longest in the region."
+    }
+  },
+  {
+    "id": "html-b-m3-q23",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Participle Phrase di Awal",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "______ nearly seventy percent of Earth's surface, the oceans regulate global temperatures by absorbing solar radiation.",
+    "options": {
+      "A": "Cover",
+      "B": "Covered",
+      "C": "Covering",
+      "D": "They cover"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Frasa Partisipial Aktif di Awal Kalimat: Klausa utama setelah koma sudah lengkap (the oceans [S] + regulate [V]). Frasa pembuka bermakna aktif ('yang menutupi') menggunakan Present Participle (Verb-ing) → Covering.",
+      "correctReason": "Pilihan (C) \"Covering\" paling tepat melengkapi kalimat. Frasa Partisipial Aktif di Awal Kalimat: Klausa utama setelah koma sudah lengkap (the oceans [S] + regulate [V]). Frasa pembuka bermakna aktif ('yang menutupi') menggunakan Present Participle (Verb-ing) → Covering.",
+      "whyWrong": {
+        "A": "(A) Cover adalah kata kerja dasar perintah (imperative), tidak dapat menyambungkan keterangan pembuka dengan koma.",
+        "B": "(B) Covered bermakna pasif ('ditutupi'), padahal lautan secara aktif menutupi 70% permukaan Bumi.",
+        "D": "(D) They cover membentuk klausa penuh (S+V) yang dipisahkan hanya dengan tanda koma dari klausa kedua (the oceans regulate...) tanpa kata hubung (comma splice)."
+      },
+      "correction": "Covering nearly seventy percent of Earth's surface, the oceans regulate global temperatures by absorbing solar radiation."
+    }
+  },
+  {
+    "id": "html-b-m3-q24",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Connectors vs Prepositions",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Migratory birds rely on celestial cues and Earth's magnetic field ______ they navigate across unfamiliar continents.",
+    "options": {
+      "A": "because of",
+      "B": "during",
+      "C": "while",
+      "D": "despite"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Rumus Hitung Klausa (Connector = Verb - 1): Kalimat memiliki 2 Verb utama (rely dan navigate), sehingga wajib ada 1 Connector yang menyambungkan klausa they [S2] + navigate [V2] → while.",
+      "correctReason": "Pilihan (C) \"while\" paling tepat melengkapi kalimat. Rumus Hitung Klausa (Connector = Verb - 1): Kalimat memiliki 2 Verb utama (rely dan navigate), sehingga wajib ada 1 Connector yang menyambungkan klausa they [S2] + navigate [V2] → while.",
+      "whyWrong": {
+        "A": "(A) because of adalah Preposition (kata depan) yang hanya boleh diikuti kata benda (Noun), bukan klausa lengkap (they navigate...).",
+        "B": "(B) during adalah Preposition yang diikuti frasa benda (misalnya during migration), bukan subjek + kata kerja.",
+        "D": "(D) despite adalah Preposition yang diikuti kata benda/gerund, tidak boleh langsung diikuti subjek dan kata kerja they navigate."
+      },
+      "correction": "Migratory birds rely on celestial cues and Earth's magnetic field while they navigate across unfamiliar continents."
+    }
+  },
+  {
+    "id": "html-b-m3-q25",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Clauses",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Plate tectonics is a geological theory ______ explains the large-scale motion of Earth's lithosphere.",
+    "options": {
+      "A": "it",
+      "B": "which",
+      "C": "what",
+      "D": "where"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Adjective Clause Connector/Subject: Kalimat memiliki 2 Verb (is dan explains) dan membutuhkan kata yang sekaligus menjadi Connector + Subject 2 untuk menjelaskan benda (theory) → which (atau that).",
+      "correctReason": "Pilihan (B) \"which\" paling tepat melengkapi kalimat. Adjective Clause Connector/Subject: Kalimat memiliki 2 Verb (is dan explains) dan membutuhkan kata yang sekaligus menjadi Connector + Subject 2 untuk menjelaskan benda (theory) → which (atau that).",
+      "whyWrong": {
+        "A": "(A) it hanya berfungsi sebagai kata ganti subjek, bukan kata hubung (connector), sehingga dua kata kerja (is dan explains) tidak tersambung secara sah.",
+        "C": "(C) what tidak boleh digunakan sebagai Relative Pronoun setelah kata benda yang sudah disebutkan (a geological theory).",
+        "D": "(D) where adalah kata hubung keterangan tempat yang tidak bisa langsung menjadi subjek bagi kata kerja explains."
+      },
+      "correction": "Plate tectonics is a geological theory which explains the large-scale motion of Earth's lithosphere."
+    }
+  },
+  {
+    "id": "html-b-m3-q26",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Noun Clause (Double Subject)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "[[A|How]] migratory salmon [[B|locate]] their natal streams [[C|it remains]] a fascinating [[D|subject]] of research.",
+    "options": {
+      "A": "How",
+      "B": "locate",
+      "C": "it remains",
+      "D": "subject"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Jebakan Double Subject pada Noun Clause: Klausa How migratory salmon locate their natal streams sudah dihitung sebagai satu Subject tunggal yang utuh. Menambahkan kata ganti it pada [C] it remains menciptakan subjek ganda. Cukup gunakan remains saja.",
+      "correctReason": "Bagian [C] (it remains) merupakan bagian yang salah secara tata bahasa. Jebakan Double Subject pada Noun Clause: Klausa How migratory salmon locate their natal streams sudah dihitung sebagai satu Subject tunggal yang utuh. Menambahkan kata ganti it pada [C] it remains menciptakan subjek ganda. Cukup gunakan remains saja.",
+      "whyWrong": {
+        "A": "[A] How sudah benar sebagai pembuka Noun Clause yang berfungsi sebagai subjek kalimat.",
+        "B": "[B] locate sudah benar sebagai kata kerja jamak untuk subjek migratory salmon.",
+        "D": "[D] subject sudah benar sebagai kata benda setelah kata sifat fascinating."
+      },
+      "correction": "How migratory salmon locate their natal streams remains a fascinating subject of research."
+    }
+  },
+  {
+    "id": "html-b-m3-q27",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Connectors vs Prepositions",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "[[A|Because of]] volcanic ash [[B|blocked]] sunlight for months, global temperatures [[C|dropped]] [[D|sharply]] in 1816.",
+    "options": {
+      "A": "Because of",
+      "B": "blocked",
+      "C": "dropped",
+      "D": "sharply"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Preposition vs. Clause Connector: Karena diikuti oleh klausa lengkap (volcanic ash [S] + blocked [V]), kalimat wajib memakai Connector klausa yaitu Because (tanpa of), bukan preposisi [A] Because of.",
+      "correctReason": "Bagian [A] (Because of) merupakan bagian yang salah secara tata bahasa. Preposition vs. Clause Connector: Karena diikuti oleh klausa lengkap (volcanic ash [S] + blocked [V]), kalimat wajib memakai Connector klausa yaitu Because (tanpa of), bukan preposisi [A] Because of.",
+      "whyWrong": {
+        "B": "[B] blocked sudah benar sebagai kata kerja lampau (Verb 2) untuk subjek volcanic ash.",
+        "C": "[C] dropped sudah benar sebagai kata kerja lampau (Verb 2) untuk subjek global temperatures.",
+        "D": "[D] sharply sudah benar sebagai Adverb (-ly) yang menjelaskan cara turunnya suhu."
+      },
+      "correction": "Because volcanic ash blocked sunlight for months, global temperatures dropped sharply in 1816."
+    }
+  },
+  {
+    "id": "html-b-m3-q28",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Participles vs Double Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The [[A|ancient]] citadel [[B|stands]] on a limestone cliff [[C|overlooks]] a narrow [[D|river]] valley.",
+    "options": {
+      "A": "ancient",
+      "B": "stands",
+      "C": "overlooks",
+      "D": "river"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Jebakan Double Verb tanpa Connector: Kalimat sudah memiliki kata kerja utama stands dan tidak ada kata hubung. Maka [C] overlooks (Verb 1+s) membuat kalimat kelebihan kata kerja; seharusnya diubah menjadi Present Participle (Verb-ing) aktif → overlooking ('yang menghadap ke').",
+      "correctReason": "Bagian [C] (overlooks) merupakan bagian yang salah secara tata bahasa. Jebakan Double Verb tanpa Connector: Kalimat sudah memiliki kata kerja utama stands dan tidak ada kata hubung. Maka [C] overlooks (Verb 1+s) membuat kalimat kelebihan kata kerja; seharusnya diubah menjadi Present Participle (Verb-ing) aktif → overlooking ('yang menghadap ke').",
+      "whyWrong": {
+        "A": "[A] ancient sudah benar sebagai Adjective yang menerangkan kata benda citadel.",
+        "B": "[B] stands sudah benar sebagai kata kerja utama tunggal untuk subjek The ancient citadel.",
+        "D": "[D] river sudah benar sebagai kata benda penjelas di depan valley."
+      },
+      "correction": "The ancient citadel stands on a limestone cliff overlooking a narrow river valley."
+    }
+  },
+  {
+    "id": "html-b-m3-q29",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Clauses",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "Ada Lovelace was the [[A|nineteenth-century]] mathematician [[B|which]] wrote the [[C|first]] algorithm [[D|intended]] for a machine.",
+    "options": {
+      "A": "nineteenth-century",
+      "B": "which",
+      "C": "first",
+      "D": "intended"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Pemilihan Relative Pronoun (Orang vs Benda): Kata hubung [B] which hanya boleh dipakai untuk merujuk pada benda atau hewan. Karena kata yang dijelaskan adalah manusia/profesi (mathematician), wajib diganti menjadi who atau that.",
+      "correctReason": "Bagian [B] (which) merupakan bagian yang salah secara tata bahasa. Pemilihan Relative Pronoun (Orang vs Benda): Kata hubung [B] which hanya boleh dipakai untuk merujuk pada benda atau hewan. Karena kata yang dijelaskan adalah manusia/profesi (mathematician), wajib diganti menjadi who atau that.",
+      "whyWrong": {
+        "A": "[A] nineteenth-century sudah benar sebagai kata sifat majemuk yang menerangkan mathematician.",
+        "C": "[C] first sudah benar sebagai kata bilangan tingkat setelah kata sandang the.",
+        "D": "[D] intended sudah benar sebagai Past Participle (Adjective) yang menjelaskan algorithm."
+      },
+      "correction": "Ada Lovelace was the nineteenth-century mathematician who wrote the first algorithm intended for a machine."
+    }
+  },
+  {
+    "id": "html-b-m3-q30",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Connectors (Comma Splice)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "sourceFile": "latihan/latihan_interaktif_toefl_modul_1_3-v2.html",
+    "prompt": "The Sahara Desert [[A|spans]] across North Africa, [[B|it]] [[C|receives]] less than three inches of [[D|annual]] rainfall.",
+    "options": {
+      "A": "spans",
+      "B": "it",
+      "C": "receives",
+      "D": "annual"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Aturan Wajib Connector (Comma Splice): Ada 2 Verb utama (spans dan receives) yang hanya dipisahkan oleh tanda koma tanpa kata hubung (Connector = Verb - 1 = 1). Bagian [B] it harus diganti menjadi and it atau which.",
+      "correctReason": "Bagian [B] (it) merupakan bagian yang salah secara tata bahasa. Aturan Wajib Connector (Comma Splice): Ada 2 Verb utama (spans dan receives) yang hanya dipisahkan oleh tanda koma tanpa kata hubung (Connector = Verb - 1 = 1). Bagian [B] it harus diganti menjadi and it atau which.",
+      "whyWrong": {
+        "A": "[A] spans sudah benar sebagai kata kerja utama tunggal untuk subjek The Sahara Desert.",
+        "C": "[C] receives sudah benar bentuk tunggalnya, tetapi klausa keduanya kehilangan kata penghubung yang sah.",
+        "D": "[D] annual sudah benar sebagai Adjective (akhiran -al) yang menerangkan kata benda rainfall."
+      },
+      "correction": "The Sahara Desert spans across North Africa, and it receives less than three inches of annual rainfall."
+    }
+  }
+]
