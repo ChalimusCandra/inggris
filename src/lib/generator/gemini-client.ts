@@ -207,8 +207,8 @@ async function runSingleModel(
   timeoutMs: number
 ): Promise<GeminiCallResult> {
   const thinkingLevels: Array<Interactions.ThinkingLevel | undefined> = [
-    'minimal',
     'low',
+    'minimal',
     undefined,
   ];
 
@@ -276,7 +276,9 @@ export async function callGeminiStructured(
   }
 
   const shouldTryBackupModel =
-    (primaryResult.code === 'rate_limit' || primaryResult.code === 'timeout') &&
+    (primaryResult.code === 'rate_limit' ||
+      primaryResult.code === 'timeout' ||
+      primaryResult.code === 'api_error') &&
     model.toLowerCase() !== BACKUP_FREE_TIER_MODEL;
 
   if (shouldTryBackupModel) {

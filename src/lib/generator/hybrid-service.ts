@@ -295,7 +295,7 @@ export async function generateOrFallbackSessionContent(
       .filter((b) => b.questions.length > 0);
 
     const switchNote = switchedFromModel
-      ? ` (otomatis dialihkan karena kuota/timeout pada ${switchedFromModel})`
+      ? ` (otomatis dialihkan karena kuota/gangguan pada ${switchedFromModel})`
       : '';
 
     if (finalAiQuestions.length < config.questionCount) {

@@ -146,6 +146,168 @@ function hasDistinctOptions(options: Record<OptionKey, string>): boolean {
   return new Set(vals).size === 4;
 }
 
+const OPTION_LETTERS: OptionKey[] = ['A', 'B', 'C', 'D'];
+
+const PLACEHOLDER_CORRECT_RE =
+  /^(?:opsi|pilihan)\s*(?:ini|[a-d])?\s*(?:adalah|merupakan)\s*(?:kunci\s+)?jawaban\s+(?:yang\s+)?benar\.?$/i;
+
+const CLAIM_CORRECT_RE =
+  /(?:opsi|pilihan)\s*(?:ini|[a-d])?\s*(?:adalah|merupakan)\s*(?:kunci\s+)?jawaban\s+(?:yang\s+)?benar/i;
+
+const DRAFTING_CHATTER_RE =
+  /\b(?:mari kaji ulang|mari kita buat soal|sebaiknya soal ini|distribusi kunci jawaban)\b|^wait[,:\s]|\bwait,\s+dalam\s+soal/i;
+
+const LEADING_OPTION_REF_RE =
+  /^\s*(?:(?:opsi|pilihan|bagian|jawaban|huruf)\s*[\(\[]?([A-D])[\)\]]?|[\(\[]([A-D])[\)\]])\s*(?:adalah|merupakan|tepat|benar|salah|keliru|kurang|\(['"a-z]|['"a-z])/i;
+
+function validateSemanticConsistency(params: {
+  subType:
+    | 'incomplete_sentence'
+    | 'written_expression'
+    | 'reading_comprehension'
+    | 'listening_part_a'
+    | 'listening_part_b'
+    | 'listening_part_c';
+  prompt: string;
+  options: Record<OptionKey, string>;
+  correct: OptionKey;
+  explanation: {
+    rule: string;
+    correctReason: string;
+    whyWrong: Partial<Record<OptionKey, string>>;
+    correction?: string;
+  };
+}): string | null {
+  const cr = params.explanation.correctReason.trim();
+  const rule = params.explanation.rule.trim();
+  const ww = params.explanation.whyWrong;
+  const corr = params.explanation.correction?.trim() ?? '';
+  const { correct, options, prompt, subType } = params;
+  const others = OPTION_LETTERS.filter((l) => l !== correct);
+
+  if (cr.length < 20 || PLACEHOLDER_CORRECT_RE.test(cr)) {
+    return 'explanation.correctReason wajib berisi penjelasan lengkap (bukan placeholder).';
+  }
+
+  for (const field of [rule, cr, ww.A, ww.B, ww.C, ww.D]) {
+    if (field && DRAFTING_CHATTER_RE.test(field)) {
+      return 'Pembahasan mengandung kalimat keraguan / draf internal AI yang kontradiktif.';
+    }
+  }
+
+  const leadMatch = cr.match(LEADING_OPTION_REF_RE);
+  if (leadMatch) {
+    const mentioned = (leadMatch[1] || leadMatch[2]).toUpperCase() as OptionKey;
+    if (mentioned !== correct) {
+      return `correctReason merujuk ke opsi ${mentioned}, sedangkan kunci jawaban diset ke ${correct}.`;
+    }
+  }
+
+  for (const l of others) {
+    if (CLAIM_CORRECT_RE.test(ww[l] ?? '')) {
+      return `whyWrong.${l} menyatakan opsi ${l} adalah jawaban benar, bertentangan dengan kunci ${correct}.`;
+    }
+  }
+
+  if (subType !== 'written_expression') {
+    if (/\b(?:tidak tepat|kurang tepat|keliru|bukan jawaban)\b|\bsalah karena\b/i.test(ww[correct] ?? '')) {
+      return `whyWrong.${correct} menyalahkan kunci jawaban ${correct} sendiri.`;
+    }
+  }
+
+  if (subType === 'incomplete_sentence') {
+    for (const l of others) {
+      if (
+        /\b(?:secara\s+(?:gramatikal|tata\s+bahasa|struktur)|tidak\s+salah\s+secara\s+(?:tata\s+bahasa|gramatikal)|juga\s+(?:valid|benar))\b.*\b(?:benar|valid|tepat)\b|\btidak\s+salah\s+secara\s+(?:tata\s+bahasa|gramatikal)\b/i.test(
+          ww[l] ?? ''
+        )
+      ) {
+        return `Soal Incomplete Sentence ambigu karena whyWrong.${l} mengakui opsi ${l} juga benar.`;
+      }
+    }
+
+    if (corr.length < 8) {
+      return 'Soal Structure wajib menyertakan explanation.correction yang lengkap.';
+    }
+
+    const normCorr = normalizeText(corr);
+    if (!normCorr.includes(normalizeText(options[correct]))) {
+      return `Kalimat koreksi tidak memuat teks kunci jawaban (${correct}: "${options[correct]}").`;
+    }
+
+    for (const l of others) {
+      const filledOther = normalizeText(prompt.replace(/_{2,}/, ` ${options[l]} `));
+      if (filledOther === normCorr) {
+        return `Kunci jawaban (${correct}) bertentangan dengan kalimat koreksi yang justru memakai opsi (${l}).`;
+      }
+    }
+  }
+
+  if (subType === 'written_expression') {
+    if (corr.length < 8) {
+      return 'Soal Written Expression wajib menyertakan explanation.correction yang lengkap.';
+    }
+
+    if (
+      /sebenarnya\s+sudah\s+benar|\bsudah\s+benar\s+secara\s+(?:aturan|fonetik|tata\s+bahasa|gramatikal)/i.test(
+        `${cr} ${ww[correct] ?? ''}`
+      )
+    ) {
+      return `Pembahasan mengakui bagian [${correct}] sudah benar sehingga Written Expression tidak valid.`;
+    }
+
+    for (const l of others) {
+      const otherText = ww[l] ?? '';
+      const otherErrRe = new RegExp(
+        `(?:^|[\\s(\\[])(?:bagian|opsi)?\\s*[\\(\\[]?${l}[\\)\\]]?(?:\\s+['"“][^'"”]+['"”])?\\s+(?<!tidak\\s+)(?<!bukan\\s+)(?:salah|keliru|tidak\\s+tepat|harus\\s+diganti)\\b`,
+        'i'
+      );
+      if (otherErrRe.test(otherText)) {
+        return `whyWrong.${l} menyatakan bagian [${l}] salah, bertentangan dengan kunci [${correct}].`;
+      }
+    }
+
+    const plainPrompt = prompt.replace(/\[\[[A-D]\|([^\]]+)\]\]/g, '$1');
+    const normPlain = normalizeText(plainPrompt);
+    const normCorr = normalizeText(corr);
+    if (normPlain === normCorr) {
+      return 'Soal Written Expression tidak mengandung kesalahan karena kalimat asli identik dengan kalimat koreksi.';
+    }
+
+    const targetRe = new RegExp(`\\[\\[${correct}\\|([^\\]]+)\\]\\]`);
+    const targetMatch = targetRe.exec(prompt);
+    if (targetMatch) {
+      const beforeSlice = prompt.slice(0, targetMatch.index);
+      const prevMarkerEnd = beforeSlice.lastIndexOf(']]');
+      const unbracketedBefore = normalizeText(
+        prevMarkerEnd === -1 ? beforeSlice : beforeSlice.slice(prevMarkerEnd + 2)
+      );
+
+      const afterSlice = prompt.slice(targetMatch.index + targetMatch[0].length);
+      const nextMarkerStart = afterSlice.indexOf('[[');
+      const unbracketedAfter = normalizeText(
+        nextMarkerStart === -1 ? afterSlice : afterSlice.slice(0, nextMarkerStart)
+      );
+
+      const beforeWords = unbracketedBefore ? unbracketedBefore.split(' ').slice(-2) : [];
+      const afterWords = unbracketedAfter ? unbracketedAfter.split(' ').slice(0, 2) : [];
+      const targetNorm = normalizeText(targetMatch[1]);
+      const localWindow = [...beforeWords, targetNorm, ...afterWords].filter(Boolean).join(' ');
+
+      if (
+        (localWindow.split(' ').length >= 3 &&
+          (beforeWords.length > 0 || afterWords.length > 0) &&
+          normCorr.includes(localWindow)) ||
+        (targetMatch.index === 0 && targetNorm && normCorr.startsWith(`${targetNorm} `))
+      ) {
+        return `Segmen [${correct}] pada Written Expression tidak diperbaiki pada kalimat koreksi.`;
+      }
+    }
+  }
+
+  return null;
+}
+
 function validateWrittenExpressionAlignment(
   prompt: string,
   options: Record<OptionKey, string>
@@ -273,6 +435,18 @@ export function validateStructureOutput(
       continue;
     }
 
+    const semanticErr = validateSemanticConsistency({
+      subType: item.subType,
+      prompt: item.prompt,
+      options: item.options,
+      correct: item.correct,
+      explanation: item.explanation,
+    });
+    if (semanticErr) {
+      itemErrors.push(`Soal AI ke-${idx + 1} gagal konsistensi kunci/pembahasan: ${semanticErr}`);
+      continue;
+    }
+
     const normalized: BaseQuestion = {
       id: makeId(`ai_str_${idx + 1}`),
       category: 'structure',
@@ -369,6 +543,20 @@ export function validateReadingOutput(
     }
     if (isDuplicatePrompt(q.prompt, seenPromptsInPassage)) {
       return { ok: false, reason: `Soal Reading ke-${idx + 1} duplikat di bacaan yang sama.` };
+    }
+
+    const semanticErr = validateSemanticConsistency({
+      subType: 'reading_comprehension',
+      prompt: q.prompt,
+      options: q.options,
+      correct: q.correct,
+      explanation: q.explanation,
+    });
+    if (semanticErr) {
+      return {
+        ok: false,
+        reason: `Soal Reading ke-${idx + 1} gagal konsistensi kunci/pembahasan: ${semanticErr}`,
+      };
     }
 
     const safeEvidence = checkQuoteInCorpus(q.evidenceQuote, fullCorpus);
@@ -493,6 +681,20 @@ export function validateListeningOutput(
         };
       }
       seenAudioQuestions.add(compositeKey);
+
+      const semanticErr = validateSemanticConsistency({
+        subType,
+        prompt: q.prompt,
+        options: q.options,
+        correct: q.correct,
+        explanation: q.explanation,
+      });
+      if (semanticErr) {
+        return {
+          ok: false,
+          reason: `Soal Listening bundle ${bIdx + 1} #${qIdx + 1} gagal konsistensi kunci/pembahasan: ${semanticErr}`,
+        };
+      }
 
       bundleQuestions.push({
         id: makeId(`ai_lq_${bIdx + 1}_${qIdx + 1}`),

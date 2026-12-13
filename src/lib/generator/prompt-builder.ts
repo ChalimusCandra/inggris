@@ -22,33 +22,43 @@ export interface BuiltGenerationPrompt {
   jsonSchema: Record<string, unknown>;
 }
 
+const EXPLANATION_PROPERTIES = {
+  rule: {
+    type: 'string',
+    description: 'Penjelasan aturan grammar / strategi TOEFL dalam bahasa Indonesia sederhana.',
+  },
+  correction: {
+    type: 'string',
+    description:
+      'Kalimat bahasa Inggris utuh yang sudah 100% benar secara tata bahasa (WAJIB untuk Structure, harus berbeda dari kalimat bersalah pada Written Expression).',
+  },
+  correctReason: {
+    type: 'string',
+    description:
+      'Penjelasan substantif LENGKAP dalam Bahasa Indonesia tentang MENGAPA pilihan correct benar (atau mengapa segmen [correct] salah pada Written Expression beserta bentuk benarnya). DILARANG keras hanya menulis "Opsi ini adalah jawaban yang benar."',
+  },
+  whyWrong: {
+    type: 'object',
+    properties: {
+      A: { type: 'string' },
+      B: { type: 'string' },
+      C: { type: 'string' },
+      D: { type: 'string' },
+    },
+    required: ['A', 'B', 'C', 'D'],
+  },
+};
+
 const QUESTION_EXPLANATION_JSON_SCHEMA = {
   type: 'object',
-  properties: {
-    rule: {
-      type: 'string',
-      description: 'Penjelasan aturan grammar / strategi TOEFL dalam bahasa Indonesia sederhana.',
-    },
-    correctReason: {
-      type: 'string',
-      description: 'Alasan rinci mengapa pilihan yang benar tepat secara konsep.',
-    },
-    whyWrong: {
-      type: 'object',
-      properties: {
-        A: { type: 'string' },
-        B: { type: 'string' },
-        C: { type: 'string' },
-        D: { type: 'string' },
-      },
-      required: ['A', 'B', 'C', 'D'],
-    },
-    correction: {
-      type: 'string',
-      description: 'Kalimat bahasa Inggris utuh yang sudah benar (wajib untuk Structure).',
-    },
-  },
+  properties: EXPLANATION_PROPERTIES,
   required: ['rule', 'correctReason', 'whyWrong'],
+};
+
+const STRUCTURE_EXPLANATION_JSON_SCHEMA = {
+  type: 'object',
+  properties: EXPLANATION_PROPERTIES,
+  required: ['rule', 'correction', 'correctReason', 'whyWrong'],
 };
 
 const OPTIONS_JSON_SCHEMA = {
@@ -79,8 +89,8 @@ export const STRUCTURE_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
           difficulty: { type: 'string', enum: ['dasar', 'menengah', 'simulasi'] },
           prompt: { type: 'string' },
           options: OPTIONS_JSON_SCHEMA,
+          explanation: STRUCTURE_EXPLANATION_JSON_SCHEMA,
           correct: { type: 'string', enum: ['A', 'B', 'C', 'D'] },
-          explanation: QUESTION_EXPLANATION_JSON_SCHEMA,
         },
         required: [
           'subType',
@@ -89,8 +99,8 @@ export const STRUCTURE_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
           'difficulty',
           'prompt',
           'options',
-          'correct',
           'explanation',
+          'correct',
         ],
       },
     },
@@ -122,8 +132,8 @@ export const READING_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
           },
           prompt: { type: 'string' },
           options: OPTIONS_JSON_SCHEMA,
-          correct: { type: 'string', enum: ['A', 'B', 'C', 'D'] },
           explanation: QUESTION_EXPLANATION_JSON_SCHEMA,
+          correct: { type: 'string', enum: ['A', 'B', 'C', 'D'] },
         },
         required: [
           'topicTag',
@@ -131,8 +141,8 @@ export const READING_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
           'evidenceQuote',
           'prompt',
           'options',
-          'correct',
           'explanation',
+          'correct',
         ],
       },
     },
@@ -182,8 +192,8 @@ export const LISTENING_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
                 },
                 prompt: { type: 'string' },
                 options: OPTIONS_JSON_SCHEMA,
-                correct: { type: 'string', enum: ['A', 'B', 'C', 'D'] },
                 explanation: QUESTION_EXPLANATION_JSON_SCHEMA,
+                correct: { type: 'string', enum: ['A', 'B', 'C', 'D'] },
               },
               required: [
                 'topicTag',
@@ -191,8 +201,8 @@ export const LISTENING_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
                 'evidenceQuote',
                 'prompt',
                 'options',
-                'correct',
                 'explanation',
+                'correct',
               ],
             },
           },
@@ -214,15 +224,16 @@ export const LISTENING_RESPONSE_JSON_SCHEMA: Record<string, unknown> = {
 };
 
 const PRD_SYSTEM_RULES = `Kamu adalah pembuat soal TOEFL ITP / EPT profesional sekaligus pengajar bahasa Inggris untuk pelajar Indonesia.
-PATUHI 8 ATURAN KETAT BERIKUT:
+PATUHI 9 ATURAN KETAT BERIKUT:
 1. Setiap soal WAJIB menguji konsep yang benar-benar ada di dalam materi modul yang diberikan (jangan mengarang aturan/konsep di luar cakupan modul).
 2. Buat kalimat, konteks akademik/kampus, dan kosakata yang SEGAR serta bervariasi (jangan menyalin contoh atau mengulang soal yang diminta untuk dihindari).
-3. Setiap soal pilihan ganda hanya memiliki TEPAT SATU jawaban benar yang mutlak (A, B, C, atau D). Hindari soal ambigu.
+3. Setiap soal pilihan ganda hanya memiliki TEPAT SATU jawaban benar yang mutlak (A, B, C, atau D). DILARANG membuat pengecoh yang sebenarnya juga benar secara tata bahasa atau konteks.
 4. Seluruh pembahasan (explanation.rule, explanation.correctReason, explanation.whyWrong.A..D) WAJIB ditulis dalam Bahasa Indonesia yang jelas, sederhana, dan langsung menjelaskan aturan bahasa Inggris yang diuji.
-5. Jangan hanya menulis "opsi B salah", tetapi jelaskan MENGAPA tiap opsi pengecoh salah dan MENGAPA opsi benar tepat.
-6. Distribusikan huruf kunci jawaban (A, B, C, D) secara variatif dan seimbang.
-7. Output WAJIB berupa JSON valid yang persis mematuhi skema yang diminta tanpa teks tambahan di luar JSON.
-8. Untuk opsi yang benar di whyWrong, isi string singkat misal "Opsi ini adalah jawaban yang benar.".`;
+5. Jangan hanya menulis "opsi B salah", tetapi jelaskan MENGAPA tiap opsi pengecoh salah dan MENGAPA opsi kunci jawaban (correct) tepat. Nilai explanation.correctReason WAJIB substantif (>= 25 karakter) dan BUKAN placeholder.
+6. Variasikan posisi huruf "correct" (A, B, C, D) secara seimbang dengan merancang struktur soal yang memang hanya memiliki satu jawaban benar, BUKAN memaksakan pilihan di antara dua opsi yang sama-sama benar.
+7. Nilai "correct" WAJIB 100% konsisten dengan explanation.correctReason, explanation.whyWrong, dan explanation.correction. Periksa ulang sebelum menulis "correct".
+8. Untuk whyWrong[correct], isi string singkat misal "Opsi ini adalah kunci jawaban." (pada soal pilihan biasa) atau "Bagian ini adalah letak kesalahan grammar yang harus diperbaiki." (pada Written Expression). Jangan pernah menulis kalimat tersebut ke dalam explanation.correctReason maupun ke opsi pengecoh lainnya.
+9. DILARANG menulis monolog keraguan/koreksi diri seperti "Wait, ...", "Mari kaji ulang...", atau "Mari kita buat soal..." di dalam JSON. Output WAJIB berupa JSON valid murni sesuai skema.`;
 
 function resolveModulesContext(config: PracticeSessionConfig): string {
   const categoryModules = getModulesByCategory(config.category);
@@ -286,8 +297,8 @@ function getStructureExamples(moduleIds: number[]): string {
     difficulty: q!.difficulty,
     prompt: q!.prompt,
     options: q!.options,
-    correct: q!.correct,
     explanation: q!.explanation,
+    correct: q!.correct,
   }));
 
   return JSON.stringify(examples, null, 2);
@@ -308,8 +319,8 @@ function getReadingExample(): string {
         evidenceQuote: q.evidenceQuote ?? '',
         prompt: q.prompt,
         options: q.options,
-        correct: q.correct,
         explanation: q.explanation,
+        correct: q.correct,
       })),
     },
     null,
@@ -346,8 +357,8 @@ function getListeningExamples(partFilter: ListeningPartFilter): string {
         evidenceQuote: q.evidenceQuote ?? '',
         prompt: q.prompt,
         options: q.options,
-        correct: q.correct,
         explanation: q.explanation,
+        correct: q.correct,
       })),
     })),
     null,
@@ -373,10 +384,15 @@ ${getDifficultyInstruction(config.difficulty)}
 KETENTUAN KHUSUS FORMAT STRUCTURE:
 1. Sebarkan jumlah soal secara adil lintas semua moduleId terpilih (${effectiveIds.join(', ')}).
 2. Seimbangkan antara "incomplete_sentence" (~50%) dan "written_expression" (~50%).
-3. Untuk "incomplete_sentence": sertakan tepat satu penanda rumpang "______" di dalam kalimat bahasa Inggris.
-4. Untuk "written_expression": WAJIB menyisipkan 4 segmen bergaris bawah dengan format PERSIS [[A|kata/frasa]], [[B|kata/frasa]], [[C|kata/frasa]], [[D|kata/frasa]] secara berurutan A, B, C, D di dalam "prompt". Teks di dalam "options.A".."options.D" harus PERSIS sama dengan kata/frasa di dalam [[A|...]]..[[D|...]].
-5. Isi "explanation.correction" dengan kalimat utuh yang sudah 100% benar secara tata bahasa.
-6. Pastikan 3 pilihan salah (whyWrong) dijelaskan spesifik per opsi (mengapa kelas kata/tenses/agreement/dll salah).
+3. Untuk "incomplete_sentence":
+   - Sertakan tepat satu penanda rumpang "______" di dalam "prompt".
+   - Pastikan HANYA 1 opsi (A/B/C/D) yang benar secara tata bahasa; dilarang menaruh dua bentuk yang sama-sama gramatikal (mis. "Although" vs "Even though", atau "working" vs "who work" secara bersamaan).
+   - "explanation.correction" WAJIB identik dengan kalimat "prompt" setelah "______" diganti dengan teks opsi "correct".
+4. Untuk "written_expression":
+   - WAJIB menyisipkan 4 segmen bergaris bawah dengan format PERSIS [[A|kata/frasa]], [[B|kata/frasa]], [[C|kata/frasa]], [[D|kata/frasa]] secara berurutan A, B, C, D di dalam "prompt", dan "options.A..D" harus PERSIS sama dengan segmennya.
+   - WAJIB ada TEPAT SATU segmen (yaitu segmen "correct") yang SENGAJA SALAH secara tata bahasa TOEFL di dalam "prompt", sedangkan ke-3 segmen lainnya WAJIB sudah 100% benar secara gramatikal. DILARANG menulis kalimat yang sudah benar semua!
+   - Kesalahan harus bisa diperbaiki hanya dengan mengubah/menghapus satu segmen "correct" tanpa merusak segmen lainnya. "explanation.correction" WAJIB berbeda dari "prompt" polos dan memperbaiki segmen "correct".
+5. Pastikan 3 pilihan pengecoh di "whyWrong" dijelaskan spesifik dan TIDAK pernah mengakui pengecoh "incomplete_sentence" sebagai jawaban benar.
 
 CONTOH REFERENSI POLA & KUALITAS LOKAL:
 ${getStructureExamples(effectiveIds)}
