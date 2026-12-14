@@ -1988,5 +1988,1982 @@
         }
       }
     ]
+  },
+  {
+    "passageId": "read-cur-p6",
+    "title": "The Discovery and Early Use of Penicillin",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Medical History — Penicillin",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "paragraphs": [
+      "Before the twentieth century, even a minor scratch or dental infection could become fatal because physicians lacked effective medicines to destroy harmful bacteria. In September 1928, Scottish bacteriologist Alexander Fleming made a fortunate observation in his cluttered London laboratory. Before leaving for a short holiday, he left several glass dishes containing Staphylococcus bacteria stacked near an open window.",
+      "Upon returning, Fleming noticed that a speck of blue-green mold had contaminated one dish and created a clear, bacteria-free halo around itself. He identified the mold as Penicillium notatum and realized it secreted a potent substance capable of killing dangerous microbes. Although Fleming named this secretion penicillin and published his findings in 1929, isolating enough pure liquid for human treatment remained notoriously difficult for over a decade.",
+      "In 1939, two researchers at Oxford University—Howard Florey and Ernst Chain—revived Fleming’s overlooked work and assembled a team of chemists to purify the compound. Because wartime conditions in Britain limited industrial manufacturing, Florey traveled to the United States in 1941 to collaborate with government laboratories in Peoria, Illinois. Scientists there discovered that adding corn steep liquor, a byproduct of starch production, multiplied mold output dramatically, allowing mass production in time to save tens of thousands of wounded soldiers by 1944."
+    ],
+    "numberedLines": [
+      "Before the twentieth century, even a minor scratch or dental infection could",
+      "become fatal because physicians lacked effective medicines to destroy",
+      "harmful bacteria. In September 1928, Scottish bacteriologist Alexander",
+      "Fleming made a fortunate observation in his cluttered London laboratory.",
+      "Before leaving for a short holiday, he left several glass dishes containing",
+      "Staphylococcus bacteria stacked near an open window.",
+      "Upon returning, Fleming noticed that a speck of blue-green mold had",
+      "contaminated one dish and created a clear, bacteria-free halo around itself.",
+      "He identified the mold as Penicillium notatum and realized it secreted a",
+      "potent substance capable of killing dangerous microbes. Although Fleming",
+      "named this secretion penicillin and published his findings in 1929,",
+      "isolating enough pure liquid for human treatment remained notoriously",
+      "difficult for over a decade.",
+      "In 1939, two researchers at Oxford University—Howard Florey and Ernst",
+      "Chain—revived Fleming’s overlooked work and assembled a team of chemists to",
+      "purify the compound. Because wartime conditions in Britain limited",
+      "industrial manufacturing, Florey traveled to the United States in 1941 to",
+      "collaborate with government laboratories in Peoria, Illinois. Scientists",
+      "there discovered that adding corn steep liquor, a byproduct of starch",
+      "production, multiplied mold output dramatically, allowing mass production in",
+      "time to save tens of thousands of wounded soldiers by 1944."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p6-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "made a fortunate observation in his cluttered London laboratory",
+        "prompt": "What is the passage mainly about?",
+        "options": {
+          "A": "Why Staphylococcus bacteria grow fastest in London winters",
+          "B": "Biographical stories of soldiers treated in Peoria, Illinois",
+          "C": "The accidental discovery of penicillin and its path to mass production",
+          "D": "Modern antibiotics developed after World War II"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi Main Idea (Modul 8): Hubungkan gagasan pembuka tiap paragraf — Paragraf 1 (penemuan tak sengaja Fleming), Paragraf 2 (identifikasi Penicillium), dan Paragraf 3 (pemurnian Florey–Chain hingga produksi massal).",
+          "correctReason": "(C) merangkum perjalanan utuh penisilin dari penemuan kebetulan oleh Fleming hingga produksi skala besar untuk pengobatan.",
+          "whyWrong": {
+            "A": "(A) tidak dibahas dalam teks dan tidak ada penjelasan musim dingin London.",
+            "B": "(B) Peoria disebut sebagai lokasi laboratorium produksi jagung/jamur, bukan biografi tentara.",
+            "D": "(D) fokus teks berhenti pada tahun 1944 selama perang, bukan antibiotik modern pascaperang."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "even a minor scratch or dental infection could",
+        "prompt": "The word \"fatal\" in line 2 is closest in meaning to",
+        "options": {
+          "A": "deadly",
+          "B": "common",
+          "C": "invisible",
+          "D": "treatable"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Vocabulary in Context (Modul 8): Baca kalimat 1 secara utuh (\"because physicians lacked effective medicines\") untuk memahami tingkat bahaya infeksi.",
+          "correctReason": "(A) \"deadly\" (mematikan) tepat menggantikan \"fatal\" karena dokter saat itu belum memiliki obat antibakteri yang efektif.",
+          "whyWrong": {
+            "B": "(B) \"common\" berarti umum, bukan makna fatal.",
+            "C": "(C) \"invisible\" berarti tak terlihat, tidak cocok dengan akibat luka.",
+            "D": "(D) \"treatable\" justru kebalikan makna karena saat itu belum ada obat yang efektif."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "stacked near an open window",
+        "prompt": "How did the mold first reach Alexander Fleming’s culture dish?",
+        "options": {
+          "A": "He deliberately ordered it from Oxford chemists.",
+          "B": "Howard Florey mailed it from Peoria, Illinois.",
+          "C": "It grew naturally inside corn steep liquor.",
+          "D": "It accidentally contaminated a dish left near an open window."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai bagian akhir Paragraf 1 dan awal Paragraf 2 tentang awal mula jamur masuk ke cawan petri.",
+          "correctReason": "(D) sesuai fakta teks bahwa spora jamur mencemari cawan kaca yang dibiarkan menumpuk di dekat jendela terbuka.",
+          "whyWrong": {
+            "A": "(A) tim Oxford baru bekerja pada 1939, 11 tahun kemudian.",
+            "B": "(B) Florey bekerja di Oxford dan ke AS pada 1941.",
+            "C": "(C) corn steep liquor baru ditemukan tahun 1941 sebagai media penumbuh di AS."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "potent substance capable of killing",
+        "prompt": "The word \"potent\" in line 10 is closest in meaning to",
+        "options": {
+          "A": "fragile",
+          "B": "powerful",
+          "C": "sweet",
+          "D": "ancient"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Frasa di sebelahnya (\"capable of killing dangerous microbes\") menjadi petunjuk kuat arti \"potent\".",
+          "correctReason": "(B) \"powerful\" (ampuh/kuat) paling tepat karena zat tersebut mampu membunuh mikroba berbahaya.",
+          "whyWrong": {
+            "A": "(A) \"fragile\" (rapuh) bertentangan dengan kemampuan membunuh bakteri.",
+            "C": "(C) \"sweet\" merujuk pada rasa, tidak relevan di sini.",
+            "D": "(D) \"ancient\" berarti kuno."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "realized it secreted a",
+        "prompt": "The word \"it\" in line 9 refers to",
+        "options": {
+          "A": "one dish",
+          "B": "a clear halo",
+          "C": "human treatment",
+          "D": "the mold"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Cari kata benda tunggal di bagian awal kalimat yang sama yang menjadi subjek pembuat zat.",
+          "correctReason": "(D) \"the mold\" (Penicillium notatum) adalah subjek tunggal yang mengeluarkan zat penisilin (\"secreted a potent substance\").",
+          "whyWrong": {
+            "A": "(A) cawan kaca tidak dapat menyekresikan zat antibiotik.",
+            "B": "(B) lingkaran bening adalah akibat dari sekresi jamur, bukan pelakunya.",
+            "C": "(C) baru muncul di kalimat berikutnya."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "isolating enough pure liquid for human treatment remained notoriously",
+        "prompt": "Why was penicillin NOT used widely right after Fleming published his 1929 paper?",
+        "options": {
+          "A": "Bacteria rapidly developed resistance to it.",
+          "B": "It was too difficult to extract and purify in useful amounts.",
+          "C": "Medical journals refused to print his experimental results.",
+          "D": "Penicillin only harmed harmless fungi rather than microbes."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Factual Detail (Modul 8): Pindai angka tahun \"1929\" di akhir Paragraf 2.",
+          "correctReason": "(B) memparafrasekan kalimat akhir Paragraf 2 bahwa memisahkan cairan murni dalam jumlah cukup bagi manusia sangat sulit dilakukan selama lebih dari satu dekade.",
+          "whyWrong": {
+            "A": "(A) resistensi bakteri tidak disebut dalam bacaan.",
+            "C": "(C) Fleming berhasil menerbitkan temuannya tahun 1929 (\"published his findings\").",
+            "D": "(D) penisilin justru membunuh bakteri berbahaya seperti Staphylococcus."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "revived Fleming’s overlooked work and assembled a team",
+        "prompt": "The word \"overlooked\" in line 15 is closest in meaning to",
+        "options": {
+          "A": "neglected",
+          "B": "celebrated",
+          "C": "copied",
+          "D": "forbidden"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Kata \"revived\" (menghidupkan kembali) menandakan karya Fleming sebelumnya sempat diabaikan.",
+          "correctReason": "(A) \"neglected\" (terabaikan/kurang diperhatikan) sepadan dengan \"overlooked\".",
+          "whyWrong": {
+            "B": "(B) \"celebrated\" berarti diagungkan, berlawanan dengan kondisi karya yang harus dibangkitkan kembali.",
+            "C": "(C) \"copied\" berarti ditiru.",
+            "D": "(D) \"forbidden\" berarti dilarang."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Reason)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "wartime conditions in Britain limited",
+        "prompt": "Why did Howard Florey travel to the United States in 1941?",
+        "options": {
+          "A": "To attend a medical ceremony in London",
+          "B": "To search for rare desert fungi with Alexander Fleming",
+          "C": "To secure industrial production capacity unavailable in wartime Britain",
+          "D": "To purchase glass culture dishes for Oxford University"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Kata Kunci (Modul 8): Cari tahun \"1941\" dan nama \"Florey\" di Paragraf 3.",
+          "correctReason": "(C) menjelaskan tepat alasan dalam teks: kondisi perang di Inggris membatasi manufaktur industri sehingga Florey bekerja sama dengan laboratorium di AS.",
+          "whyWrong": {
+            "A": "(A) ia berangkat ke AS, bukan ke seremoni di London.",
+            "B": "(B) tidak membahas jamur gurun maupun bepergian bersama Fleming.",
+            "D": "(D) tujuannya memproduksi senyawa dalam jumlah besar, bukan membeli cawan kaca."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (NOT/EXCEPT)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "adding corn steep liquor, a byproduct of starch",
+        "prompt": "According to paragraph 3, all of the following are true about penicillin development EXCEPT:",
+        "options": {
+          "A": "Mass-produced penicillin arrived too late to help soldiers in 1944.",
+          "B": "Laboratories in Peoria, Illinois assisted with scaling up output.",
+          "C": "Corn steep liquor helped increase the yield of the mold.",
+          "D": "Ernst Chain collaborated with Howard Florey at Oxford University."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Pastikan 3 opsi benar tertulis di Paragraf 3, lalu pilih 1 pernyataan yang bertentangan.",
+          "correctReason": "(A) bertentangan dengan kalimat terakhir: produksi massal justru terjadi tepat waktu untuk menyelamatkan puluhan ribu tentara terluka pada 1944.",
+          "whyWrong": {
+            "B": "(B) benar: laboratorium pemerintah di Peoria, Illinois terlibat.",
+            "C": "(C) benar: penambahan corn steep liquor melipatgandakan hasil jamur.",
+            "D": "(D) benar: Florey dan Chain membentuk tim di Oxford tahun 1939."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p6-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference / Result",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p6",
+        "evidenceQuote": "save tens of thousands of wounded soldiers by 1944",
+        "prompt": "What can be inferred from the passage about international collaboration in science?",
+        "options": {
+          "A": "Alexander Fleming personally directed the American factory in Illinois.",
+          "B": "Laboratory accidents always succeed without follow-up chemical research.",
+          "C": "Starch factories produced penicillin faster than hospitals needed it before 1928.",
+          "D": "Important medical breakthroughs often require teamwork across institutions and borders."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Inference (Modul 8): Tarik simpulan logis dari keseluruhan alur penemuan Skotlandia–Inggris–Amerika.",
+          "correctReason": "(D) disimpulkan langsung dari fakta bahwa penemuan Fleming di London baru terwujud menjadi obat massal berkat tim ahli kimia Oxford dan laboratorium AS di Illinois.",
+          "whyWrong": {
+            "A": "(A) yang berangkat ke AS adalah Howard Florey, bukan Fleming.",
+            "B": "(B) teks justru menekankan perlunya riset kimia selama bertahun-tahun oleh Florey dan tim.",
+            "C": "(C) produksi berbasis pati baru ditemukan tahun 1941."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-cur-p7",
+    "title": "How Honeybees Communicate Through the Waggle Dance",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Animal Behavior — Honeybee Communication",
+    "difficulty": "dasar",
+    "source": "local_curated",
+    "paragraphs": [
+      "When a honeybee scout locates a rich field of blooming wildflowers, she returns to the dark interior of the hive and shares the exact location with her nestmates. Rather than relying on sounds alone, worker bees perform a structured series of movements across the vertical wax honeycomb. Austrian zoologist Karl von Frisch spent decades decoding this remarkable behavior, known as the waggle dance, and earned a Nobel Prize for his discoveries in 1973.",
+      "The pattern of the dance resembles a figure eight. During the central straight run, the scout vibrates her abdomen rapidly from side to side while buzzing her wings, then circles back alternately to the left and right. The duration of this central waggle run directly communicates distance: longer shaking phases indicate flower patches situated farther from the hive, whereas brisk, brief runs point to nearby nectar sources.",
+      "To convey direction inside a completely dark hive, bees translate solar angles into gravity. If food lies straight toward the sun, the scout dances directly upward on the vertical comb. If the flowers are positioned forty degrees to the left of the sun, she tilts her central run forty degrees to the left of straight up. Bees can also offer tiny samples of fragrant nectar to onlookers so that fellow foragers recognize both the route and the floral scent upon takeoff."
+    ],
+    "numberedLines": [
+      "When a honeybee scout locates a rich field of blooming wildflowers, she",
+      "returns to the dark interior of the hive and shares the exact location with",
+      "her nestmates. Rather than relying on sounds alone, worker bees perform a",
+      "structured series of movements across the vertical wax honeycomb. Austrian",
+      "zoologist Karl von Frisch spent decades decoding this remarkable behavior,",
+      "known as the waggle dance, and earned a Nobel Prize for his discoveries in",
+      "1973.",
+      "The pattern of the dance resembles a figure eight. During the central",
+      "straight run, the scout vibrates her abdomen rapidly from side to side while",
+      "buzzing her wings, then circles back alternately to the left and right. The",
+      "duration of this central waggle run directly communicates distance: longer",
+      "shaking phases indicate flower patches situated farther from the hive,",
+      "whereas brisk, brief runs point to nearby nectar sources.",
+      "To convey direction inside a completely dark hive, bees translate solar",
+      "angles into gravity. If food lies straight toward the sun, the scout dances",
+      "directly upward on the vertical comb. If the flowers are positioned forty",
+      "degrees to the left of the sun, she tilts her central run forty degrees to",
+      "the left of straight up. Bees can also offer tiny samples of fragrant nectar",
+      "to onlookers so that fellow foragers recognize both the route and the floral",
+      "scent upon takeoff."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p7-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "shares the exact location with",
+        "prompt": "What does the passage mainly discuss?",
+        "options": {
+          "A": "How honeybees construct hexagonal wax honeycombs",
+          "B": "The movement language honeybees use to share distance and direction to food",
+          "C": "Why wildflowers bloom only in spring mornings",
+          "D": "How Austrian farmers harvest honey during winter"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi Main Idea (Modul 8): Gabungkan topik tiap paragraf: temuan tarian lebah (P1), cara menyampaikan jarak (P2), dan cara menyampaikan arah serta aroma (P3).",
+          "correctReason": "(B) merangkum isi seluruh bacaan mengenai tarian lebah (waggle dance) untuk menginformasikan jarak dan arah sumber makanan.",
+          "whyWrong": {
+            "A": "(A) pembuatan sarang lilin tidak dibahas.",
+            "C": "(C) teks tidak membahas musim mekarnya bunga liar.",
+            "D": "(D) Karl von Frisch adalah ahli zoologi peneliti lebah, bukan petani madu."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "locates a rich field of blooming wildflowers",
+        "prompt": "The word \"locates\" in line 1 is closest in meaning to",
+        "options": {
+          "A": "avoids",
+          "B": "destroys",
+          "C": "finds",
+          "D": "plants"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Ganti kata kerja \"locates\" di kalimat 1 untuk melihat tindakan lebah pencari (scout) sebelum kembali ke sarang.",
+          "correctReason": "(C) \"finds\" (menemukan) tepat menggantikan \"locates\" karena lebah pramuka menemukan padang bunga terlebih dahulu.",
+          "whyWrong": {
+            "A": "(A) lebah mencari nektar, bukan menghindarinya.",
+            "B": "(B) lebah tidak menghancurkan bunga.",
+            "D": "(D) lebah tidak menanam bunga."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "earned a Nobel Prize for his discoveries in",
+        "prompt": "Who won a Nobel Prize for explaining the honeybee waggle dance?",
+        "options": {
+          "A": "A group of German beekeepers",
+          "B": "Karl von Frisch",
+          "C": "An unnamed American botanist",
+          "D": "University students in Vienna"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai kata kunci \"Nobel Prize\" atau angka tahun \"1973\" di Paragraf 1.",
+          "correctReason": "(B) tertulis langsung bahwa ahli zoologi Austria Karl von Frisch meraih Hadiah Nobel pada 1973 atas temuannya.",
+          "whyWrong": {
+            "A": "(A) kelompok peternak Jerman tidak disebut.",
+            "C": "(C) botanis Amerika tidak ada dalam bacaan.",
+            "D": "(D) mahasiswa di Wina tidak disebutkan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "vibrates her abdomen rapidly from side to side",
+        "prompt": "The word \"rapidly\" in line 9 is closest in meaning to",
+        "options": {
+          "A": "silently",
+          "B": "awkwardly",
+          "C": "quickly",
+          "D": "rarely"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Lihat konteks gerakan lebah yang menggetarkan perut dan mengepakkan sayap.",
+          "correctReason": "(C) \"quickly\" (dengan cepat) bersinonim tepat dengan \"rapidly\".",
+          "whyWrong": {
+            "A": "(A) kalimat yang sama menyebut lebah mendengung (\"buzzing\"), jadi tidak diam.",
+            "B": "(B) tarian justru terstruktur (\"structured\"), bukan canggung.",
+            "D": "(D) \"rarely\" berarti jarang, berbeda dengan kecepatan gerak."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Distance)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "duration of this central waggle run directly communicates distance",
+        "prompt": "How do fellow honeybees learn how far away the flowers are?",
+        "options": {
+          "A": "By measuring the duration of the scout’s central vibrating run",
+          "B": "By counting the number of loops around the outside of the hive",
+          "C": "By smelling how warm the wax honeycomb feels",
+          "D": "By listening to the pitch of thunder outside"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Scanning Kata Kunci (Modul 8): Pindai kata \"distance\" di Paragraf 2.",
+          "correctReason": "(A) tepat merujuk ke pernyataan bahwa lamanya gerakan lurus tengah (duration of central waggle run) mengomunikasikan jarak.",
+          "whyWrong": {
+            "B": "(B) teks menyebut jumlah/lama getaran tengah, bukan menghitung putaran luar.",
+            "C": "(C) suhu lilin sarang tidak menentukan jarak.",
+            "D": "(D) tidak ada pembahasan suara guntur."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Contrast)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "brisk, brief runs point to nearby nectar sources",
+        "prompt": "What does a short, quick waggle run indicate?",
+        "options": {
+          "A": "The flower patch is located far from the hive.",
+          "B": "The sun has already set for the day.",
+          "C": "Predators are approaching the entrance.",
+          "D": "A source of nectar is relatively close to the hive."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Factual Detail (Modul 8): Baca frasa kontras \"whereas brisk, brief runs...\" di akhir Paragraf 2.",
+          "correctReason": "(D) memparafrasekan \"point to nearby nectar sources\" (menunjukkan sumber nektar yang dekat).",
+          "whyWrong": {
+            "A": "(A) jarak jauh ditunjukkan oleh getaran berdurasi lama (\"longer shaking phases\").",
+            "B": "(B) matahari terbenam tidak dibahas di bagian tersebut.",
+            "C": "(C) tidak membahas ancaman predator."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "offer tiny samples of fragrant nectar",
+        "prompt": "The word \"fragrant\" in line 18 is closest in meaning to",
+        "options": {
+          "A": "bitter",
+          "B": "frozen",
+          "C": "sweet-smelling",
+          "D": "colorless"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Petunjuk Konteks (Modul 8): Baca akhir kalimat yang menyebut \"recognize both the route and the floral scent\" (aroma bunga).",
+          "correctReason": "(C) \"sweet-smelling\" (harum/wangi) tepat menggantikan \"fragrant\" karena berkaitan dengan aroma bunga (\"floral scent\").",
+          "whyWrong": {
+            "A": "(A) \"bitter\" berkaitan dengan rasa pahit, bukan aroma harum.",
+            "B": "(B) \"frozen\" berarti beku.",
+            "D": "(D) \"colorless\" berarti tak berwarna."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Direction)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "degrees to the left of",
+        "prompt": "If wildflowers are 40 degrees to the left of the sun, how does the scout orient her central run on the vertical comb?",
+        "options": {
+          "A": "40 degrees to the left of straight upward",
+          "B": "Directly downward toward the hive floor",
+          "C": "In a flat horizontal circle on the ground",
+          "D": "40 degrees to the right of straight upward"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Scanning Angka (Modul 8): Pindai kata \"forty degrees\" di Paragraf 3.",
+          "correctReason": "(A) sesuai tepat dengan contoh di Paragraf 3: sudut kiri dari matahari diterjemahkan ke sudut yang sama kiri dari arah tegak lurus ke atas.",
+          "whyWrong": {
+            "B": "(B) langsung ke bawah tidak sesuai aturan sudut 40 derajat ke kiri.",
+            "C": "(C) tarian terjadi pada bidang sarang vertikal.",
+            "D": "(D) arahnya ke kiri (\"to the left\"), bukan ke kanan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "she tilts her central run forty degrees",
+        "prompt": "The word \"she\" in line 17 refers to",
+        "options": {
+          "A": "Karl von Frisch",
+          "B": "the vertical comb",
+          "C": "an onlooker bee",
+          "D": "the scout bee"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Lacak subjek tunggal perempuan (\"the scout\") dari awal Paragraf 1 dan 3.",
+          "correctReason": "(D) \"the scout\" (lebah pramuka penari) adalah pelaku yang memiringkan lintasan tariannya.",
+          "whyWrong": {
+            "A": "(A) Karl von Frisch adalah peneliti pria.",
+            "B": "(B) sarang lilin adalah benda mati (\"it\").",
+            "C": "(C) lebah pengamat menonton tarian, bukan pelaku tarian sudut tersebut."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p7-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Purpose)",
+        "difficulty": "dasar",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p7",
+        "evidenceQuote": "so that fellow foragers recognize both the route and the floral",
+        "prompt": "Why do scout bees sometimes share small drops of nectar with nestmates?",
+        "options": {
+          "A": "To prevent worker bees from starving inside the comb",
+          "B": "To help other bees identify the flower scent when searching the target area",
+          "C": "To glue wax cells together before rain begins",
+          "D": "To confuse rival insect species near the hive entrance"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Factual Detail Purpose (Modul 8): Baca klausa tujuan (\"so that...\") di kalimat terakhir Paragraf 3.",
+          "correctReason": "(B) memparafrasekan tujuan berbagi nektar agar lebah lain mengenali aroma bunga selain rute terbangnya.",
+          "whyWrong": {
+            "A": "(A) teks tidak membahas masalah kelaparan di sarang.",
+            "C": "(C) nektar bukan lem untuk sel lilin.",
+            "D": "(D) dibagikan kepada sesama anggota sarang, bukan untuk mengelabui serangga lain."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-cur-p8",
+    "title": "Passive Solar Architecture in Ancient and Modern Buildings",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Architecture — Passive Solar Design",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "paragraphs": [
+      "Long before mechanical air conditioners or electric furnaces existed, builders in sunlit climates designed homes to stay comfortable by working with seasonal sunlight rather than fighting it. Known today as passive solar architecture, this approach captures, stores, and distributes solar warmth naturally through building orientation, window placement, and heavy structural materials, without relying on motorized pumps or fans.",
+      "Classical examples appear across ancient civilizations. In the fifth century B.C.E., Greek urban planners laid out streets so residential courtyards faced southward, welcoming the low winter sun into living rooms while projecting roof eaves shaded the walls from the high summer sun. Similarly, ancestral Pueblo builders in the American Southwest carved cliff dwellings under overhanging sandstone ledges that stayed cool during scorching afternoons yet absorbed gentle winter radiation.",
+      "Modern architects adapt these same principles using thermal mass—dense materials such as stone, brick, concrete, or water-filled drums. When winter sunlight streams through south-facing double-pane windows, dark floors or interior Trombe walls absorb the heat throughout the day and release it slowly overnight as indoor temperatures drop. Conversely, well-insulated roofs and strategically angled overhangs block harsh summer rays, cutting residential heating and cooling bills substantially without complex machinery."
+    ],
+    "numberedLines": [
+      "Long before mechanical air conditioners or electric furnaces existed,",
+      "builders in sunlit climates designed homes to stay comfortable by working",
+      "with seasonal sunlight rather than fighting it. Known today as passive solar",
+      "architecture, this approach captures, stores, and distributes solar warmth",
+      "naturally through building orientation, window placement, and heavy",
+      "structural materials, without relying on motorized pumps or fans.",
+      "Classical examples appear across ancient civilizations. In the fifth century",
+      "B.C.E., Greek urban planners laid out streets so residential courtyards",
+      "faced southward, welcoming the low winter sun into living rooms while",
+      "projecting roof eaves shaded the walls from the high summer sun. Similarly,",
+      "ancestral Pueblo builders in the American Southwest carved cliff dwellings",
+      "under overhanging sandstone ledges that stayed cool during scorching",
+      "afternoons yet absorbed gentle winter radiation.",
+      "Modern architects adapt these same principles using thermal mass—dense",
+      "materials such as stone, brick, concrete, or water-filled drums. When winter",
+      "sunlight streams through south-facing double-pane windows, dark floors or",
+      "interior Trombe walls absorb the heat throughout the day and release it",
+      "slowly overnight as indoor temperatures drop. Conversely, well-insulated",
+      "roofs and strategically angled overhangs block harsh summer rays, cutting",
+      "residential heating and cooling bills substantially without complex",
+      "machinery."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p8-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "with seasonal sunlight rather than fighting it",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "Why stone quarries declined after ancient Greece",
+          "B": "Archaeological excavations in the Mediterranean region",
+          "C": "Advantages of motorized electric pumps over thick brick walls",
+          "D": "How passive solar design uses structure and materials to regulate indoor temperature"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Strategi Main Idea (Modul 8): Rangkum benang merah Paragraf 1 (konsep dasar), Paragraf 2 (contoh kuno), dan Paragraf 3 (adaptasi modern).",
+          "correctReason": "(D) mencakup prinsip kerja, contoh kuno (Yunani & Pueblo), serta material modern arsitektur surya pasif untuk mengatur suhu ruangan.",
+          "whyWrong": {
+            "A": "(A) tambang batu tidak dibahas sama sekali.",
+            "B": "(B) penggalian arkeologi bukan fokus bacaan.",
+            "C": "(C) arsitektur pasif justru menghindari ketergantungan pada pompa bermotor."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Definition)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "without relying on motorized pumps or fans",
+        "prompt": "According to paragraph 1, what makes passive solar architecture \"passive\"?",
+        "options": {
+          "A": "It operates only when homeowners leave windows open.",
+          "B": "It functions naturally without motorized pumps or mechanical fans.",
+          "C": "It produces electricity exclusively through rooftop solar panels.",
+          "D": "It requires deep underground electric heaters in winter."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai kalimat kedua Paragraf 1 yang mendefinisikan istilah \"passive solar architecture\".",
+          "correctReason": "(B) sesuai kalimat teks bahwa sistem ini menangkap dan menyalurkan panas matahari secara alami tanpa pompa bermotor maupun kipas mekanis.",
+          "whyWrong": {
+            "A": "(A) tidak membahas kewajiban membuka jendela oleh penghuni.",
+            "C": "(C) panel surya fotovoltaik penghasil listrik tidak disebut dalam bacaan.",
+            "D": "(D) pemanas listrik bawah tanah bertentangan dengan desain pasif."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "stayed cool during scorching",
+        "prompt": "The word \"scorching\" in line 12 is closest in meaning to",
+        "options": {
+          "A": "extremely hot",
+          "B": "freezing",
+          "C": "humid",
+          "D": "brief"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Petunjuk Pertentangan (Modul 8): Kontras \"stayed cool during scorching afternoons\" memberi petunjuk jelas lawan dari sejuk (\"cool\").",
+          "correctReason": "(A) \"extremely hot\" (sangat terik/panas menyengat) tepat menggantikan \"scorching\" pada sore hari gurun Amerika Barat Daya.",
+          "whyWrong": {
+            "B": "(B) \"freezing\" berlawanan dengan kontras tetap sejuk di siang terik.",
+            "C": "(C) \"humid\" berarti lembap, kurang tepat untuk gurun tebing pasir.",
+            "D": "(D) \"brief\" berarti singkat."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Ancient Technique)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "shaded the walls from the high summer sun",
+        "prompt": "Why did ancient Greek builders include projecting roof eaves on south-facing homes?",
+        "options": {
+          "A": "To collect rainwater for indoor heating drums",
+          "B": "To support heavy sandstone cliff overhangs",
+          "C": "To block direct sunlight during hot summer months",
+          "D": "To allow summer breezes to escape through glass domes"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Cari kata kunci \"eaves\" di Paragraf 2.",
+          "correctReason": "(C) memparafrasekan \"shaded the walls from the high summer sun\" (menaungi dinding dari matahari musim panas yang tinggi).",
+          "whyWrong": {
+            "A": "(A) gentong air disebut pada konteks modern di Paragraf 3, bukan penampung hujan Yunani.",
+            "B": "(B) tebing batu pasir milik budaya Pueblo di Amerika.",
+            "D": "(D) kubah kaca tidak disebutkan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "materials such as stone, brick, concrete",
+        "prompt": "The word \"dense\" in line 14 could best be replaced by",
+        "options": {
+          "A": "compact and heavy",
+          "B": "transparent",
+          "C": "lightweight",
+          "D": "expensive"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Petunjuk Contoh (Modul 8): Lihat daftar contoh di kanan kata tersebut (\"stone, brick, concrete\") dan kata \"heavy\" di Paragraf 1.",
+          "correctReason": "(A) \"compact and heavy\" (padat dan berat) mencerminkan sifat fisik batu, bata, dan beton sebagai penyimpan panas (thermal mass).",
+          "whyWrong": {
+            "B": "(B) \"transparent\" merujuk pada kaca jendela, bukan batu atau bata.",
+            "C": "(C) \"lightweight\" berlawanan dengan karakter massa termal.",
+            "D": "(D) harga material tidak disinggung."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Thermal Mass)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "slowly overnight as indoor temperatures drop",
+        "prompt": "How do Trombe walls and dark stone floors warm a modern house at night?",
+        "options": {
+          "A": "By burning stored wood beneath double-pane windows",
+          "B": "By pumping hot outdoor night air indoors",
+          "C": "By reflecting moonlight through insulated roofs",
+          "D": "By gradually releasing heat absorbed from daytime winter sunlight"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Factual Detail (Modul 8): Pindai kalimat ke-2 Paragraf 3 tentang cara kerja \"dark floors or interior Trombe walls\".",
+          "correctReason": "(D) tepat merangkum proses pelepasan panas perlahan pada malam hari dari energi matahari siang yang terserap material padat.",
+          "whyWrong": {
+            "A": "(A) tidak ada pembakaran kayu.",
+            "B": "(B) suhu luar malam justru dingin dan desain bekerja tanpa pompa.",
+            "C": "(C) tidak membahas pantulan cahaya bulan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "release it",
+        "prompt": "The word \"it\" in line 17 refers to",
+        "options": {
+          "A": "winter sunlight",
+          "B": "the heat",
+          "C": "thermal mass",
+          "D": "indoor temperature"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Substitusi kembali kata ganti \"it\" pada klausa \"absorb the heat... and release it slowly\".",
+          "correctReason": "(B) \"the heat\" adalah objek benda tunggal yang diserap di siang hari dan dilepaskan kembali perlahan di malam hari.",
+          "whyWrong": {
+            "A": "(A) cahaya matahari menjadi panas saat diserap; objek langsung kata kerja sebelumnya adalah \"the heat\".",
+            "C": "(C) thermal mass adalah pelaku penyimpannya, bukan yang dilepaskan.",
+            "D": "(D) muncul setelah \"it\" dalam anak kalimat berikutnya."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "residential heating and cooling bills substantially",
+        "prompt": "The word \"substantially\" in line 20 is closest in meaning to",
+        "options": {
+          "A": "slightly",
+          "B": "temporarily",
+          "C": "significantly",
+          "D": "accidentally"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Uji setiap pilihan untuk menjelaskan dampak positif desain pasif pada tagihan energi rumah tangga.",
+          "correctReason": "(C) \"significantly\" (secara signifikan/besar) tepat menggantikan \"substantially\".",
+          "whyWrong": {
+            "A": "(A) \"slightly\" berarti sedikit, melemahkan manfaat yang dijelaskan teks.",
+            "B": "(B) \"temporarily\" berarti sementara.",
+            "D": "(D) \"accidentally\" berarti tidak sengaja."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (NOT/EXCEPT)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "stone, brick, concrete, or water-filled drums",
+        "prompt": "Which of the following is NOT mentioned as a material used for thermal mass in paragraph 3?",
+        "options": {
+          "A": "Brick",
+          "B": "Aluminum foil sheets",
+          "C": "Water-filled drums",
+          "D": "Concrete"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Cocokkan daftar material tepat di kalimat 1 Paragraf 3.",
+          "correctReason": "(B) lembaran aluminium foil tidak pernah disebut; teks menyebut stone, brick, concrete, dan water-filled drums.",
+          "whyWrong": {
+            "A": "(A) \"brick\" disebut eksplisit.",
+            "C": "(C) \"water-filled drums\" disebut eksplisit.",
+            "D": "(D) \"concrete\" disebut eksplisit."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p8-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Author’s Organization / Purpose",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p8",
+        "evidenceQuote": "Classical examples appear across ancient civilizations",
+        "prompt": "Why does the author mention Greek courtyards and Pueblo cliff dwellings in paragraph 2?",
+        "options": {
+          "A": "To criticize ancient builders for ignoring northern winds",
+          "B": "To argue that modern concrete is inferior to sandstone ledges",
+          "C": "To prove that passive solar principles were discovered long before modern times",
+          "D": "To explain why modern double-pane glass breaks easily"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Organization & Author Purpose (Modul 8): Lihat peran paragraf 2 terhadap klaim pembuka Paragraf 1 (\"Long before mechanical air conditioners...\").",
+          "correctReason": "(C) kedua peradaban kuno itu dihadirkan sebagai bukti historis bahwa prinsip surya pasif sudah diterapkan ribuan tahun sebelum teknologi modern.",
+          "whyWrong": {
+            "A": "(A) penulis justru menyanjung kecerdasan desain kuno.",
+            "B": "(B) teks tidak membandingkan kualitas struktural beton vs batu pasir secara negatif.",
+            "D": "(D) kaca ganda tidak disebut rapuh."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-cur-p9",
+    "title": "The Formation and Retreat of Mountain Glaciers",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Earth Science — Mountain Glaciers",
+    "difficulty": "menengah",
+    "source": "local_curated",
+    "paragraphs": [
+      "A mountain glacier begins high in alpine basins where winter snowfall consistently exceeds summer melting. Over successive years, fresh snowflakes are buried under newer layers, squeezing out trapped air pockets and transforming light powder into dense granular ice called firn. Once accumulated ice reaches a thickness of roughly thirty meters, immense gravity causes the lower crystalline layer to deform slightly and slide slowly downhill like a frozen river.",
+      "Geologists divide a glacier into two dynamic regions. In the upper accumulation zone, snowfall gains outweigh seasonal melting, adding new mass each year. Downslope in the lower ablation zone, warmer air accelerates melting and evaporation, trimming ice from the glacier’s leading edge, or terminus. When winter snow gains match summer losses, the terminus appears stationary even though internal ice continues flowing steadily downward.",
+      "As moving glaciers grind against bedrock, they sculpt valleys into broad U-shaped troughs rather than the steep V-shaped gorges carved by liquid streams, leaving behind ridges of unsorted rock debris called moraines. Today, rising global temperatures have tipped most alpine glaciers toward negative mass balance, causing rapid retreat. Beyond reshaping mountain scenery, shrinking glaciers threaten freshwater supplies for millions of downstream residents who depend on predictable summer meltwater for irrigation and drinking water."
+    ],
+    "numberedLines": [
+      "A mountain glacier begins high in alpine basins where winter snowfall",
+      "consistently exceeds summer melting. Over successive years, fresh snowflakes",
+      "are buried under newer layers, squeezing out trapped air pockets and",
+      "transforming light powder into dense granular ice called firn. Once",
+      "accumulated ice reaches a thickness of roughly thirty meters, immense",
+      "gravity causes the lower crystalline layer to deform slightly and slide",
+      "slowly downhill like a frozen river.",
+      "Geologists divide a glacier into two dynamic regions. In the upper",
+      "accumulation zone, snowfall gains outweigh seasonal melting, adding new mass",
+      "each year. Downslope in the lower ablation zone, warmer air accelerates",
+      "melting and evaporation, trimming ice from the glacier’s leading edge, or",
+      "terminus. When winter snow gains match summer losses, the terminus appears",
+      "stationary even though internal ice continues flowing steadily downward.",
+      "As moving glaciers grind against bedrock, they sculpt valleys into broad",
+      "U-shaped troughs rather than the steep V-shaped gorges carved by liquid",
+      "streams, leaving behind ridges of unsorted rock debris called moraines.",
+      "Today, rising global temperatures have tipped most alpine glaciers toward",
+      "negative mass balance, causing rapid retreat. Beyond reshaping mountain",
+      "scenery, shrinking glaciers threaten freshwater supplies for millions of",
+      "downstream residents who depend on predictable summer meltwater for",
+      "irrigation and drinking water."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p9-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "consistently exceeds summer melting",
+        "prompt": "What does the passage mainly explain?",
+        "options": {
+          "A": "The formation, movement, landforms, and modern retreat of mountain glaciers",
+          "B": "How engineers build alpine dams for winter skiers",
+          "C": "Why V-shaped canyons hold more river water than oceans",
+          "D": "Differences between snowflakes formed in clouds and coastal fog"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Rangkum gagasan Paragraf 1 (pembentukan & gerakan gletser), Paragraf 2 (dua zona massa gletser), dan Paragraf 3 (bentuk lembah & dampak penyusutan).",
+          "correctReason": "(A) mencakup siklus lengkap gletser gunung dari akumulasi salju menjadi es bergerak hingga dampaknya terhadap bentang alam dan penyusutan modern.",
+          "whyWrong": {
+            "B": "(B) bendungan ski tidak pernah disinggung.",
+            "C": "(C) ngarai V hanya disebut singkat sebagai pembanding dengan lembah U gletser.",
+            "D": "(D) pembentukan awan/kabut pantai tidak dibahas."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Vocabulary)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "dense granular ice called firn",
+        "prompt": "What is \"firn\" as described in paragraph 1?",
+        "options": {
+          "A": "Liquid meltwater flowing under steep gorges",
+          "B": "Air pockets trapped beneath summer icebergs",
+          "C": "Unsorted piles of boulders pushed ahead of a glacier",
+          "D": "Compacted granular ice formed from buried snow layers"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Definition Clue (Modul 8): Perhatikan frasa langsung sebelum kata \"called firn\" di kalimat ke-2 Paragraf 1.",
+          "correctReason": "(D) mendefinisikan ulang \"dense granular ice\" yang terbentuk ketika salju tertekan lapisan salju di atasnya dan kehilangan kantong udara.",
+          "whyWrong": {
+            "A": "(A) air lelehan cair bukan firn.",
+            "B": "(B) kantong udara justru keluar/terperas saat firn terbentuk.",
+            "C": "(C) tumpukan batu tak tersortir adalah moraines (Paragraf 3)."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Threshold)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "reaches a thickness of roughly thirty meters, immense",
+        "prompt": "According to paragraph 1, when does accumulated glacial ice begin to flow downhill?",
+        "options": {
+          "A": "As soon as the very first winter frost touches mountain bedrock",
+          "B": "Only after summer air melts the top layers completely",
+          "C": "When ice thickness builds up to approximately thirty meters",
+          "D": "When air pockets expand inside newly fallen powder snow"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Angka (Modul 8): Pindai frasa angka \"thirty meters\" di akhir Paragraf 1.",
+          "correctReason": "(C) sesuai fakta teks bahwa tekanan gravitasi membuat es mulai meluncur turun saat ketebalan mencapai sekitar 30 meter.",
+          "whyWrong": {
+            "A": "(A) embun beku awal tidak cukup tebal untuk mengalir.",
+            "B": "(B) bukan mencair total, melainkan akumulasi berat gravitasi.",
+            "D": "(D) kantong udara justru terkompresi keluar."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "snowfall gains outweigh seasonal melting",
+        "prompt": "The word \"outweigh\" in line 9 is closest in meaning to",
+        "options": {
+          "A": "exceed",
+          "B": "fall behind",
+          "C": "equal",
+          "D": "freeze"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Di zona akumulasi bagian atas, teks menjelaskan \"adding new mass each year\" (bertambah massa tiap tahun).",
+          "correctReason": "(A) \"exceed\" (melebihi) tepat menggantikan \"outweigh\" karena tambahan salju lebih besar daripada peleburan musiman.",
+          "whyWrong": {
+            "B": "(B) \"fall behind\" akan menyebabkan penyusutan, bukan penambahan massa.",
+            "C": "(C) keadaan seimbang dijelaskan di akhir paragraf, berbeda dengan zona akumulasi.",
+            "D": "(D) membeku tidak menggantikan perbandingan kuantitas."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Stationary Terminus)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "stationary even though internal ice continues flowing",
+        "prompt": "What happens when a glacier’s winter accumulation equals its summer ablation?",
+        "options": {
+          "A": "Internal ice freezes completely solid and halts all downhill movement.",
+          "B": "All moraines dissolve into liquid mountain streams.",
+          "C": "The accumulation zone drops rapidly below the ablation zone.",
+          "D": "The front edge stays in place even while internal ice keeps moving forward."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Factual Detail (Modul 8): Baca kalimat terakhir Paragraf 2 (\"When winter snow gains match summer losses...\").",
+          "correctReason": "(D) tepat memparafrasekan teks: tepi depan (terminus) tampak diam di tempat sementara es di bagian dalam terus mengalir ke bawah.",
+          "whyWrong": {
+            "A": "(A) es internal tetap mengalir (\"continues flowing steadily downward\").",
+            "B": "(B) moraines adalah puing batuan yang tidak larut menjadi air.",
+            "C": "(C) posisi ketinggian zona atas vs bawah tidak tertukar."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "sculpt valleys into broad",
+        "prompt": "The word \"sculpt\" in line 14 is closest in meaning to",
+        "options": {
+          "A": "bury",
+          "B": "shape",
+          "C": "flood",
+          "D": "measure"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Perhatikan kesejajaran kata di kalimat yang sama (\"carved by liquid streams\").",
+          "correctReason": "(B) \"shape\" (membentuk/memahat) paling sesuai untuk gletser yang menggerus batuan dasar menjadi lembah berbentuk huruf U.",
+          "whyWrong": {
+            "A": "(A) \"bury\" berarti mengubur, sedangkan gletser mengikis membentuk lembah.",
+            "C": "(C) \"flood\" berarti membanjiri.",
+            "D": "(D) \"measure\" berarti mengukur."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Landforms)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "U-shaped troughs rather than the steep V-shaped gorges",
+        "prompt": "How do valleys eroded by glaciers differ from valleys formed by rivers?",
+        "options": {
+          "A": "Only river valleys contain any rock debris along their sides.",
+          "B": "River valleys always contain thicker sheets of dense firn.",
+          "C": "Glacial valleys are steeper and narrower than river gorges.",
+          "D": "Glacial valleys form wide U-shaped profiles instead of narrow V-shaped gorges."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Comparison Detail (Modul 8): Baca kalimat 1 Paragraf 3 yang membandingkan lembah gletser dan sungai.",
+          "correctReason": "(D) tepat menyatakan gletser membentuk palung lebar berbentuk U, bukan ngarai tajam berbentuk V seperti aliran air sungai.",
+          "whyWrong": {
+            "A": "(A) gletser meninggalkan endapan batu moraines.",
+            "B": "(B) firn terbentuk di gletser salju, bukan lembah sungai cair.",
+            "C": "(C) terbalik; lembah sungailah yang sempit/curam berbentuk V."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "bedrock, they sculpt valleys into broad",
+        "prompt": "The word \"they\" in line 14 refers to",
+        "options": {
+          "A": "geologists",
+          "B": "moving glaciers",
+          "C": "liquid streams",
+          "D": "moraines"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Periksa klausa pembuka kalimat yang sama (\"As moving glaciers grind against bedrock...\").",
+          "correctReason": "(B) \"moving glaciers\" adalah subjek jamak pada anak kalimat sebelumnya yang menggerus batuan dan memahat lembah.",
+          "whyWrong": {
+            "A": "(A) ahli geologi dibahas di Paragraf 2.",
+            "C": "(C) aliran sungai disebut belakangan sebagai pembanding.",
+            "D": "(D) moraines adalah objek sisa batuan di akhir kalimat."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "tipped most alpine glaciers toward",
+        "prompt": "The phrase \"tipped ... toward\" in line 17 is closest in meaning to",
+        "options": {
+          "A": "shifted ... toward",
+          "B": "protected ... from",
+          "C": "hidden ... beneath",
+          "D": "rebuilt ... above"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Lihat akibatnya setelah koma (\"causing rapid retreat\" — menyebabkan penyusutan cepat).",
+          "correctReason": "(A) \"shifted ... toward\" (menggeser ke arah) paling tepat menggambarkan pemanasan global yang menggeser neraca massa gletser ke arah negatif.",
+          "whyWrong": {
+            "B": "(B) bukan melindungi, justru memicu penyusutan.",
+            "C": "(C) \"hidden beneath\" tidak cocok dengan neraca massa.",
+            "D": "(D) \"rebuilt\" bertentangan dengan penyusutan cepat."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p9-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Consequence)",
+        "difficulty": "menengah",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p9",
+        "evidenceQuote": "threaten freshwater supplies for millions of",
+        "prompt": "Why is rapid glacial retreat a serious concern for human populations?",
+        "options": {
+          "A": "It prevents high-altitude snow from reflecting radio waves.",
+          "B": "It rapidly turns broad U-shaped valleys into deep V-shaped oceans.",
+          "C": "It endangers predictable summer water supplies needed for farming and drinking.",
+          "D": "It forces moraines to slide directly over coastal cities."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Akhir Bacaan (Modul 8): Pindai kalimat terakhir Paragraf 3 tentang dampak bagi penduduk hilir (\"downstream residents\").",
+          "correctReason": "(C) memparafrasekan \"threaten freshwater supplies... for irrigation and drinking water\".",
+          "whyWrong": {
+            "A": "(A) gelombang radio tidak disebut dalam bacaan.",
+            "B": "(B) lembah U tidak berubah menjadi lautan V.",
+            "D": "(D) teks tidak menyebut kota pesisir tertimbun moraines."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-cur-p10",
+    "title": "The Silk Road and the Transmission of Paper Technology",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "World History — History of Papermaking",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "Before affordable paper reached the Mediterranean world, scribes recorded laws and literary works on expensive Egyptian papyrus or durable animal parchment made from calfskin and sheepskin. In eastern China, however, artisans had manufactured thin writing sheets from plant fibers at least since the second century B.C.E., a craft famously standardized around 105 C.E. by court official Cai Lun using mulberry bark, hemp waste, old rags, and worn fishing nets.",
+      "For centuries, papermaking remained concentrated in East Asia until overland trade corridors linked Chinese workshops with Central Asian oasis cities. According to traditional chronicles, the decisive westward leap occurred around 751 C.E. after Abbasid forces clashed with Tang armies near the Talas River, bringing skilled Chinese artisans to Samarkand. Regardless of how strictly military capture accelerated the shift, Samarkand’s abundant waterwheels and local flax and hemp fibers transformed the city into the premier papermaking center of the Islamic world.",
+      "Unlike fragile papyrus, which grew brittle in damp climates, or costly parchment, cotton- and linen-based rag paper proved both flexible and remarkably economical. Papermakers soon established mills in Baghdad, Damascus, and Cairo before knowledge of water-powered stamping mills crossed into Islamic Iberia and Sicily during the eleventh and twelfth centuries. By lowering the cost of books, libraries, and commercial ledgers across Europe and the Middle East, paper laid the essential material foundation for later scientific exchanges and movable-type printing."
+    ],
+    "numberedLines": [
+      "Before affordable paper reached the Mediterranean world, scribes recorded",
+      "laws and literary works on expensive Egyptian papyrus or durable animal",
+      "parchment made from calfskin and sheepskin. In eastern China, however,",
+      "artisans had manufactured thin writing sheets from plant fibers at least",
+      "since the second century B.C.E., a craft famously standardized around 105",
+      "C.E. by court official Cai Lun using mulberry bark, hemp waste, old rags,",
+      "and worn fishing nets.",
+      "For centuries, papermaking remained concentrated in East Asia until overland",
+      "trade corridors linked Chinese workshops with Central Asian oasis cities.",
+      "According to traditional chronicles, the decisive westward leap occurred",
+      "around 751 C.E. after Abbasid forces clashed with Tang armies near the Talas",
+      "River, bringing skilled Chinese artisans to Samarkand. Regardless of how",
+      "strictly military capture accelerated the shift, Samarkand’s abundant",
+      "waterwheels and local flax and hemp fibers transformed the city into the",
+      "premier papermaking center of the Islamic world.",
+      "Unlike fragile papyrus, which grew brittle in damp climates, or costly",
+      "parchment, cotton- and linen-based rag paper proved both flexible and",
+      "remarkably economical. Papermakers soon established mills in Baghdad,",
+      "Damascus, and Cairo before knowledge of water-powered stamping mills crossed",
+      "into Islamic Iberia and Sicily during the eleventh and twelfth centuries. By",
+      "lowering the cost of books, libraries, and commercial ledgers across Europe",
+      "and the Middle East, paper laid the essential material foundation for later",
+      "scientific exchanges and movable-type printing."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p10-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "C.E. by court official Cai Lun",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "The origins of papermaking in China and its westward spread along trade routes",
+          "B": "How Egyptian merchants harvested reed stems along the Nile",
+          "C": "Military tactics used by Abbasid armies at the Talas River",
+          "D": "Why European printing presses failed during the twelfth century"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Hubungkan gagasan inti P1 (awal kertas di Tiongkok), P2 (penyebaran ke Samarkand via jalur dagang), dan P3 (keunggulan & masuknya ke dunia Islam serta Eropa).",
+          "correctReason": "(A) merangkum secara utuh asal-usul pembuatan kertas di Tiongkok hingga penyebaran teknologinya ke barat dan dampaknya.",
+          "whyWrong": {
+            "B": "(B) papirus hanya disebut sekilas sebagai bahan tulis sebelum kertas.",
+            "C": "(C) peristiwa Sungai Talas hanya menjadi satu jembatan sejarah menuju Samarkand, bukan kajian taktik perang.",
+            "D": "(D) percetakan justru dipermudah oleh kertas di akhir teks, bukan gagal di abad ke-12."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "parchment made from calfskin",
+        "prompt": "The word \"durable\" in line 2 is closest in meaning to",
+        "options": {
+          "A": "temporary",
+          "B": "weightless",
+          "C": "transparent",
+          "D": "long-lasting"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Pahami sifat perkamen kulit hewan dibanding bahan tulis mahal lain untuk dokumen hukum dan sastra.",
+          "correctReason": "(D) \"long-lasting\" (awet/tahan lama) tepat menggambarkan sifat perkamen kulit.",
+          "whyWrong": {
+            "A": "(A) \"temporary\" berlawanan dengan ketahanan perkamen.",
+            "B": "(B) \"weightless\" berarti tanpa bobot.",
+            "C": "(C) \"transparent\" berarti tembus pandang."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Materials)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "using mulberry bark, hemp waste, old rags,",
+        "prompt": "According to paragraph 1, which of the following did Cai Lun NOT use to standardize papermaking?",
+        "options": {
+          "A": "Mulberry bark",
+          "B": "Calfskin parchment",
+          "C": "Worn fishing nets",
+          "D": "Old rags"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Pindai bahan yang dipakai Cai Lun di akhir Paragraf 1 dan bedakan dari bahan Mediterania di kalimat 1.",
+          "correctReason": "(B) calfskin adalah bahan perkamen di wilayah Mediterania, bukan bahan campuran kertas Cai Lun.",
+          "whyWrong": {
+            "A": "(A) kulit kayu murbei (\"mulberry bark\") disebut langsung.",
+            "C": "(C) jaring ikan bekas (\"worn fishing nets\") disebut langsung.",
+            "D": "(D) kain perca tua (\"old rags\") disebut langsung."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "the decisive westward leap occurred",
+        "prompt": "The word \"decisive\" in line 10 is closest in meaning to",
+        "options": {
+          "A": "hesitant",
+          "B": "secretive",
+          "C": "significant",
+          "D": "unnoticed"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Tinjau peran loncatan tahun 751 M yang menjadikan Samarkand pusat kertas utama.",
+          "correctReason": "(C) \"significant\" (menentukan/penting) tepat menggantikan \"decisive\".",
+          "whyWrong": {
+            "A": "(A) \"hesitant\" berarti ragu-ragu.",
+            "B": "(B) \"secretive\" berarti tersembunyi.",
+            "D": "(D) \"unnoticed\" berarti tak disadari, padahal peristiwa tersebut dicatat sejarah."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Samarkand)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "waterwheels and local flax and hemp fibers transformed the city",
+        "prompt": "What local advantages helped turn Samarkand into a major papermaking center?",
+        "options": {
+          "A": "Deep desert mines yielding copper plates",
+          "B": "Plentiful waterwheels and local flax and hemp plants",
+          "C": "Coastal harbors connecting directly to Sicily",
+          "D": "Large forests of Egyptian papyrus reeds"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai kata \"Samarkand\" di kalimat terakhir Paragraf 2.",
+          "correctReason": "(B) memparafrasekan persis \"abundant waterwheels and local flax and hemp fibers\".",
+          "whyWrong": {
+            "A": "(A) tambang tembaga tidak disebutkan.",
+            "C": "(C) Samarkand adalah kota oasis pedalaman Asia Tengah (\"overland trade corridors\"), bukan pelabuhan.",
+            "D": "(D) papirus tumbuh di Mesir, tidak di oasis Samarkand."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference (Author Stance)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "strictly military capture accelerated the shift",
+        "prompt": "What does the author imply about the story of Chinese prisoners bringing papermaking after the Battle of Talas?",
+        "options": {
+          "A": "Abbasid officials rejected Chinese techniques in favor of sheepskin.",
+          "B": "Tang armies intentionally invaded Samarkand to teach paper crafts.",
+          "C": "Trade networks and local resources mattered even if military capture was not the sole cause.",
+          "D": "No waterwheels existed in Central Asia before 751 C.E."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Inference (Modul 8): Perhatikan klausa konsesif \"Regardless of how strictly military capture accelerated the shift...\" di Paragraf 2.",
+          "correctReason": "(C) menyimpulkan sikap hati-hati penulis: terlepas dari sejauh mana peran tawanan perang menurut kronik tradisional, jalur dagang serta fasilitas lokal Samarkand tetap menjadi faktor penentu.",
+          "whyWrong": {
+            "A": "(A) Samarkand justru menjadi pusat kertas utama dunia Islam.",
+            "B": "(B) tujuan perang tidak digambarkan sebagai ekspedisi pengajaran kerajinan.",
+            "D": "(D) kincir air justru sudah melimpah di Samarkand (\"abundant waterwheels\")."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "fragile papyrus, which grew brittle in damp climates",
+        "prompt": "The word \"brittle\" in line 16 is closest in meaning to",
+        "options": {
+          "A": "easily cracked",
+          "B": "waterproof",
+          "C": "brightly colored",
+          "D": "heavy"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Petunjuk Sinonim & Kontras (Modul 8): \"fragile papyrus, which grew brittle\" dikontraskan dengan rag paper yang \"flexible\".",
+          "correctReason": "(A) \"easily cracked\" (mudah patah/getas) berpasangan dengan sifat rapuh (\"fragile\") dan berlawanan dengan lentur (\"flexible\").",
+          "whyWrong": {
+            "B": "(B) papirus justru rusak di iklim lembap (\"damp climates\"), bukan tahan air.",
+            "C": "(C) warna tidak menjadi fokus perbandingan.",
+            "D": "(D) berat tidak menjadi lawan kata fleksibel di kalimat tersebut."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "transformed the city into the",
+        "prompt": "The phrase \"the city\" in line 14 refers to",
+        "options": {
+          "A": "Baghdad",
+          "B": "Damascus",
+          "C": "Cairo",
+          "D": "Samarkand"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Pronoun / Noun Reference (Modul 8): Lacak subjek kota yang muncul di awal kalimat yang sama.",
+          "correctReason": "(D) \"the city\" merujuk langsung pada \"Samarkand\" (\"Samarkand’s abundant waterwheels... transformed the city\").",
+          "whyWrong": {
+            "A": "(A) Baghdad baru disebut di Paragraf 3.",
+            "B": "(B) Damaskus baru disebut di Paragraf 3.",
+            "C": "(C) Kairo baru disebut di Paragraf 3."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Chronology & Route)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "into Islamic Iberia and Sicily during the eleventh and twelfth centuries",
+        "prompt": "Through which European regions did water-powered papermaking mills first enter Europe?",
+        "options": {
+          "A": "Northern Scandinavia and Britain",
+          "B": "Eastern Russia and Greece",
+          "C": "Islamic Iberia and Sicily",
+          "D": "Central France and Belgium"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Waktu & Tempat (Modul 8): Pindai \"eleventh and twelfth centuries\" di Paragraf 3.",
+          "correctReason": "(C) tertulis eksplisit bahwa teknologi pabrik kertas bertenaga air menyeberang ke Iberia Islam (Spanyol) dan Sisilia pada abad ke-11 dan ke-12.",
+          "whyWrong": {
+            "A": "(A) Skandinavia dan Britania tidak disebut.",
+            "B": "(B) Rusia dan Yunani tidak disebut.",
+            "D": "(D) Prancis dan Belgia tidak disebut."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p10-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Impact)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p10",
+        "evidenceQuote": "laid the essential material foundation for later",
+        "prompt": "According to paragraph 3, what long-term effect did cheaper rag paper have?",
+        "options": {
+          "A": "It helped enable wider scientific exchange and later movable-type printing.",
+          "B": "It ended maritime commerce across the Mediterranean.",
+          "C": "It forced scholars back onto expensive calfskin parchment.",
+          "D": "It replaced all libraries with verbal storytelling."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Scanning Kalimat Penutup (Modul 8): Baca kalimat terakhir teks.",
+          "correctReason": "(A) memparafrasekan teks: penurunan biaya buku dan catatan dagang membangun landasan material bagi pertukaran ilmiah dan percetakan bergerak.",
+          "whyWrong": {
+            "B": "(B) perdagangan justru didukung lewat catatan niaga murah.",
+            "C": "(C) justru menggantikan perkamen mahal.",
+            "D": "(D) buku dan perpustakaan justru semakin terjangkau dan berkembang."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-cur-p11",
+    "title": "Urban Heat Islands and Green Infrastructure",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Urban Climatology — Urban Heat Islands",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "During calm, cloudless summer evenings, densely built cities frequently remain three to five degrees Celsius warmer than surrounding rural farmlands—a phenomenon climatologists call the urban heat island effect. Dark asphalt roadways, concrete sidewalks, and gravel roofs absorb incoming shortwave solar radiation throughout the afternoon instead of reflecting it back into space. Because these dense surfaces store enormous quantities of heat, they continue radiating warmth long after sunset, preventing nocturnal air from cooling.",
+      "Compounding this heat retention is the scarcity of vegetation across commercial districts. In forested or agricultural landscapes, soil moisture and plant leaves absorb solar energy to drive evapotranspiration—the natural release of water vapor that cools surrounding air much like perspiration cools human skin. When builders replace permeable meadows with impervious pavement, rainwater drains rapidly into storm sewers rather than remaining in topsoil to provide evaporative cooling.",
+      "To moderate urban temperatures without soaring electricity demand for air conditioning, municipal planners increasingly deploy green infrastructure alongside high-albedo building coatings. White or reflective roof membranes raise surface albedo, bouncing a larger fraction of sunlight skyward before heat penetrates interior rooms. Simultaneously, street trees, vegetated rooftops, and porous paving stones restore shade and water retention, demonstrating that pairing reflective engineering with living ecosystems offers a durable defense against extreme heat."
+    ],
+    "numberedLines": [
+      "During calm, cloudless summer evenings, densely built cities frequently",
+      "remain three to five degrees Celsius warmer than surrounding rural",
+      "farmlands—a phenomenon climatologists call the urban heat island effect.",
+      "Dark asphalt roadways, concrete sidewalks, and gravel roofs absorb incoming",
+      "shortwave solar radiation throughout the afternoon instead of reflecting it",
+      "back into space. Because these dense surfaces store enormous quantities of",
+      "heat, they continue radiating warmth long after sunset, preventing nocturnal",
+      "air from cooling.",
+      "Compounding this heat retention is the scarcity of vegetation across",
+      "commercial districts. In forested or agricultural landscapes, soil moisture",
+      "and plant leaves absorb solar energy to drive evapotranspiration—the natural",
+      "release of water vapor that cools surrounding air much like perspiration",
+      "cools human skin. When builders replace permeable meadows with impervious",
+      "pavement, rainwater drains rapidly into storm sewers rather than remaining",
+      "in topsoil to provide evaporative cooling.",
+      "To moderate urban temperatures without soaring electricity demand for air",
+      "conditioning, municipal planners increasingly deploy green infrastructure",
+      "alongside high-albedo building coatings. White or reflective roof membranes",
+      "raise surface albedo, bouncing a larger fraction of sunlight skyward before",
+      "heat penetrates interior rooms. Simultaneously, street trees, vegetated",
+      "rooftops, and porous paving stones restore shade and water retention,",
+      "demonstrating that pairing reflective engineering with living ecosystems",
+      "offers a durable defense against extreme heat."
+    ],
+    "questions": [
+      {
+        "id": "read-cur-p11-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "climatologists call the urban heat island effect",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "Why rural farmlands receive heavier winter snowfall than coastal cities",
+          "B": "Differences between tropical rainforests and asphalt highways",
+          "C": "How underground storm sewers generate hydroelectric power",
+          "D": "The causes of urban heat islands and combined engineering-ecological solutions"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Rangkum benang merah P1 (penyebab material perkotaan menahan panas), P2 (hilangnya evapotranspirasi vegetasi), dan P3 (solusi infrastruktur hijau & lapisan reflektif).",
+          "correctReason": "(D) merangkum penjelasan tentang penyebab efek pulau panas perkotaan dan strategi penanggulangannya melalui infrastruktur hijau serta permukaan beralbedo tinggi.",
+          "whyWrong": {
+            "A": "(A) teks membahas suhu hangat malam hari saat musim panas, bukan salju musim dingin.",
+            "B": "(B) hutan hujan tropis tidak dibahas dalam teks.",
+            "C": "(C) saluran pembuangan hujan hanya disebut sebagai jalur cepat hilangnya air permukaan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Mechanism)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "they continue radiating warmth long after sunset",
+        "prompt": "Why do cities stay noticeably warmer than rural areas after sunset?",
+        "options": {
+          "A": "Cloudless rural skies trap cold underground wind.",
+          "B": "Concrete and asphalt slowly release solar heat stored during the day.",
+          "C": "Street trees release warm water vapor after midnight.",
+          "D": "Storm sewers pump heated rainwater upward onto roads."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai kata kunci \"after sunset\" di kalimat terakhir Paragraf 1.",
+          "correctReason": "(B) tepat menyatakan permukaan padat kota menyimpan panas matahari siang hari dan terus memancarkannya setelah matahari terbenam.",
+          "whyWrong": {
+            "A": "(A) langit cerah terjadi di atas kota tanpa memerangkap angin dingin pedesaan.",
+            "C": "(C) pepohonan justru membantu mendinginkan lewat naungan dan evapotranspirasi.",
+            "D": "(D) air hujan mengalir pergi ke selokan, bukan dipompa memanas ke jalan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "Compounding this heat retention is the scarcity of vegetation",
+        "prompt": "The word \"Compounding\" in line 9 is closest in meaning to",
+        "options": {
+          "A": "replacing",
+          "B": "halting",
+          "C": "concealing",
+          "D": "worsening"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Kalimat pembuka Paragraf 2 menambahkan faktor kedua (\"scarcity of vegetation\") yang memperburuk retensi panas di Paragraf 1.",
+          "correctReason": "(D) \"worsening\" (memperparah/memperburuk) tepat menggantikan \"Compounding\".",
+          "whyWrong": {
+            "A": "(A) \"replacing\" berarti menggantikan.",
+            "B": "(B) \"halting\" berarti menghentikan, kebalikan dari makna teks.",
+            "C": "(C) \"concealing\" berarti menyembunyikan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Analogy)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "cools surrounding air much like perspiration",
+        "prompt": "Why does the author compare evapotranspiration to human perspiration in paragraph 2?",
+        "options": {
+          "A": "To show that trees require constant medical hydration",
+          "B": "To illustrate how evaporating moisture removes heat from the air",
+          "C": "To argue that asphalt roads absorb sweat quickly",
+          "D": "To prove that commercial buildings overheat human skin directly"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Author Purpose / Analogy (Modul 8): Perhatikan frasa pembanding \"much like perspiration cools human skin\" di Paragraf 2.",
+          "correctReason": "(B) analogi keringat membantu pembaca memahami cara pelepasan uap air dari tumbuhan menurunkan suhu udara di sekitarnya.",
+          "whyWrong": {
+            "A": "(A) tidak membahas hidrasi medis pohon.",
+            "C": "(C) jalan aspal dibahas dalam konteks drainase cepat, bukan menyerap keringat.",
+            "D": "(D) analogi hanya menjelaskan mekanisme pendinginan evaporatif."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "replace permeable meadows with impervious",
+        "prompt": "The word \"impervious\" in line 13 is closest in meaning to",
+        "options": {
+          "A": "non-porous",
+          "B": "underground",
+          "C": "fertile",
+          "D": "seasonal"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Petunjuk Pertentangan & Akibat (Modul 8): Kontras \"permeable meadows\" dan fakta lanjutan bahwa air hujan langsung mengalir ke selokan (\"drains rapidly... rather than remaining in topsoil\").",
+          "correctReason": "(A) \"non-porous\" (tidak tembus air/kedap pori) tepat berlawanan dengan \"permeable\" dan menjelaskan mengapa air tidak meresap ke tanah.",
+          "whyWrong": {
+            "B": "(B) perkerasan ada di permukaan, bukan di bawah tanah.",
+            "C": "(C) \"fertile\" (subur) justru berlaku bagi padang rumput bervegetasi.",
+            "D": "(D) \"seasonal\" berarti musiman."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "instead of reflecting it",
+        "prompt": "The word \"it\" in line 5 refers to",
+        "options": {
+          "A": "nocturnal air",
+          "B": "dark asphalt roadways",
+          "C": "incoming shortwave solar radiation",
+          "D": "the surrounding farmland"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Cari kata benda tunggal tak terhitung yang diserap alih-alih dipantulkan pada kalimat ke-2 Paragraf 1.",
+          "correctReason": "(C) \"incoming shortwave solar radiation\" adalah objek tunggal yang diserap aspal/beton daripada dipantulkan kembali ke angkasa.",
+          "whyWrong": {
+            "A": "(A) udara malam baru muncul di kalimat berikutnya.",
+            "B": "(B) \"roadways\" berbentuk jamak sehingga tidak cocok digantikan \"it\".",
+            "D": "(D) lahan pedesaan muncul di kalimat sebelumnya."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "soaring electricity demand for air",
+        "prompt": "The word \"soaring\" in line 16 is closest in meaning to",
+        "options": {
+          "A": "rapidly rising",
+          "B": "declining",
+          "C": "balanced",
+          "D": "unmeasured"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Baca awal Paragraf 3 tentang usaha menahan suhu kota tanpa membuat kebutuhan listrik AC melonjak.",
+          "correctReason": "(A) \"rapidly rising\" (melonjak naik dengan cepat) bersinonim tepat dengan \"soaring\".",
+          "whyWrong": {
+            "B": "(B) \"declining\" berarti menurun, kebalikan maknanya.",
+            "C": "(C) \"balanced\" berarti seimbang.",
+            "D": "(D) \"unmeasured\" berarti tidak terukur."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Albedo)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "raise surface albedo, bouncing a larger fraction of sunlight skyward",
+        "prompt": "What does increasing \"surface albedo\" with white roof membranes achieve?",
+        "options": {
+          "A": "It stores extra heat for winter evening release.",
+          "B": "It absorbs shortwave radiation inside dark gravel.",
+          "C": "It directs rainwater directly into interior ceiling pipes.",
+          "D": "It reflects a greater proportion of incoming sunlight back upward."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Definition Clue (Modul 8): Baca frasa penjelas tepat setelah koma (\"bouncing a larger fraction of sunlight skyward\") di Paragraf 3.",
+          "correctReason": "(D) memparafrasekan bahwa peningkatan albedo memantulkan porsi sinar matahari lebih besar kembali ke langit sebelum panas menembus ruangan.",
+          "whyWrong": {
+            "A": "(A) penyimpanan panas malam hari adalah ciri permukaan gelap atau dinding termal, bukan atap putih reflektif.",
+            "B": "(B) kerikil gelap di Paragraf 1 menyerap radiasi, kebalikan dari atap reflektif.",
+            "C": "(C) membran putih bekerja lewat pantulan cahaya, bukan pipa atap air hujan."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (NOT/EXCEPT)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "rooftops, and porous paving stones",
+        "prompt": "Which of the following is NOT listed in paragraph 3 as part of urban cooling strategies?",
+        "options": {
+          "A": "Street trees",
+          "B": "Underground ice-storage tunnels",
+          "C": "Reflective roof membranes",
+          "D": "Porous paving stones"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Periksa setiap istilah solusi yang tercantum di Paragraf 3.",
+          "correctReason": "(B) terowongan penyimpanan es bawah tanah tidak pernah disebutkan dalam bacaan.",
+          "whyWrong": {
+            "A": "(A) \"street trees\" disebutkan eksplisit.",
+            "C": "(C) \"reflective roof membranes\" disebutkan eksplisit.",
+            "D": "(D) \"porous paving stones\" disebutkan eksplisit."
+          }
+        }
+      },
+      {
+        "id": "read-cur-p11-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference (Conclusion)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-cur-p11",
+        "evidenceQuote": "pairing reflective engineering with living ecosystems",
+        "prompt": "What conclusion does the author emphasize at the end of the passage?",
+        "options": {
+          "A": "Replacing all street trees with painted asphalt is the cheapest fix.",
+          "B": "Cities will never cool down unless surrounding rural farms are paved.",
+          "C": "Combining reflective materials with urban greenery provides the most effective cooling strategy.",
+          "D": "Vegetated rooftops eliminate the need for any municipal planning."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Inference & Penutup (Modul 8): Baca kalimat terakhir teks (\"pairing reflective engineering with living ecosystems...\").",
+          "correctReason": "(C) tepat menyimpulkan pesan akhir bahwa memadukan rekayasa permukaan reflektif dengan ekosistem hidup menghasilkan pertahanan kuat terhadap panas ekstrem.",
+          "whyWrong": {
+            "A": "(A) penulis justru menganjurkan menanam pohon jalanan, bukan menebangnya.",
+            "B": "(B) membeton lahan pedesaan justru memperluas pulau panas.",
+            "D": "(D) solusi tersebut memang dikoordinasikan oleh perencana kota (\"municipal planners\")."
+          }
+        }
+      }
+    ]
   }
 ]
