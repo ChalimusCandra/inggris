@@ -24,6 +24,7 @@ import {
   type PlaybackStatus,
   type TtsEnvironmentSnapshot,
 } from '@/lib/tts/web-speech';
+import { ServerAudioController } from '@/lib/tts/server-audio';
 
 interface ListeningPlayerProps {
   bundle: ClientListeningBundle;
@@ -73,15 +74,34 @@ export function ListeningPlayer({
   onAudioStarted,
   onSelectQuestionNumber,
 }: ListeningPlayerProps) {
-  const controllerRef = useRef<ListeningSpeechController | null>(null);
+  const browserControllerRef = useRef<ListeningSpeechController | null>(null);
+  const serverControllerRef = useRef<ServerAudioController | null>(null);
+  const singleTurnRef = useRef(false);
+  const activeEngineRef = useRef<'browser' | 'server'>('browser');
+  const speedRef = useRef<ListeningSpeed>(1.0);
 
   const [ttsEnv, setTtsEnv] = useState<TtsEnvironmentSnapshot>(() => getEmptyTtsSnapshot());
   const [speed, setSpeed] = useState<ListeningSpeed>(1.0);
   const [status, setStatus] = useState<PlaybackStatus>('idle');
   const [currentTurnIndex, setCurrentTurnIndex] = useState(0);
   const [ttsError, setTtsError] = useState<string | null>(null);
+  const [activeVoiceLabel, setActiveVoiceLabel] = useState<string | null>(null);
+  const [preferredEngine, setPreferredEngine] = useState<'auto' | 'browser' | 'server'>('auto');
+  const [browserFailedCompletely, setBrowserFailedCompletely] = useState(false);
+  const [serverUnavailable, setServerUnavailable] = useState(false);
   const [reviewOpenIds, setReviewOpenIds] = useState<Record<string, boolean>>({});
   const reviewModeOpen = Boolean(reviewOpenIds[activeQuestionId]);
+
+  const noBrowserVoices =
+    ttsEnv.voicesLoaded && (!ttsEnv.supported || ttsEnv.englishVoices.length === 0);
+  const usingServerEngine =
+    preferredEngine === 'server' ||
+    (preferredEngine === 'auto' && (browserFailedCompletely || noBrowserVoices));
+  const audioCompletelyUnavailable = noBrowserVoices && serverUnavailable;
+
+  useEffect(() => {
+    activeEngineRef.current = usingServerEngine ? 'server' : 'browser';
+  }, [usingServerEngine]);
 
   const setReviewModeOpen = (open: boolean) => {
     setReviewOpenIds((prev) => ({
@@ -90,32 +110,70 @@ export function ListeningPlayer({
     }));
   };
 
-  // Initialize TTS controller and subscribe to async English voices
+  // Initialize Browser TTS + Server Audio Fallback controllers per listening bundle
   useEffect(() => {
-    const controller = new ListeningSpeechController((event) => {
+    const serverController = new ServerAudioController((event) => {
+      if (activeEngineRef.current !== 'server') return;
       setStatus(event.status);
       setCurrentTurnIndex(event.turnIndex);
+      if (event.activeVoiceLabel) {
+        setActiveVoiceLabel(event.activeVoiceLabel);
+      }
+      if (event.status === 'error') {
+        setServerUnavailable(true);
+        setTtsError(event.errorMessage ?? 'Gagal memutar audio TTS.');
+      } else {
+        setServerUnavailable(false);
+        setTtsError(event.errorMessage ?? null);
+      }
+    });
+    serverController.setSpeed(speedRef.current);
+    serverController.setTurns(bundle.turns);
+    serverControllerRef.current = serverController;
+
+    const browserController = new ListeningSpeechController((event) => {
+      if (activeEngineRef.current !== 'browser') return;
+
+      if (event.status === 'error' && event.allBrowserVoicesFailed) {
+        // Auto-escalate seamlessly to Windows local Server WAV Audio without breaking playback
+        activeEngineRef.current = 'server';
+        setBrowserFailedCompletely(true);
+        setPreferredEngine('server');
+        setTtsError(null);
+        setStatus('playing');
+        setCurrentTurnIndex(event.turnIndex);
+        serverController.playFrom(event.turnIndex, singleTurnRef.current);
+        return;
+      }
+
+      setStatus(event.status);
+      setCurrentTurnIndex(event.turnIndex);
+      if (event.activeVoiceLabel) {
+        setActiveVoiceLabel(event.activeVoiceLabel);
+      }
       setTtsError(event.errorMessage ?? null);
     });
-    controller.setTurns(bundle.turns);
-    controllerRef.current = controller;
+    browserController.setSpeed(speedRef.current);
+    browserController.setTurns(bundle.turns);
+    browserControllerRef.current = browserController;
 
     const unsubscribe = subscribeEnglishVoices((snapshot) => {
       setTtsEnv(snapshot);
-      controller.setRoleProfiles(snapshot.roleProfiles);
+      browserController.setAvailableVoices(snapshot.englishVoices);
+      browserController.setRoleProfiles(snapshot.roleProfiles);
     });
 
     return () => {
       unsubscribe();
-      controller.dispose();
-      controllerRef.current = null;
+      browserController.dispose();
+      serverController.dispose();
+      browserControllerRef.current = null;
+      serverControllerRef.current = null;
     };
   }, [bundle]);
 
   const partMeta = PART_INFO[bundle.part];
   const transcriptUnlocked = isCurrentQuestionAnswered || isSessionCompleted || reviewModeOpen;
-  const noAudioVoiceAvailable =
-    ttsEnv.voicesLoaded && (!ttsEnv.supported || ttsEnv.englishVoices.length === 0);
 
   const activeTurn = bundle.turns[currentTurnIndex];
   const progressPct =
@@ -125,8 +183,13 @@ export function ListeningPlayer({
         ? Math.round(((currentTurnIndex + 1) / bundle.turns.length) * 100)
         : 0;
 
+  const getActiveController = () =>
+    activeEngineRef.current === 'server'
+      ? serverControllerRef.current
+      : browserControllerRef.current;
+
   const handlePrimaryPlay = () => {
-    const controller = controllerRef.current;
+    const controller = getActiveController();
     if (!controller) return;
     setTtsError(null);
 
@@ -139,32 +202,54 @@ export function ListeningPlayer({
       return;
     }
 
+    singleTurnRef.current = false;
     onAudioStarted(bundle.audioGroupId);
     controller.playFrom(0, false);
   };
 
   const handleReplayFull = () => {
-    const controller = controllerRef.current;
+    const controller = getActiveController();
     if (!controller) return;
     setTtsError(null);
+    singleTurnRef.current = false;
     onAudioStarted(bundle.audioGroupId);
     controller.playFrom(0, false);
   };
 
   const handleStop = () => {
-    controllerRef.current?.stop(true);
+    browserControllerRef.current?.stop(true);
+    serverControllerRef.current?.stop(true);
+    setStatus('idle');
+    setCurrentTurnIndex(0);
   };
 
   const handleSpeedChange = (nextSpeed: ListeningSpeed) => {
+    speedRef.current = nextSpeed;
     setSpeed(nextSpeed);
-    controllerRef.current?.setSpeed(nextSpeed);
+    browserControllerRef.current?.setSpeed(nextSpeed);
+    serverControllerRef.current?.setSpeed(nextSpeed);
   };
 
   const handlePlaySingleTurn = (turnIdx: number) => {
-    const controller = controllerRef.current;
+    const controller = getActiveController();
     if (!controller) return;
     setTtsError(null);
+    singleTurnRef.current = true;
     controller.playFrom(turnIdx, true);
+  };
+
+  const handleSwitchAudioEngine = (target: 'browser' | 'server') => {
+    browserControllerRef.current?.stop(true);
+    serverControllerRef.current?.stop(true);
+    activeEngineRef.current = target;
+    setPreferredEngine(target);
+    if (target === 'browser') {
+      setBrowserFailedCompletely(false);
+    }
+    setTtsError(null);
+    setActiveVoiceLabel(null);
+    setStatus('idle');
+    setCurrentTurnIndex(0);
   };
 
   const speakerStatusLabel = (() => {
@@ -177,8 +262,8 @@ export function ListeningPlayer({
     if (status === 'ended') {
       return 'Audio selesai diputar. Pilih jawaban atau klik Putar Ulang Audio.';
     }
-    if (noAudioVoiceAvailable) {
-      return 'Suara Web Speech Inggris tidak tersedia di browser/OS ini.';
+    if (audioCompletelyUnavailable) {
+      return 'Suara audio TTS tidak tersedia pada lingkungan ini.';
     }
     return `Audio siap diputar (${bundle.turns.length} segmen percakapan/kuliah).`;
   })();
@@ -231,13 +316,13 @@ export function ListeningPlayer({
       <div className="space-y-4 p-5">
         {/* Speaker indicator & turn progress (NO dialog text leaked) */}
         <div className="rounded-xl border border-slate-200 bg-slate-50/90 p-3.5">
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               {status === 'playing' ? (
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-white animate-pulse">
                   <Volume2 className="h-4 w-4" />
                 </span>
-              ) : noAudioVoiceAvailable ? (
+              ) : audioCompletelyUnavailable ? (
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-amber-100 text-amber-700">
                   <VolumeX className="h-4 w-4" />
                 </span>
@@ -248,14 +333,40 @@ export function ListeningPlayer({
               )}
               <div>
                 <p className="text-xs font-bold text-slate-900 sm:text-sm">{speakerStatusLabel}</p>
-                {ttsEnv.supported && ttsEnv.englishVoices.length > 0 && (
-                  <p className="text-[11px] text-slate-500">
-                    TTS Browser Aktif ({ttsEnv.englishVoices.length} voice Inggris tersedia
-                    {ttsEnv.roleProfiles.female_1.usesPitchFallback ? ' • Variasi pitch aktif' : ''})
+                {usingServerEngine ? (
+                  <p className="text-[11px] text-emerald-700 font-medium">
+                    Audio Server Aktif (Windows Speech Fallback
+                    {activeVoiceLabel ? ` • ${activeVoiceLabel}` : ''})
                   </p>
+                ) : (
+                  ttsEnv.supported &&
+                  ttsEnv.englishVoices.length > 0 && (
+                    <p className="text-[11px] text-slate-500">
+                      TTS Browser Aktif ({ttsEnv.englishVoices.length} voice Inggris tersedia
+                      {activeVoiceLabel
+                        ? ` • ${activeVoiceLabel}`
+                        : ttsEnv.roleProfiles.female_1.usesPitchFallback
+                          ? ' • Variasi pitch aktif'
+                          : ''}
+                      )
+                    </p>
+                  )
                 )}
               </div>
             </div>
+
+            {!audioCompletelyUnavailable && (
+              <button
+                type="button"
+                onClick={() =>
+                  handleSwitchAudioEngine(usingServerEngine ? 'browser' : 'server')
+                }
+                disabled={usingServerEngine && noBrowserVoices}
+                className="shrink-0 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {usingServerEngine ? 'Coba TTS Browser' : 'Pakai Audio Server'}
+              </button>
+            )}
           </div>
 
           <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200">
@@ -296,7 +407,7 @@ export function ListeningPlayer({
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              disabled={noAudioVoiceAvailable}
+              disabled={audioCompletelyUnavailable}
               onClick={handlePrimaryPlay}
               className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-2.5 text-xs font-bold text-white shadow-sm transition-colors hover:bg-blue-800 disabled:cursor-not-allowed disabled:bg-slate-300 sm:text-sm"
             >
@@ -354,14 +465,14 @@ export function ListeningPlayer({
                     : 'border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100'
                 }`}
               >
-                {opt.toFixed(opt === 1 ? 1 : 2).replace(/0$/, '')}x
+                {opt === 1 ? '1.0' : opt}x
               </button>
             ))}
           </div>
         </div>
 
         {/* TTS Unavailable or Error Fallback Notice */}
-        {(noAudioVoiceAvailable || ttsError) && (
+        {(audioCompletelyUnavailable || ttsError) && (
           <div className="rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-xs text-amber-950">
             <div className="flex items-start gap-2">
               <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
@@ -459,7 +570,7 @@ export function ListeningPlayer({
                           {turn.speaker}
                         </span>
 
-                        {!noAudioVoiceAvailable && (
+                        {!audioCompletelyUnavailable && (
                           <button
                             type="button"
                             onClick={() => handlePlaySingleTurn(idx)}
@@ -503,7 +614,7 @@ export function ListeningPlayer({
         <div className="flex shrink-0 items-center gap-1.5">
           <button
             type="button"
-            disabled={noAudioVoiceAvailable}
+            disabled={audioCompletelyUnavailable}
             onClick={handlePrimaryPlay}
             className="inline-flex items-center gap-1.5 rounded-xl bg-blue-700 px-3 py-2 text-xs font-bold text-white hover:bg-blue-800 disabled:bg-slate-300"
           >
@@ -526,7 +637,7 @@ export function ListeningPlayer({
           </button>
           <button
             type="button"
-            disabled={noAudioVoiceAvailable}
+            disabled={audioCompletelyUnavailable}
             onClick={handleReplayFull}
             aria-label="Putar ulang audio dari awal"
             className="rounded-xl border border-slate-200 bg-slate-50 p-2 text-slate-700 hover:bg-slate-100 disabled:opacity-40"
