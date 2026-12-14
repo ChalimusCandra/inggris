@@ -1158,5 +1158,1125 @@
       },
       "correction": "From 1866 to 1883, the bison population in North America was reduced from an estimated 13 million to a few hundred."
     }
+  },
+  {
+    "id": "sim-str-q41",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adverb + Adjective + Noun Order",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Marine biologists have developed ______ techniques for tracking migratory whales across polar waters.",
+    "options": {
+      "A": "high precision acoustic",
+      "B": "highly accurate acoustic",
+      "C": "accurate highly acoustic",
+      "D": "acoustic accurate highly"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 1 (Urutan Frasa Benda): Sebelum kata benda jamak \"techniques\", susunan modifier yang sah adalah Adverb (-ly) + Adjective + Noun (\"highly accurate acoustic techniques\").",
+      "correctReason": "(B) \"highly accurate acoustic\" menggunakan adverb \"highly\" untuk menerangkan adjective \"accurate\" sebelum kata benda inti \"techniques\".",
+      "whyWrong": {
+        "A": "(A) \"high precision acoustic\" menumpuk noun \"precision\" tanpa kata penghubung atau bentuk adverb-adjective yang baku.",
+        "C": "(C) meletakkan adverb \"highly\" di belakang adjective \"accurate\" melanggar urutan modifier frasa benda.",
+        "D": "(D) menaruh adverb \"highly\" paling belakang sebelum kata benda tidak gramatikal."
+      },
+      "correction": "Marine biologists have developed highly accurate acoustic techniques for tracking migratory whales across polar waters."
+    }
+  },
+  {
+    "id": "sim-str-q42",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Linking Verb + Adjective",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Even after centuries of exposure to salt spray, the ancient bronze fittings on the harbor gate remain ______.",
+    "options": {
+      "A": "intactly",
+      "B": "intactness",
+      "C": "remarkably intactly",
+      "D": "remarkably intact"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 1 (Linking Verb): Kata kerja penghubung \"remain\" wajib diikuti Adjective (boleh didahului Adverb penguat), bukan Noun atau Adverb penutup.",
+      "correctReason": "(D) \"remarkably intact\" terdiri dari adverb \"remarkably\" + adjective \"intact\" sebagai pelengkap subjek setelah linking verb \"remain\".",
+      "whyWrong": {
+        "A": "(A) \"intactly\" adalah adverb, sedangkan \"remain\" menuntut adjective.",
+        "B": "(B) \"intactness\" adalah kata benda (noun), bukan kata sifat predikatif.",
+        "C": "(C) kombinasi dua adverb tanpa adjective melanggar aturan linking verb."
+      },
+      "correction": "Even after centuries of exposure to salt spray, the ancient bronze fittings on the harbor gate remain remarkably intact."
+    }
+  },
+  {
+    "id": "sim-str-q43",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Past Participle vs Main Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "First ______ in northern Mesopotamia around 3200 B.C.E., cuneiform writing enabled merchants to preserve permanent trade ledgers.",
+    "options": {
+      "A": "devised",
+      "B": "devising",
+      "C": "was devised",
+      "D": "to devise"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 2 & 3 (Passive Participle Phrase): Subjek utama \"cuneiform writing\" sudah memiliki Main Verb \"enabled\". Frasa pembuka bermakna pasif memakai Past Participle V3 tanpa to be.",
+      "correctReason": "(A) \"devised\" adalah bentuk Past Participle (V3) bermakna pasif yang menjelaskan subjek \"cuneiform writing\".",
+      "whyWrong": {
+        "B": "(B) \"devising\" bermakna aktif (\"menciptakan\"), tidak logis bagi sistem tulisan.",
+        "C": "(C) \"was devised\" menyisipkan Main Verb kedua tanpa connector terhadap \"enabled\".",
+        "D": "(D) \"to devise\" menyatakan tujuan aktif, tidak cocok dengan keterangan waktu lampau \"First...\"."
+      },
+      "correction": "First devised in northern Mesopotamia around 3200 B.C.E., cuneiform writing enabled merchants to preserve permanent trade ledgers."
+    }
+  },
+  {
+    "id": "sim-str-q44",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Time Signal & Passive Tense",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Since solar observatories began continuous satellite monitoring in 1978, minor fluctuations in solar output ______ accurately.",
+    "options": {
+      "A": "have recorded",
+      "B": "are recording",
+      "C": "have been recorded",
+      "D": "were recorded"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 2 (Present Perfect Passive + Time Signal \"Since\"): Penanda waktu \"Since... in 1978\" menuntut Present Perfect, dan subjek benda \"fluctuations\" memerlukan bentuk pasif (\"have been recorded\").",
+      "correctReason": "(C) \"have been recorded\" tepat memadukan Present Perfect dengan subjek jamak pasif sesuai sinyal waktu \"since 1978\".",
+      "whyWrong": {
+        "A": "(A) \"have recorded\" berbentuk aktif, padahal fluktuasi direkam oleh observatorium.",
+        "B": "(B) \"are recording\" memakai Present Continuous aktif tanpa memperhatikan rentang \"since 1978\".",
+        "D": "(D) \"were recorded\" berbentuk Past Simple saja, tidak selaras dengan klausa \"Since... in 1978\"."
+      },
+      "correction": "Since solar observatories began continuous satellite monitoring in 1978, minor fluctuations in solar output have been recorded accurately."
+    }
+  },
+  {
+    "id": "sim-str-q45",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Preposition + Relative Pronoun",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The volcanic island of Surtsey provides scientists with an untouched natural laboratory ______ ecological succession can be studied from scratch.",
+    "options": {
+      "A": "which",
+      "B": "there",
+      "C": "what",
+      "D": "in which"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 3 (Relative Clause dengan Preposisi): Klausa kedua (\"ecological succession can be studied...\") sudah lengkap (S + V pasif), sehingga merujuk kembali ke \"laboratory\" sebagai tempat membutuhkan \"in which\".",
+      "correctReason": "(D) \"in which\" menghubungkan klausa keterangan tempat (\"di dalam laboratorium itu\") secara formal dan utuh.",
+      "whyWrong": {
+        "A": "(A) \"which\" berdiri sendiri sebagai subjek/objek, padahal klausa berikutnya sudah utuh dan butuh preposisi tempat.",
+        "B": "(B) \"there\" adalah adverb tempat, bukan connector penghubung dua klausa.",
+        "C": "(C) \"what\" tidak boleh dipakai setelah kata benda \"laboratory\"."
+      },
+      "correction": "The volcanic island of Surtsey provides scientists with an untouched natural laboratory in which ecological succession can be studied from scratch."
+    }
+  },
+  {
+    "id": "sim-str-q46",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Negative Inversion + Verb",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Not until meteorologists launched weather balloons into the stratosphere ______ the jet stream’s true velocity.",
+    "options": {
+      "A": "did they confirm",
+      "B": "they did confirm",
+      "C": "confirmed they",
+      "D": "they confirmed"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 3 & 4 (Negative Inversion): Bila kalimat diawali ungkapan negatif \"Not until + klausa\", klausa utama setelahnya WAJIB diinversi: Auxiliary (did) + Subject + Verb 1.",
+      "correctReason": "(A) \"did they confirm\" menerapkan urutan inversi wajib setelah pembuka negatif \"Not until...\".",
+      "whyWrong": {
+        "B": "(B) \"they did confirm\" menaruh subjek di depan auxiliary sehingga belum terinversi.",
+        "C": "(C) dalam Past Simple bahasa Inggris modern, inversi memakai \"did + S + V1\", bukan langsung membalik kata kerja utama.",
+        "D": "(D) \"they confirmed\" tidak melakukan inversi setelah \"Not until\"."
+      },
+      "correction": "Not until meteorologists launched weather balloons into the stratosphere did they confirm the jet stream’s true velocity."
+    }
+  },
+  {
+    "id": "sim-str-q47",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (Prepositional Distractor)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "A detailed inventory of architectural blueprints and civic permits stored in three vaults ______ scheduled for digitization.",
+    "options": {
+      "A": "are",
+      "B": "were",
+      "C": "is",
+      "D": "have been"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 4 (Jebakan Prepositional Phrase): Kata benda setelah preposisi \"of... in...\" bukanlah inti subjek. Inti subjek tunggal adalah \"A detailed inventory\", sehingga membutuhkan Verb tunggal.",
+      "correctReason": "(C) \"is\" merupakan to be tunggal yang selaras dengan subjek utama tunggal \"A detailed inventory\".",
+      "whyWrong": {
+        "A": "(A) \"are\" keliru karena terkecoh kata jamak \"blueprints\", \"permits\", dan \"vaults\".",
+        "B": "(B) \"were\" berbentuk jamak lampau.",
+        "D": "(D) \"have been\" berbentuk jamak."
+      },
+      "correction": "A detailed inventory of architectural blueprints and civic permits stored in three vaults is scheduled for digitization."
+    }
+  },
+  {
+    "id": "sim-str-q48",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (The Number vs A Number)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "According to maritime records, the number of wooden cargo schooners operating along the New England coast ______ sharply since 1910.",
+    "options": {
+      "A": "have declined",
+      "B": "has declined",
+      "C": "were declining",
+      "D": "are declining"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 (Ekspresi Kuantitas): \"The number of + plural noun\" selalu bermakna SATU angka jumlah (tunggal), dan penanda waktu \"since 1910\" berpasangan tepat dengan Present Perfect tunggal.",
+      "correctReason": "(B) \"has declined\" memadukan kata kerja bantu tunggal \"has\" untuk \"the number of\" dengan aspek perfect untuk \"since 1910\".",
+      "whyWrong": {
+        "A": "(A) \"have declined\" menggunakan auxiliary jamak \"have\", padahal \"the number of\" bersifat tunggal.",
+        "C": "(C) \"were declining\" berbentuk jamak dan past continuous.",
+        "D": "(D) \"are declining\" berbentuk jamak dan tidak sesuai untuk frasa \"since 1910\"."
+      },
+      "correction": "According to maritime records, the number of wooden cargo schooners operating along the New England coast has declined sharply since 1910."
+    }
+  },
+  {
+    "id": "sim-str-q49",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (Paired Conjunction Proximity)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Neither the harsh desert winds nor the sudden drop in nighttime temperature ______ the germination of Joshua tree seeds.",
+    "options": {
+      "A": "are prevented",
+      "B": "prevent",
+      "C": "prevents",
+      "D": "preventing"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 4 (Paired Conjunctions: Neither... nor...): Kata kerja mengikuti subjek yang terdekat dengannya. Subjek setelah \"nor\" (\"the sudden drop\") berbentuk tunggal.",
+      "correctReason": "(C) \"prevents\" adalah kata kerja tunggal (-s) sesuai subjek terdekat tunggal \"the sudden drop\".",
+      "whyWrong": {
+        "A": "(A) \"are prevented\" bermakna pasif dan berbentuk jamak.",
+        "B": "(B) \"prevent\" berbentuk jamak yang terkecoh oleh subjek pertama (\"winds\").",
+        "D": "(D) \"preventing\" adalah V-ing tanpa to be sehingga kalimat kehilangan Main Verb."
+      },
+      "correction": "Neither the harsh desert winds nor the sudden drop in nighttime temperature prevents the germination of Joshua tree seeds."
+    }
+  },
+  {
+    "id": "sim-str-q50",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Pronoun Before Gerund",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The orchestra’s success this season depended heavily on ______ the complex symphony weeks ahead of the opening gala.",
+    "options": {
+      "A": "them rehearsing",
+      "B": "their rehearsing",
+      "C": "they rehearsed",
+      "D": "theirs rehearsing"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 5 (Possessive Before Gerund): Dalam standar tata bahasa TOEFL formal, kata ganti di depan gerund (\"rehearsing...\") setelah preposisi \"on\" wajib berupa Possessive Adjective (\"their\").",
+      "correctReason": "(B) \"their rehearsing\" menempatkan possessive adjective \"their\" sebelum gerund \"rehearsing\" sebagai objek preposisi \"on\".",
+      "whyWrong": {
+        "A": "(A) \"them\" adalah Object Pronoun, tidak baku sebagai penjelas gerund pada standar TOEFL.",
+        "C": "(C) \"they rehearsed\" adalah klausa penuh yang tidak boleh langsung diletakkan setelah preposisi \"on\".",
+        "D": "(D) \"theirs\" adalah Possessive Pronoun mandiri yang tidak dapat langsung mendahului kata benda/gerund."
+      },
+      "correction": "The orchestra’s success this season depended heavily on their rehearsing the complex symphony weeks ahead of the opening gala."
+    }
+  },
+  {
+    "id": "sim-str-q51",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Demonstrative Pronoun Reference Comparison",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The electrical conductivity of pure silver at room temperature exceeds ______ of copper and gold.",
+    "options": {
+      "A": "it",
+      "B": "those",
+      "C": "them",
+      "D": "that"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 5 & 6 (Logical Comparison Pronoun): Untuk membandingkan kata benda tunggal (\"The electrical conductivity...\"), kata ganti penunjuk sebelum \"of\" wajib memakai bentuk tunggal \"that\".",
+      "correctReason": "(D) \"that\" menggantikan kata benda tunggal tak terhitung \"The electrical conductivity\" secara logis.",
+      "whyWrong": {
+        "A": "(A) \"it\" tidak dipakai dengan pembatas \"... of copper\" dalam struktur perbandingan TOEFL.",
+        "B": "(B) \"those\" hanya dipakai untuk kata benda jamak.",
+        "C": "(C) \"them\" adalah object pronoun jamak yang tidak cocok secara jumlah maupun struktur perbandingan."
+      },
+      "correction": "The electrical conductivity of pure silver at room temperature exceeds that of copper and gold."
+    }
+  },
+  {
+    "id": "sim-str-q52",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Articles (Phonetic Consonant /h/)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The university library recently acquired ______ historic collection of maps illustrating seventeenth-century maritime trade.",
+    "options": {
+      "A": "a",
+      "B": "an",
+      "C": "those",
+      "D": "these"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 5 (Articles a vs. an): Kata \"historic\" diawali bunyi konsonan /h/ yang diucapkan jelas, sehingga kata benda tunggal \"historic collection\" memakai artikel \"a\".",
+      "correctReason": "(A) \"a\" tepat dipakai sebelum \"historic collection\" karena pelafalannya dimulai bunyi konsonan /h/.",
+      "whyWrong": {
+        "B": "(B) \"an\" hanya digunakan sebelum bunyi vokal seperti \"an hour\" atau \"an honest plan\".",
+        "C": "(C) \"those\" adalah determiner jamak, bukan untuk \"collection\" tunggal.",
+        "D": "(D) \"these\" adalah determiner jamak."
+      },
+      "correction": "The university library recently acquired a historic collection of maps illustrating seventeenth-century maritime trade."
+    }
+  },
+  {
+    "id": "sim-str-q53",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Double Comparative (The more..., the more...)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The steeper the slope of a mountain watershed becomes, ______ rainwater rushes into valley streams.",
+    "options": {
+      "A": "the faster",
+      "B": "the fastest",
+      "C": "faster",
+      "D": "as fast as"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 6 (Double Comparative): Pola \"The + comparative ..., the + comparative ...\" mewajibkan kedua bagian memakai \"the\" diikuti bentuk komparatif.",
+      "correctReason": "(A) \"the faster\" melengkapi pasangan wajib \"The steeper ..., the faster ...\".",
+      "whyWrong": {
+        "B": "(B) \"the fastest\" memakai bentuk superlative (-est), bukan comparative (-er).",
+        "C": "(C) \"faster\" kehilangan artikel \"the\" yang wajib pada struktur double comparative.",
+        "D": "(D) \"as fast as\" adalah positive comparison dan tidak berpasangan dengan \"The steeper\"."
+      },
+      "correction": "The steeper the slope of a mountain watershed becomes, the faster rainwater rushes into valley streams."
+    }
+  },
+  {
+    "id": "sim-str-q54",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Structure with Correlative Conjunctions",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Early botanical gardens functioned not only as living museums for exotic specimens ______ as experimental nurseries for medicinal herbs.",
+    "options": {
+      "A": "and also",
+      "B": "or even",
+      "C": "but also",
+      "D": "as well"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Paired Conjunctions): Pasangan idiomatis mutlak untuk \"not only ...\" dalam struktur paralel adalah \"but also ...\".",
+      "correctReason": "(C) \"but also\" berpasangan tepat dengan \"not only\" untuk menghubungkan dua frasa \"as living museums... / as experimental nurseries...\".",
+      "whyWrong": {
+        "A": "(A) \"and also\" bukan pasangan baku untuk \"not only\".",
+        "B": "(B) \"or even\" tidak berpasangan dengan \"not only\".",
+        "D": "(D) \"as well\" tidak membentuk korelasi baku \"not only ... but also\"."
+      },
+      "correction": "Early botanical gardens functioned not only as living museums for exotic specimens but also as experimental nurseries for medicinal herbs."
+    }
+  },
+  {
+    "id": "sim-str-q55",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Indirect Questions Word Order",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Archaeologists are still debating ______ the colossal stone heads of Olmec civilization without metal tools or wheeled carts.",
+    "options": {
+      "A": "how did artisans carve",
+      "B": "how artisans carved",
+      "C": "did artisans carve",
+      "D": "how carved artisans"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 7 (Indirect Question Word Order): Dalam anak kalimat tanya tidak langsung setelah verb \"debating\", urutan kata wajib memakai kalimat berita: Question Word + Subject + Verb.",
+      "correctReason": "(B) \"how artisans carved\" mengikuti urutan baku indirect question (Subject \"artisans\" sebelum Verb \"carved\") tanpa auxiliary tanya \"did\".",
+      "whyWrong": {
+        "A": "(A) \"how did artisans carve\" keliru menggunakan urutan tanya langsung (did + S + V1) di tengah kalimat berita.",
+        "C": "(C) \"did artisans carve\" tidak punya question connector dan berinversi tanya.",
+        "D": "(D) membalik verb \"carved\" di depan subjek tidak gramatikal di noun clause."
+      },
+      "correction": "Archaeologists are still debating how artisans carved the colossal stone heads of Olmec civilization without metal tools or wheeled carts."
+    }
+  },
+  {
+    "id": "sim-str-q56",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Noun vs Adjective Before Noun)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The engineering panel [[A|concluded]] that installing [[B|costly]] seismic sensors plays an [[C|importance]] role in [[D|early]] bridge maintenance.",
+    "options": {
+      "A": "concluded",
+      "B": "costly",
+      "C": "importance",
+      "D": "early"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 1 (Suffix Detector & Frasa Benda): Kata benda \"role\" di sebelah kanan membutuhkan kata sifat (Adjective) \"important\" setelah artikel \"an\", bukan kata benda berakhiran -ance (\"importance\"). Adapun \"costly\" (noun + -ly) sudah tepat sebagai Adjective.",
+      "correctReason": "Bagian [C] \"importance\" salah karena memakai bentuk Noun (-ance) di depan Noun \"role\"; seharusnya berbentuk Adjective \"important\".",
+      "whyWrong": {
+        "A": "[A] \"concluded\" sudah benar sebagai kata kerja utama bentuk lampau.",
+        "B": "[B] \"costly\" sudah benar; kata berakhiran \"-ly\" yang berasal dari noun (\"cost\") adalah Adjective.",
+        "D": "[D] \"early\" sudah benar sebagai adjective yang menerangkan \"bridge maintenance\"."
+      },
+      "correction": "The engineering panel concluded that installing costly seismic sensors plays an important role in early bridge maintenance."
+    }
+  },
+  {
+    "id": "sim-str-q57",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form (Modal Verb + Base Verb)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Even minor calibration drifts inside [[A|orbital]] gyroscopes can [[B|seriously]] [[C|jeopardized]] the precision of [[D|global]] navigation signals.",
+    "options": {
+      "A": "orbital",
+      "B": "seriously",
+      "C": "jeopardized",
+      "D": "global"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 1 (Modal Verb + V1 Murni): Setelah modal auxiliary \"can\" (walau diselipi adverb \"seriously\"), kata kerja utama WAJIB berbentuk dasar tanpa akhiran -ed.",
+      "correctReason": "Bagian [C] \"jeopardized\" salah karena berimbuhan \"-ed\" setelah modal \"can\"; bentuk yang benar adalah Verb 1 murni \"jeopardize\".",
+      "whyWrong": {
+        "A": "[A] \"orbital\" sudah benar sebagai adjective sebelum noun \"gyroscopes\".",
+        "B": "[B] \"seriously\" sudah benar sebagai adverb sebelum kata kerja utama.",
+        "D": "[D] \"global\" sudah benar sebagai adjective sebelum \"navigation signals\"."
+      },
+      "correction": "Even minor calibration drifts inside orbital gyroscopes can seriously jeopardize the precision of global navigation signals."
+    }
+  },
+  {
+    "id": "sim-str-q58",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Active vs Passive Voice (To Be + V3)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Many nineteenth-century textile [[A|patterns]] [[B|preserve]] inside climate-controlled museum drawers to [[C|protect]] delicate silk dyes [[D|from]] sunlight.",
+    "options": {
+      "A": "patterns",
+      "B": "preserve",
+      "C": "protect",
+      "D": "from"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 2 (Detektor Kalimat Pasif): Subjek benda mati \"textile patterns\" tidak mengawetkan dirinya sendiri melainkan DIAWETKAN, sehingga membutuhkan kata kerja pasif \"are preserved\".",
+      "correctReason": "Bagian [B] \"preserve\" salah karena berbentuk aktif bagi subjek pasif \"textile patterns\"; seharusnya berbentuk pasif jamak \"are preserved\".",
+      "whyWrong": {
+        "A": "[A] \"patterns\" sudah benar sebagai subjek jamak.",
+        "C": "[C] \"protect\" sudah benar berbentuk bare infinitive setelah \"to\" infinitive of purpose.",
+        "D": "[D] \"from\" sudah benar sebagai kolokasi baku \"protect ... from\"."
+      },
+      "correction": "Many nineteenth-century textile patterns are preserved inside climate-controlled museum drawers to protect delicate silk dyes from sunlight."
+    }
+  },
+  {
+    "id": "sim-str-q59",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Irregular Verb Participle Error",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "[[A|During]] winter storms [[B|along]] the North Atlantic shelf, strong offshore currents [[C|have]] [[D|drived]] thick sheets of sea ice toward shipping lanes.",
+    "options": {
+      "A": "During",
+      "B": "along",
+      "C": "have",
+      "D": "drived"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 2 (Irregular Verbs): Setelah auxiliary \"have\" (Present Perfect), kata kerja tidak beraturan \"drive\" (V1 = drive, V2 = drove, V3 = driven) wajib menggunakan V3 \"driven\", bukan \"drived\".",
+      "correctReason": "Bagian [D] \"drived\" salah karena \"drive\" adalah irregular verb dengan bentuk Past Participle \"driven\" setelah \"have\".",
+      "whyWrong": {
+        "A": "[A] \"During\" sudah benar sebagai preposisi waktu diikuti noun phrase.",
+        "B": "[B] \"along\" sudah benar sebagai preposisi arah/posisi pesisir.",
+        "C": "[C] \"have\" sudah benar sebagai auxiliary jamak untuk subjek \"strong offshore currents\"."
+      },
+      "correction": "During winter storms along the North Atlantic shelf, strong offshore currents have driven thick sheets of sea ice toward shipping lanes."
+    }
+  },
+  {
+    "id": "sim-str-q60",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Double Connector Prohibition",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "[[A|Although]] astronomers [[B|discovered]] hundreds of exoplanets over the past two decades, [[C|yet]] most rocky worlds remain [[D|too faint]] to image directly.",
+    "options": {
+      "A": "Although",
+      "B": "discovered",
+      "C": "yet",
+      "D": "too faint"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 3 (Rumus Connector = Verb - 1): Dua klausa hanya boleh dihubungkan oleh SATU kata hubung. Karena \"Although\" sudah ada di awal kalimat, menambahkan \"yet\" menimbulkan double connector.",
+      "correctReason": "Bagian [C] \"yet\" salah karena menyebabkan double connector bersama \"Although\"; hapus kata \"yet\" setelah koma.",
+      "whyWrong": {
+        "A": "[A] \"Although\" sudah benar sebagai adverb clause connector pembuka kalimat pertentangan.",
+        "B": "[B] \"discovered\" sudah benar sebagai kata kerja lampau.",
+        "D": "[D] \"too faint\" sudah benar mengikuti pola \"too + adjective + to V1\"."
+      },
+      "correction": "Although astronomers discovered hundreds of exoplanets over the past two decades, most rocky worlds remain too faint to image directly."
+    }
+  },
+  {
+    "id": "sim-str-q61",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Relative Pronoun Human vs Thing (who vs which)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Clara Barton, the American nurse [[A|which]] founded the Red Cross in the United States, [[B|originally]] organized medical supplies [[C|during]] the [[D|Civil]] War.",
+    "options": {
+      "A": "which",
+      "B": "originally",
+      "C": "during",
+      "D": "Civil"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 3 (Relative Pronouns): Untuk merujuk pada manusia (\"the American nurse\"), relative pronoun yang wajib dipakai adalah \"who\" atau \"that\", bukan \"which\" (khusus benda/hewan).",
+      "correctReason": "Bagian [A] \"which\" salah karena antecedent-nya adalah manusia (\"the American nurse\"); seharusnya digunakan \"who\".",
+      "whyWrong": {
+        "B": "[B] \"originally\" sudah benar sebagai adverb yang menerangkan verb \"organized\".",
+        "C": "[C] \"during\" sudah benar sebagai preposisi waktu diikuti noun phrase.",
+        "D": "[D] \"Civil\" sudah benar sebagai bagian nama peristiwa sejarah \"Civil War\"."
+      },
+      "correction": "Clara Barton, the American nurse who founded the Red Cross in the United States, originally organized medical supplies during the Civil War."
+    }
+  },
+  {
+    "id": "sim-str-q62",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Indefinite Pronoun Subject Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Each of the geothermal wells [[A|drilled]] across the volcanic valley [[B|are]] equipped with pressure valves that [[C|prevent]] steam leaks during [[D|peak]] demand.",
+    "options": {
+      "A": "drilled",
+      "B": "are",
+      "C": "prevent",
+      "D": "peak"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 (Indefinite Pronoun Subject): Subjek \"Each of + plural noun\" selalu dianggap TUNGGAL sehingga membutuhkan kata kerja tunggal \"is\".",
+      "correctReason": "Bagian [B] \"are\" salah karena subjek kalimat adalah indefinite pronoun tunggal \"Each\"; seharusnya menggunakan \"is\".",
+      "whyWrong": {
+        "A": "[A] \"drilled\" sudah benar sebagai past participle modifier yang menjelaskan \"wells\".",
+        "C": "[C] \"prevent\" sudah benar berbentuk jamak karena merujuk pada antecedent jamak \"pressure valves\".",
+        "D": "[D] \"peak\" sudah benar sebagai modifier noun \"demand\"."
+      },
+      "correction": "Each of the geothermal wells drilled across the volcanic valley is equipped with pressure valves that prevent steam leaks during peak demand."
+    }
+  },
+  {
+    "id": "sim-str-q63",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Singular Nouns Ending in -s (Economics)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "In graduate business programs, behavioral economics [[A|examine]] how psychological biases [[B|influence]] everyday consumers when [[C|making]] long-term [[D|financial]] choices.",
+    "options": {
+      "A": "examine",
+      "B": "influence",
+      "C": "making",
+      "D": "financial"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 4 (Benda Berakhiran -s Bermakna Tunggal): Nama bidang ilmu seperti \"economics\", \"physics\", dan \"mathematics\" selalu bersifat TUNGGAL dan membutuhkan verb berakhiran \"-s\" (\"examines\").",
+      "correctReason": "Bagian [A] \"examine\" salah karena subjek bidang ilmu \"behavioral economics\" adalah tunggal; seharusnya memakai \"examines\".",
+      "whyWrong": {
+        "B": "[B] \"influence\" sudah benar berbentuk jamak mengikuti subjek klausa jamak \"psychological biases\".",
+        "C": "[C] \"making\" sudah benar sebagai reduced adverb clause setelah \"when\".",
+        "D": "[D] \"financial\" sudah benar sebagai adjective sebelum noun \"choices\"."
+      },
+      "correction": "In graduate business programs, behavioral economics examines how psychological biases influence everyday consumers when making long-term financial choices."
+    }
+  },
+  {
+    "id": "sim-str-q64",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Singular Measurement Expression (Ten thousand dollars)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "According to the [[A|annual]] budget report released [[B|by]] the [[C|dean]], ten thousand dollars [[D|were]] allocated immediately to buy microscopes.",
+    "options": {
+      "A": "annual",
+      "B": "by",
+      "C": "dean",
+      "D": "were"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 4 (Kesatuan Uang / Waktu / Jarak): Jumlah uang, waktu, atau jarak yang dipandang sebagai satu total kesatuan (\"ten thousand dollars\") membutuhkan verb tunggal (\"was\").",
+      "correctReason": "Bagian [D] \"were\" salah karena total nominal dana \"ten thousand dollars\" dihitung sebagai satu kesatuan tunggal; seharusnya \"was\".",
+      "whyWrong": {
+        "A": "[A] \"annual\" sudah benar sebagai adjective sebelum \"budget report\".",
+        "B": "[B] \"by\" sudah benar menunjukkan pelaku dalam past participle pasif \"released by\".",
+        "C": "[C] \"dean\" sudah benar sebagai kata benda tunggal setelah artikel \"the\"."
+      },
+      "correction": "According to the annual budget report released by the dean, ten thousand dollars was allocated immediately to buy microscopes."
+    }
+  },
+  {
+    "id": "sim-str-q65",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Inverted Place Prepositional Subject Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Among the rare geological specimens [[A|displayed]] in the new wing [[B|is]] several translucent crystals [[C|recovered]] from deep caves in [[D|northern]] Mexico.",
+    "options": {
+      "A": "displayed",
+      "B": "is",
+      "C": "recovered",
+      "D": "northern"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 (Inverted Subject after Prepositional Place Phrase): Saat kalimat diawali frasa tempat (\"Among the rare geological specimens...\"), subjek sebenarnya terletak SETELAH kata kerja (\"several translucent crystals\" = jamak), sehingga verb-nya wajib jamak \"are\".",
+      "correctReason": "Bagian [B] \"is\" salah karena subjek sebenarnya berada di belakang verb yaitu frasa jamak \"several translucent crystals\"; seharusnya \"are\".",
+      "whyWrong": {
+        "A": "[A] \"displayed\" sudah benar sebagai past participle modifier bagi \"specimens\".",
+        "C": "[C] \"recovered\" sudah benar sebagai past participle modifier bagi \"crystals\".",
+        "D": "[D] \"northern\" sudah benar sebagai adjective sebelum \"Mexico\"."
+      },
+      "correction": "Among the rare geological specimens displayed in the new wing are several translucent crystals recovered from deep caves in northern Mexico."
+    }
+  },
+  {
+    "id": "sim-str-q66",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Object Pronoun After Preposition",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "When disputes arose over laboratory safety protocols, the committee scheduled [[A|a brief]] meeting [[B|between]] the safety officer and [[C|he]] to clarify [[D|daily]] duties.",
+    "options": {
+      "A": "a brief",
+      "B": "between",
+      "C": "he",
+      "D": "daily"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 5 (Pronoun sebagai Objek Preposisi): Kata ganti yang mengikuti preposisi (\"between ... and ...\") wajib menggunakan Object Pronoun (\"him\"), bukan Subject Pronoun (\"he\").",
+      "correctReason": "Bagian [C] \"he\" salah karena menjadi objek kedua dari preposisi \"between\"; bentuk yang benar adalah \"him\".",
+      "whyWrong": {
+        "A": "[A] \"a brief\" sudah benar sebelum kata benda tunggal \"meeting\".",
+        "B": "[B] \"between\" sudah benar untuk menghubungkan dua pihak.",
+        "D": "[D] \"daily\" sudah benar sebagai adjective yang menerangkan \"duties\"."
+      },
+      "correction": "When disputes arose over laboratory safety protocols, the committee scheduled a brief meeting between the safety officer and him to clarify daily duties."
+    }
+  },
+  {
+    "id": "sim-str-q67",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Pronoun Antecedent Number Agreement",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Whenever migrating sandhill cranes [[A|rest]] along [[B|shallow]] riverbanks during autumn flights, [[C|these]] tall birds conserve energy in [[D|its]] flocks.",
+    "options": {
+      "A": "rest",
+      "B": "shallow",
+      "C": "these",
+      "D": "its"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 5 (Pronoun Antecedent Agreement): Kata ganti kepemilikan wajib sesuai jumlah kata benda rujukannya (\"flocks\" milik \"migrating sandhill cranes\" / \"these tall birds\" = JAMAK), sehingga harus memakai \"their\", bukan \"its\".",
+      "correctReason": "Bagian [D] \"its\" salah karena subjek rujukan jamak (\"these tall birds\" / \"cranes\"); kata ganti kepemilikan yang tepat adalah \"their\".",
+      "whyWrong": {
+        "A": "[A] \"rest\" sudah benar berbentuk verb jamak mengikuti subjek \"migrating sandhill cranes\".",
+        "B": "[B] \"shallow\" sudah benar sebagai adjective sebelum \"riverbanks\".",
+        "C": "[C] \"these\" sudah benar sebagai demonstrative determiner jamak sebelum \"tall birds\"."
+      },
+      "correction": "Whenever migrating sandhill cranes rest along shallow riverbanks during autumn flights, these tall birds conserve energy in their flocks."
+    }
+  },
+  {
+    "id": "sim-str-q68",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Its vs It's Confusion",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Even when an Arctic glacier [[A|loses]] mass during warmer summers, [[B|it’s]] dense basal ice still [[C|carves]] deep grooves into the [[D|underlying]] bedrock.",
+    "options": {
+      "A": "loses",
+      "B": "it’s",
+      "C": "carves",
+      "D": "underlying"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 5 (its vs. it’s): Bentuk kepemilikan (Possessive Adjective) sebelum kata benda (\"dense basal ice\") adalah \"its\" tanpa apostrof. \"It’s\" adalah singkatan dari \"it is / it has\".",
+      "correctReason": "Bagian [B] \"it’s\" salah karena artinya \"it is\"; untuk menyatakan kepemilikan gletser terhadap es dasarnya, gunakan \"its\".",
+      "whyWrong": {
+        "A": "[A] \"loses\" sudah benar sebagai kata kerja tunggal untuk \"an Arctic glacier\".",
+        "C": "[C] \"carves\" sudah benar sebagai kata kerja tunggal untuk \"basal ice\".",
+        "D": "[D] \"underlying\" sudah benar sebagai participle adjective sebelum \"bedrock\"."
+      },
+      "correction": "Even when an Arctic glacier loses mass during warmer summers, its dense basal ice still carves deep grooves into the underlying bedrock."
+    }
+  },
+  {
+    "id": "sim-str-q69",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Uncountable Noun with Indefinite Article",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "During [[A|their]] expedition across [[B|northern]] Chile, astronomers [[C|installed]] [[D|a]] sensitive optical equipment inside the high-altitude dome.",
+    "options": {
+      "A": "their",
+      "B": "northern",
+      "C": "installed",
+      "D": "a"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 5 (Uncountable Nouns & Articles): Kata benda \"equipment\" adalah Uncountable Noun (tidak dapat dihitung), sehingga dilarang memakai artikel tak tentu \"a\" di depannya.",
+      "correctReason": "Bagian [D] \"a\" salah karena \"equipment\" adalah kata benda tak dapat dihitung; hapus artikel \"a\" di depan \"sensitive optical equipment\".",
+      "whyWrong": {
+        "A": "[A] \"their\" sudah benar sebagai possessive adjective merujuk pada \"astronomers\".",
+        "B": "[B] \"northern\" sudah benar sebagai adjective sebelum \"Chile\".",
+        "C": "[C] \"installed\" sudah benar sebagai Main Verb bentuk lampau."
+      },
+      "correction": "During their expedition across northern Chile, astronomers installed sensitive optical equipment inside the high-altitude dome."
+    }
+  },
+  {
+    "id": "sim-str-q70",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Infinitive & Gerund Breakdown",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "The city’s transit modernization plan aims to reduce traffic congestion, [[A|expand]] commuter rail routes, and [[B|making]] bus stations more [[C|accessible]] for [[D|elderly]] riders.",
+    "options": {
+      "A": "expand",
+      "B": "making",
+      "C": "accessible",
+      "D": "elderly"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 6 (Parallel Structure): Tiga unsur paralel setelah \"aims to\" memakai bare infinitive (\"to reduce..., expand..., and make...\"). Bentuk gerund \"making\" merusak kesejajaran.",
+      "correctReason": "Bagian [B] \"making\" salah karena tidak sejajar dengan kata kerja dasar \"reduce\" dan \"expand\"; bentuk yang benar adalah \"make\".",
+      "whyWrong": {
+        "A": "[A] \"expand\" sudah benar berbentuk bare infinitive yang sejajar dengan \"reduce\".",
+        "C": "[C] \"accessible\" sudah benar sebagai adjective setelah \"make + object\".",
+        "D": "[D] \"elderly\" sudah benar sebagai adjective penjelas \"riders\"."
+      },
+      "correction": "The city’s transit modernization plan aims to reduce traffic congestion, expand commuter rail routes, and make bus stations more accessible for elderly riders."
+    }
+  },
+  {
+    "id": "sim-str-q71",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Double Comparative Redundancy",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Modern ceramic turbine blades can withstand [[A|much]] [[B|more higher]] operating temperatures than conventional [[C|nickel]] alloys used in [[D|earlier]] engines.",
+    "options": {
+      "A": "much",
+      "B": "more higher",
+      "C": "nickel",
+      "D": "earlier"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 6 (Jebakan Double Comparative): Kata sifat satu suku kata \"high\" sudah memiliki akhiran \"-er\" (\"higher\"), sehingga dilarang keras menambahkan kata \"more\" di depannya.",
+      "correctReason": "Bagian [B] \"more higher\" mengandung pembandingan ganda (double comparative); cukup gunakan \"higher\" saja.",
+      "whyWrong": {
+        "A": "[A] \"much\" sudah benar sebagai penguat sebelum bentuk komparatif (\"much higher\").",
+        "C": "[C] \"nickel\" sudah benar sebagai noun modifier bagi \"alloys\".",
+        "D": "[D] \"earlier\" sudah benar sebagai adjective penjelas \"engines\"."
+      },
+      "correction": "Modern ceramic turbine blades can withstand much higher operating temperatures than conventional nickel alloys used in earlier engines."
+    }
+  },
+  {
+    "id": "sim-str-q72",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Equative Comparison (as... as vs than)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Although birch bark is [[A|lightweight]], it is nearly [[B|as waterproof]] [[C|than]] treated leather when stitched tightly around wooden [[D|canoe]] frames.",
+    "options": {
+      "A": "lightweight",
+      "B": "as waterproof",
+      "C": "than",
+      "D": "canoe"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Pasangan Comparison): Perbandingan setara yang diawali \"as + adjective\" (\"as waterproof\") WAJIB ditutup dengan kata \"as\", bukan \"than\".",
+      "correctReason": "Bagian [C] \"than\" salah karena tidak berpasangan dengan \"as waterproof\"; seharusnya diganti menjadi \"as\".",
+      "whyWrong": {
+        "A": "[A] \"lightweight\" sudah benar sebagai adjective setelah \"is\".",
+        "B": "[B] \"as waterproof\" sudah benar sebagai pembuka perbandingan setara.",
+        "D": "[D] \"canoe\" sudah benar memodifikasi kata benda \"frames\"."
+      },
+      "correction": "Although birch bark is lightweight, it is nearly as waterproof as treated leather when stitched tightly around wooden canoe frames."
+    }
+  },
+  {
+    "id": "sim-str-q73",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Word Class Series",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Environmental auditors praised the coastal water treatment plant for [[A|its]] low operating cost, high filtration [[B|clarity]], and remarkable [[C|reliable]] during seasonal [[D|storms]].",
+    "options": {
+      "A": "its",
+      "B": "clarity",
+      "C": "reliable",
+      "D": "storms"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Parallel Structure) & Modul 1: Deretan tiga objek setelah preposisi \"for\" (\"low operating cost\", \"high filtration clarity\", dan \"...\") wajib sejajar berupa Noun Phrase. \"Reliable\" adalah Adjective, seharusnya Noun \"reliability\".",
+      "correctReason": "Bagian [C] \"reliable\" salah karena berbentuk Adjective di posisi kata benda sejajar; seharusnya memakai Noun \"reliability\".",
+      "whyWrong": {
+        "A": "[A] \"its\" sudah benar sebagai possessive adjective merujuk ke \"plant\".",
+        "B": "[B] \"clarity\" sudah benar sebagai noun inti frasa kedua.",
+        "D": "[D] \"storms\" sudah benar sebagai noun jamak setelah \"seasonal\"."
+      },
+      "correction": "Environmental auditors praised the coastal water treatment plant for its low operating cost, high filtration clarity, and remarkable reliability during seasonal storms."
+    }
+  },
+  {
+    "id": "sim-str-q74",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Gerund After Prepositional Verb (object to)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Several neighborhood residents strongly objected to [[A|build]] a noisy commercial warehouse [[B|within]] two blocks of the [[C|municipal]] elementary [[D|school]].",
+    "options": {
+      "A": "build",
+      "B": "within",
+      "C": "municipal",
+      "D": "school"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 7 (Preposisi \"to\" + Gerund): Dalam frasa kerja \"object to\" (= berkeberatan atas), kata \"to\" berfungsi sebagai PREPOSISI, sehingga wajib diikuti Gerund (Verb-ing), bukan Verb 1.",
+      "correctReason": "Bagian [A] \"build\" salah karena setelah preposisi \"to\" pada \"objected to\" dibutuhkan bentuk Gerund \"building\".",
+      "whyWrong": {
+        "B": "[B] \"within\" sudah benar sebagai preposisi jarak.",
+        "C": "[C] \"municipal\" sudah benar sebagai adjective sebelum \"elementary school\".",
+        "D": "[D] \"school\" sudah benar sebagai noun inti frasa."
+      },
+      "correction": "Several neighborhood residents strongly objected to building a noisy commercial warehouse within two blocks of the municipal elementary school."
+    }
+  },
+  {
+    "id": "sim-str-q75",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Word Order of \"Enough\"",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Before crossing the [[A|frozen]] fjord, explorers tested [[B|whether]] coastal ice sheets [[C|had]] grown [[D|enough thick]] to bear sleds.",
+    "options": {
+      "A": "frozen",
+      "B": "whether",
+      "C": "had",
+      "D": "enough thick"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 7 (Posisi \"enough\"): Ketika menerangkan Adjective atau Adverb, kata \"enough\" WAJIB diletakkan SETELAH kata sifatnya (\"thick enough\"), sedangkan sebelum Noun barulah \"enough + Noun\".",
+      "correctReason": "Bagian [D] \"enough thick\" salah karena menaruh \"enough\" di depan adjective \"thick\"; susunan yang tepat adalah \"thick enough\".",
+      "whyWrong": {
+        "A": "[A] \"frozen\" sudah benar sebagai past participle adjective sebelum \"fjord\".",
+        "B": "[B] \"whether\" sudah benar sebagai penghubung noun clause tak langsung setelah \"tested\".",
+        "C": "[C] \"had\" sudah benar membentuk Past Perfect sebelum \"tested\"."
+      },
+      "correction": "Before crossing the frozen fjord, explorers tested whether coastal ice sheets had grown thick enough to bear sleds."
+    }
+  },
+  {
+    "id": "sim-str-q76",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Between vs Among Preposition Usage",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "To ensure impartial peer review, the editorial board [[A|evenly]] [[B|divided]] the sixty manuscripts [[C|sent]] in October [[D|between]] four reviewers.",
+    "options": {
+      "A": "evenly",
+      "B": "divided",
+      "C": "sent",
+      "D": "between"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 7 (Prepositions: between vs. among): \"Between\" digunakan untuk dua pihak/entitas berpasangan, sedangkan pembagian ke lebih dari dua pihak (\"four reviewers\") menggunakan \"among\".",
+      "correctReason": "Bagian [D] \"between\" salah karena pembagian dilakukan kepada empat penelaah (\"four reviewers\"); preposisi yang tepat adalah \"among\".",
+      "whyWrong": {
+        "A": "[A] \"evenly\" sudah benar sebagai adverb sebelum kata kerja \"divided\".",
+        "B": "[B] \"divided\" sudah benar sebagai Main Verb bentuk lampau.",
+        "C": "[C] \"sent\" sudah benar sebagai past participle modifier untuk \"manuscripts\"."
+      },
+      "correction": "To ensure impartial peer review, the editorial board evenly divided the sixty manuscripts sent in October among four reviewers."
+    }
+  },
+  {
+    "id": "sim-str-q77",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction: Fewer vs Less (Countable vs Uncountable)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Due to [[A|prolonged]] autumn droughts, [[B|regional]] orchards harvested far [[C|more]] pears than expected, yet [[D|less]] apples than last October.",
+    "options": {
+      "A": "prolonged",
+      "B": "regional",
+      "C": "more",
+      "D": "less"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 7 (Diction: fewer vs. less): Kata benda yang dapat dihitung dalam bentuk jamak (\"apples\") wajib didahului \"fewer\", sedangkan \"less\" khusus untuk uncountable noun.",
+      "correctReason": "Bagian [D] \"less\" salah karena \"apples\" adalah countable noun jamak; kata pembanding yang tepat adalah \"fewer\".",
+      "whyWrong": {
+        "A": "[A] \"prolonged\" sudah benar sebagai adjective sebelum \"autumn droughts\".",
+        "B": "[B] \"regional\" sudah benar sebagai adjective sebelum \"orchards\".",
+        "C": "[C] \"more\" sudah benar untuk pembanding jamak \"more pears than...\"."
+      },
+      "correction": "Due to prolonged autumn droughts, regional orchards harvested far more pears than expected, yet fewer apples than last October."
+    }
+  },
+  {
+    "id": "sim-str-q78",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction: Like vs Alike",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Although synthetic diamonds and natural gems look [[A|like]] to the unaided eye, optical spectrometers can [[B|readily]] detect [[C|subtle]] differences in crystal [[D|growth]].",
+    "options": {
+      "A": "like",
+      "B": "readily",
+      "C": "subtle",
+      "D": "growth"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 7 (Diction: like vs. alike): \"Like\" adalah preposisi yang WAJIB diikuti objek langsung (Noun/Pronoun), sedangkan tanpa objek di belakang linking verb (\"look...\") kata sifat predikatif yang benar adalah \"alike\".",
+      "correctReason": "Bagian [A] \"like\" salah karena berada sesudah linking verb \"look\" tanpa objek kata benda di belakangnya; gunakan \"alike\".",
+      "whyWrong": {
+        "B": "[B] \"readily\" sudah benar sebagai adverb sebelum verb \"detect\".",
+        "C": "[C] \"subtle\" sudah benar sebagai adjective sebelum \"differences\".",
+        "D": "[D] \"growth\" sudah benar membentuk frasa benda \"crystal growth\"."
+      },
+      "correction": "Although synthetic diamonds and natural gems look alike to the unaided eye, optical spectrometers can readily detect subtle differences in crystal growth."
+    }
+  },
+  {
+    "id": "sim-str-q79",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Verb + Gerund Only (avoid / postpone)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "To protect fragile freshwater mussels from silt pollution, local forestry crews must postpone [[A|to clear]] fallen timber [[B|along]] the upper [[C|watershed]] until [[D|late]] autumn.",
+    "options": {
+      "A": "to clear",
+      "B": "along",
+      "C": "watershed",
+      "D": "late"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 7 (Verbs Followed Only by Gerund): Kata kerja \"postpone\" (menunda) termasuk kelompok kata kerja yang WAJIB diikuti Gerund (Verb-ing), bukan To-Infinitive.",
+      "correctReason": "Bagian [A] \"to clear\" salah karena kata kerja \"postpone\" mewajibkan pelengkap Gerund \"clearing\".",
+      "whyWrong": {
+        "B": "[B] \"along\" sudah benar sebagai preposisi posisi di sepanjang daerah aliran sungai.",
+        "C": "[C] \"watershed\" sudah benar sebagai kata benda objek preposisi.",
+        "D": "[D] \"late\" sudah benar sebagai adjective sebelum \"autumn\"."
+      },
+      "correction": "To protect fragile freshwater mussels from silt pollution, local forestry crews must postpone clearing fallen timber along the upper watershed until late autumn."
+    }
+  },
+  {
+    "id": "sim-str-q80",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Superlative vs Comparative Context",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "prompt": "Of the four alpine passes [[A|surveyed]] by highway engineers in 1924, Rogers Pass proved to be the [[B|more]] treacherous during [[C|heavy]] February [[D|blizzards]].",
+    "options": {
+      "A": "surveyed",
+      "B": "more",
+      "C": "heavy",
+      "D": "blizzards"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 6 (Comparative vs. Superlative): Frasa pembuka \"Of the four alpine passes\" membandingkan lebih dari dua entitas (4 jalur gunung), sehingga wajib memakai Superlative (\"the most treacherous\"), bukan \"the more\".",
+      "correctReason": "Bagian [B] \"more\" salah karena pembanding melibatkan empat jalur pegunungan; bentuk superlative yang wajib digunakan adalah \"most\".",
+      "whyWrong": {
+        "A": "[A] \"surveyed\" sudah benar sebagai past participle modifier bagi \"passes\".",
+        "C": "[C] \"heavy\" sudah benar sebagai adjective sebelum \"February blizzards\".",
+        "D": "[D] \"blizzards\" sudah benar sebagai noun jamak."
+      },
+      "correction": "Of the four alpine passes surveyed by highway engineers in 1924, Rogers Pass proved to be the most treacherous during heavy February blizzards."
+    }
   }
 ]

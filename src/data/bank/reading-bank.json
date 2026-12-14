@@ -3965,5 +3965,1334 @@
         }
       }
     ]
+  },
+  {
+    "passageId": "read-sim-p12",
+    "title": "Paleoclimatology and Deep-Sea Sediment Cores",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Earth Science — Deep-Sea Sediment Cores",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "Direct thermometer measurements of global air and ocean temperatures extend back little more than a century and a half, leaving most of Earth’s climatic history beyond instrumental records. To reconstruct ancient temperature swings spanning millions of years, paleoclimatologists extract cylindrical sediment cores from abyssal ocean basins using specialized drilling vessels. Accumulating grain by grain over millennia, seafloor mud acts as a continuous archive of microscopic marine shells that once drifted down from sunlit surface waters.",
+      "Among the most informative microfossils in these cores are foraminifera, single-celled plankton that build intricate calcium carbonate shells out of seawater. As each organism secretes its shell, the ratio of heavier oxygen-18 isotopes to lighter oxygen-16 isotopes incorporated into the carbonate depends sensitively on surrounding water chemistry and temperature. During cold glacial epochs, massive continental ice sheets lock away lighter oxygen-16 molecules evaporated from the oceans, leaving seawater enriched in heavier oxygen-18.",
+      "Consequently, shells deposited during ice ages exhibit elevated oxygen-18 proportions compared with fossils formed during warmer interglacial periods. By slicing sediment cores into thin millimeter layers and analyzing shell isotopes with mass spectrometers, scientists reconstruct continuous timelines of advancing and retreating glaciers. Although oceanic currents and burrowing seafloor creatures occasionally disturb thin strata, cross-checking cores from multiple oceans has confirmed Earth’s repeating hundred-thousand-year orbital climate rhythms."
+    ],
+    "numberedLines": [
+      "Direct thermometer measurements of global air and ocean temperatures extend",
+      "back little more than a century and a half, leaving most of Earth’s climatic",
+      "history beyond instrumental records. To reconstruct ancient temperature",
+      "swings spanning millions of years, paleoclimatologists extract cylindrical",
+      "sediment cores from abyssal ocean basins using specialized drilling vessels.",
+      "Accumulating grain by grain over millennia, seafloor mud acts as a",
+      "continuous archive of microscopic marine shells that once drifted down from",
+      "sunlit surface waters.",
+      "Among the most informative microfossils in these cores are foraminifera,",
+      "single-celled plankton that build intricate calcium carbonate shells out of",
+      "seawater. As each organism secretes its shell, the ratio of heavier",
+      "oxygen-18 isotopes to lighter oxygen-16 isotopes incorporated into the",
+      "carbonate depends sensitively on surrounding water chemistry and",
+      "temperature. During cold glacial epochs, massive continental ice sheets lock",
+      "away lighter oxygen-16 molecules evaporated from the oceans, leaving",
+      "seawater enriched in heavier oxygen-18.",
+      "Consequently, shells deposited during ice ages exhibit elevated oxygen-18",
+      "proportions compared with fossils formed during warmer interglacial periods.",
+      "By slicing sediment cores into thin millimeter layers and analyzing shell",
+      "isotopes with mass spectrometers, scientists reconstruct continuous",
+      "timelines of advancing and retreating glaciers. Although oceanic currents",
+      "and burrowing seafloor creatures occasionally disturb thin strata,",
+      "cross-checking cores from multiple oceans has confirmed Earth’s repeating",
+      "hundred-thousand-year orbital climate rhythms."
+    ],
+    "questions": [
+      {
+        "id": "read-sim-p12-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "continuous archive of microscopic marine shells",
+        "prompt": "What does the passage mainly discuss?",
+        "options": {
+          "A": "Why nineteenth-century thermometers broke inside abyssal waters",
+          "B": "Ways that burrowing marine worms improve drilling ship stability",
+          "C": "How scientists reconstruct ancient climate history from microfossils in ocean sediment cores",
+          "D": "The mineral composition of continental glaciers in coastal valleys"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Gabungkan gagasan utama ketiga paragraf: keterbatasan rekaman termometer & pengeboran sedimen (P1), cangkang foraminifera & rasio isotop oksigen (P2), serta analisis spektrometer & kalibrasi lintas samudra (P3).",
+          "correctReason": "(C) mencakup topik utama seluruh bacaan mengenai rekonstruksi iklim purba memakai mikrofosil sedimen dasar laut.",
+          "whyWrong": {
+            "A": "(A) kerusakan termometer tidak dibahas; termometer hanya baru tersedia sekitar 150 tahun.",
+            "B": "(B) hewan penggali dasar laut justru berpotensi mengganggu lapisan sedimen, bukan menstabilkan kapal.",
+            "D": "(D) fokus bacaan adalah arsip sedimen samudra dalam dan isotop oksigen, bukan mineral lembah gletser."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "swings spanning millions of years",
+        "prompt": "The word \"swings\" in line 4 is closest in meaning to",
+        "options": {
+          "A": "fluctuations",
+          "B": "ropes",
+          "C": "failures",
+          "D": "barriers"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Vocabulary in Context (Modul 8): Baca frasa seutuhnya (\"ancient temperature swings spanning millions of years\").",
+          "correctReason": "(A) \"fluctuations\" (naik-turunnya/fluktuasi) tepat menggantikan \"swings\" dalam konteks perubahan suhu purba.",
+          "whyWrong": {
+            "B": "(B) \"ropes\" (tali) hanya makna harfiah ayunan.",
+            "C": "(C) \"failures\" berarti kegagalan.",
+            "D": "(D) \"barriers\" berarti penghalang."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Problem & Solution)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "little more than a century and a half, leaving most of Earth’s climatic",
+        "prompt": "Why must paleoclimatologists rely on ocean sediment cores to study Earth’s ancient climate?",
+        "options": {
+          "A": "Ocean temperatures have remained completely uniform for millions of years.",
+          "B": "Modern ships can only measure coastal winds in summer.",
+          "C": "Foraminifera live solely inside frozen continental ice sheets.",
+          "D": "Direct thermometer readings cover only about the last 150 years."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai frasa pembuka Paragraf 1 tentang \"century and a half\" (= 150 tahun).",
+          "correctReason": "(D) tepat memparafrasekan teks bahwa pencatatan termometer langsung hanya menjangkau sedikit di atas satu setengah abad.",
+          "whyWrong": {
+            "A": "(A) iklim bumi justru mengalami siklus perubahan besar berulang kali.",
+            "B": "(B) tidak ada klaim kapal hanya mengukur angin pantai.",
+            "C": "(C) foraminifera hidup di perairan permukaan laut sebelum cangkangnya tenggelam."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "intricate calcium carbonate shells out of",
+        "prompt": "The word \"intricate\" in line 10 is closest in meaning to",
+        "options": {
+          "A": "toxic",
+          "B": "complex",
+          "C": "invisible",
+          "D": "hollowed"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Uji kata sifat yang paling wajar menggambarkan struktur mikroskopis cangkang plankton foraminifera.",
+          "correctReason": "(B) \"complex\" (rumit/terperinci) bersinonim erat dengan \"intricate\".",
+          "whyWrong": {
+            "A": "(A) \"toxic\" berarti beracun.",
+            "C": "(C) \"invisible\" berarti tak kasat mata; walau mikroskopis, sifat yang ditonjolkan kata \"intricate\" adalah kerumitannya.",
+            "D": "(D) \"hollowed\" berarti dilubangi."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Isotope Ratio)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "away lighter oxygen-16 molecules evaporated from the oceans",
+        "prompt": "During cold glacial epochs, why does remaining ocean water contain a higher ratio of oxygen-18?",
+        "options": {
+          "A": "Glaciers inject large bursts of oxygen-18 directly into abyssal trenches.",
+          "B": "Lighter oxygen-16 evaporates more easily and stays trapped inside continental ice sheets.",
+          "C": "Foraminifera stop secreting calcium carbonate whenever seawater turns cold.",
+          "D": "Warm interglacial winds blow oxygen-18 away from drilling vessels."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Cause-Effect Detail (Modul 8): Baca kalimat terakhir Paragraf 2 (\"During cold glacial epochs...\").",
+          "correctReason": "(B) menjelaskan secara tepat mengapa air laut menjadi lebih kaya isotop berat O-18 selama zaman es: molekul O-16 ringan menguap lalu terkunci di lapisan es daratan.",
+          "whyWrong": {
+            "A": "(A) es benua menahan O-16, bukan menyuntikkan O-18 ke palung.",
+            "C": "(C) foraminifera tetap membentuk cangkang dan merekam tingginya rasio O-18.",
+            "D": "(D) tidak ada pembahasan angin meniup isotop."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "As each organism secretes its shell",
+        "prompt": "The word \"its\" in line 11 refers to",
+        "options": {
+          "A": "seawater",
+          "B": "continental ice",
+          "C": "oxygen-18",
+          "D": "each organism"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Periksa subjek tunggal di awal klausa yang sama (\"As each organism secretes its shell...\").",
+          "correctReason": "(D) \"each organism\" (setiap organisme foraminifera) adalah pemilik cangkang tunggal yang dimaksud kata ganti \"its\".",
+          "whyWrong": {
+            "A": "(A) air laut tidak menghasilkan cangkang kalsium karbonat sendiri.",
+            "B": "(B) es benua baru dibahas pada kalimat terakhir paragraf tersebut.",
+            "C": "(C) isotop oksigen baru muncul pada klausa berikutnya."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "proportions compared with fossils",
+        "prompt": "The word \"exhibit\" in line 17 is closest in meaning to",
+        "options": {
+          "A": "display",
+          "B": "destroy",
+          "C": "conceal",
+          "D": "reject"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Masukkan setiap opsi ke kalimat \"shells deposited during ice ages exhibit elevated oxygen-18 proportions\".",
+          "correctReason": "(A) \"display\" (menunjukkan/memperlihatkan) tepat menggantikan \"exhibit\".",
+          "whyWrong": {
+            "B": "(B) \"destroy\" berarti merusak.",
+            "C": "(C) \"conceal\" berarti menyembunyikan, bertentangan dengan fakta analisis spektrometer.",
+            "D": "(D) \"reject\" berarti menolak."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (NOT/EXCEPT)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "isotopes with mass spectrometers",
+        "prompt": "According to paragraph 3, all of the following are part of the core analysis process EXCEPT:",
+        "options": {
+          "A": "Slicing sediment cores into thin millimeter-thick layers",
+          "B": "Measuring fossil isotope ratios using mass spectrometers",
+          "C": "Melting continental ice sheets with shipboard lasers",
+          "D": "Comparing sediment cores gathered from multiple oceans"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Temukan 3 prosedur nyata di Paragraf 3 dan pilih 1 opsi yang tidak disebut.",
+          "correctReason": "(C) laser kapal untuk melelehkan es benua sama sekali tidak ada di dalam bacaan.",
+          "whyWrong": {
+            "A": "(A) benar: memotong inti sedimen menjadi lapisan tipis milimeter.",
+            "B": "(B) benar: menganalisis isotop dengan spektrometer massa.",
+            "D": "(D) benar: melakukan pengecekan silang inti dari beberapa samudra."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Caveat)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "cross-checking cores from multiple oceans has confirmed Earth’s repeating",
+        "prompt": "How do researchers overcome disturbances caused by ocean currents or burrowing animals?",
+        "options": {
+          "A": "By discarding all shells formed during warm interglacial intervals",
+          "B": "By estimating temperatures exclusively from thermometer logs",
+          "C": "By freezing seafloor mud immediately at the ocean surface",
+          "D": "By cross-checking sediment records across different ocean basins"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Scanning Kalimat Terakhir (Modul 8): Baca penyelesaian masalah setelah koma di kalimat penutup Paragraf 3.",
+          "correctReason": "(D) sesuai teks bahwa membandingkan silang inti sedimen dari berbagai samudra mengonfirmasi pola siklus iklim orbital secara meyakinkan.",
+          "whyWrong": {
+            "A": "(A) fosil masa interglasial hangat justru dipakai sebagai pembanding.",
+            "B": "(B) catatan termometer tidak menjangkau jutaan tahun lampau.",
+            "C": "(C) tidak ada prosedur pembekuan lumpur."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p12-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference / Organization",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p12",
+        "evidenceQuote": "hundred-thousand-year orbital climate rhythms",
+        "prompt": "What does the final sentence of the passage imply about paleoclimate evidence?",
+        "options": {
+          "A": "Foraminifera vanished permanently after the last orbital climate cycle.",
+          "B": "Mass spectrometers cannot measure layers thicker than one millimeter.",
+          "C": "Climate cycles follow broad global patterns detectable across separate oceans.",
+          "D": "Burrowing sea creatures make deep-sea coring completely useless."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Inference (Modul 8): Simpulkan makna hasil pengecekan silang antar-samudra di penutup teks.",
+          "correctReason": "(C) menyimpulkan secara logis bahwa karena inti sedimen dari banyak samudra mengonfirmasi ritme 100.000 tahun yang sama, perubahan iklim purba bersifat global dan dapat dilacak konsisten.",
+          "whyWrong": {
+            "A": "(A) kepunahan total foraminifera tidak pernah disebut.",
+            "B": "(B) alat menganalisis lapisan tipis, bukan gagal pada lapisan lebih tebal.",
+            "D": "(D) meski ada gangguan kecil lokal, metode pengecekan silang tetap berhasil membuktikan ritme iklim."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-sim-p13",
+    "title": "Public Libraries in Nineteenth-Century North America",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Cultural History — North American Public Libraries",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "During the early 1800s, access to printed books across North America was largely restricted to private home collections, university halls, or subscription libraries that charged yearly fees beyond the means of factory workers and recent immigrants. Reformers argued that an informed citizenry required free educational institutions open to every resident regardless of wealth. Acting on this conviction, municipal voters in Peterborough, New Hampshire, established what historians recognize in 1833 as the first modern tax-supported free public library, followed on a grand urban scale when Boston Public Library opened its doors in 1854.",
+      "As the movement gained momentum after mid-century, public libraries evolved from quiet reading parlors guarded by strict curators into lively civic centers. Initially, most libraries relied on closed-stack arrangements: readers filled out paper call slips at a desk and waited while attendants retrieved volumes from locked shelves. Beginning in the 1890s, progressive librarians pioneered open-stack browsing, allowing visitors to stroll through aisles, inspect books firsthand, and check out novels alongside technical manuals.",
+      "Philanthropy dramatically accelerated this expansion near the turn of the twentieth century. Industrialist Andrew Carnegie donated over forty million dollars to construct more than sixteen hundred library buildings across the United States and Canada. Rather than covering ongoing operating expenses outright, Carnegie insisted that each host municipality pledge annual tax revenues equal to ten percent of the building’s construction cost to maintain collections and staff salaries permanently—a matching formula that embedded free public libraries into local budgets long after construction finished."
+    ],
+    "numberedLines": [
+      "During the early 1800s, access to printed books across North America was",
+      "largely restricted to private home collections, university halls, or",
+      "subscription libraries that charged yearly fees beyond the means of factory",
+      "workers and recent immigrants. Reformers argued that an informed citizenry",
+      "required free educational institutions open to every resident regardless of",
+      "wealth. Acting on this conviction, municipal voters in Peterborough, New",
+      "Hampshire, established what historians recognize in 1833 as the first modern",
+      "tax-supported free public library, followed on a grand urban scale when",
+      "Boston Public Library opened its doors in 1854.",
+      "As the movement gained momentum after mid-century, public libraries evolved",
+      "from quiet reading parlors guarded by strict curators into lively civic",
+      "centers. Initially, most libraries relied on closed-stack arrangements:",
+      "readers filled out paper call slips at a desk and waited while attendants",
+      "retrieved volumes from locked shelves. Beginning in the 1890s, progressive",
+      "librarians pioneered open-stack browsing, allowing visitors to stroll",
+      "through aisles, inspect books firsthand, and check out novels alongside",
+      "technical manuals.",
+      "Philanthropy dramatically accelerated this expansion near the turn of the",
+      "twentieth century. Industrialist Andrew Carnegie donated over forty million",
+      "dollars to construct more than sixteen hundred library buildings across the",
+      "United States and Canada. Rather than covering ongoing operating expenses",
+      "outright, Carnegie insisted that each host municipality pledge annual tax",
+      "revenues equal to ten percent of the building’s construction cost to",
+      "maintain collections and staff salaries permanently—a matching formula that",
+      "embedded free public libraries into local budgets long after construction",
+      "finished."
+    ],
+    "questions": [
+      {
+        "id": "read-sim-p13-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "established what historians recognize in 1833 as the first modern",
+        "prompt": "What is the passage mainly about?",
+        "options": {
+          "A": "Architectural styles of private university halls in Boston",
+          "B": "The rise of free public libraries in North America through civic reform, open stacks, and philanthropy",
+          "C": "Why nineteenth-century immigrants preferred subscription magazines over novels",
+          "D": "Salary disputes between librarians and city mayors in New Hampshire"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Hubungkan kalimat pertama tiap paragraf: pendirian perpustakaan bebas biaya publik (P1), evolusi sistem rak terbuka (P2), dan dorongan dana filantropi Carnegie beserta syarat anggaran daerah (P3).",
+          "correctReason": "(B) merangkum secara utuh sejarah lahirnya perpustakaan umum gratis, perubahan layanan rak terbuka, serta model pendanaan jangka panjangnya.",
+          "whyWrong": {
+            "A": "(A) fokusnya perpustakaan umum kota, bukan aula universitas swasta.",
+            "C": "(C) pekerja dan imigran justru terbantu akses gratis, bukan memilih majalah berlangganan.",
+            "D": "(D) sengketa gaji tidak dibahas."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "beyond the means of factory",
+        "prompt": "The phrase \"beyond the means of\" in line 3 is closest in meaning to",
+        "options": {
+          "A": "unaffordable for",
+          "B": "delivered directly to",
+          "C": "translated for",
+          "D": "requested eagerly by"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Vocabulary in Context (Modul 8): Iuran keanggotaan tahunan perpustakaan berlangganan tidak terjangkau oleh buruh pabrik sebelum adanya layanan gratis.",
+          "correctReason": "(A) \"unaffordable for\" (terlalu mahal / di luar kemampuan finansial) tepat menggantikan idiom \"beyond the means of\".",
+          "whyWrong": {
+            "B": "(B) tidak berarti dikirim langsung.",
+            "C": "(C) tidak berarti diterjemahkan.",
+            "D": "(D) tidak berarti diminta antusias."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Milestones)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "Hampshire, established what historians recognize in 1833",
+        "prompt": "What distinction does Peterborough, New Hampshire hold according to paragraph 1?",
+        "options": {
+          "A": "It created the first library funded by public taxes in 1833.",
+          "B": "It charged higher subscription fees than Boston Public Library.",
+          "C": "It invented open-stack browsing before 1800.",
+          "D": "It received the single largest donation from Andrew Carnegie."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Scanning Tahun & Nama Tempat (Modul 8): Pindai \"1833\" dan \"Peterborough, New Hampshire\" di akhir Paragraf 1.",
+          "correctReason": "(A) tertulis langsung bahwa kota tersebut mendirikan perpustakaan umum gratis pertama yang dibiayai pajak modern pada tahun 1833.",
+          "whyWrong": {
+            "B": "(B) justru bebas biaya, bukan memungut iuran mahal.",
+            "C": "(C) rak terbuka baru dirintis tahun 1890-an (Paragraf 2).",
+            "D": "(D) teks tidak menyebut Peterborough menerima donasi terbesar Carnegie."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Closed vs Open Stacks)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "filled out paper call slips at a desk and waited while attendants",
+        "prompt": "How did readers obtain books under the early \"closed-stack\" system?",
+        "options": {
+          "A": "They walked directly through locked aisles to pull volumes off shelves.",
+          "B": "They submitted written request slips and waited for library staff to bring the books.",
+          "C": "They purchased annual tax vouchers from Boston merchants.",
+          "D": "They borrowed only technical manuals mailed to private homes."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Scanning Kata Kunci (Modul 8): Pindai frasa \"closed-stack arrangements\" di kalimat ke-2 Paragraf 2.",
+          "correctReason": "(B) memparafrasekan teks: pengunjung mengisi formulir permintaan kertas di meja lalu menunggu petugas mengambilkan buku dari rak terkunci.",
+          "whyWrong": {
+            "A": "(A) berjalan menyusuri rak sendiri adalah sistem baru rak terbuka (\"open-stack browsing\") sejak 1890-an.",
+            "C": "(C) kupon pajak tidak disebut.",
+            "D": "(D) pengiriman pos ke rumah tidak disebut."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "librarians pioneered open-stack browsing",
+        "prompt": "The word \"pioneered\" in line 15 is closest in meaning to",
+        "options": {
+          "A": "opposed",
+          "B": "suspended",
+          "C": "introduced",
+          "D": "forgot"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Perhatikan perubahan mulai tahun 1890-an yang mengubah sistem rak tertutup menjadi rak terbuka.",
+          "correctReason": "(C) \"introduced\" (merintis/memperkenalkan pertama kali) tepat menggantikan \"pioneered\".",
+          "whyWrong": {
+            "A": "(A) \"opposed\" berarti menentang, berlawanan dengan sifat progresif.",
+            "B": "(B) \"suspended\" berarti menangguhkan.",
+            "D": "(D) \"forgot\" berarti melupakan."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "inspect books firsthand, and check out novels",
+        "prompt": "The word \"firsthand\" in line 16 is closest in meaning to",
+        "options": {
+          "A": "rarely",
+          "B": "secretly",
+          "C": "briefly",
+          "D": "directly"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Pembaca diperbolehkan berjalan menyusuri lorong rak dan memeriksa buku sendiri tanpa perantara petugas.",
+          "correctReason": "(D) \"directly\" (secara langsung sendiri) tepat menjelaskan arti \"firsthand\".",
+          "whyWrong": {
+            "A": "(A) \"rarely\" berarti jarang.",
+            "B": "(B) \"secretly\" berarti diam-diam.",
+            "C": "(C) \"briefly\" berarti sebentar."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Carnegie Condition)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "revenues equal to ten percent of the building’s construction cost",
+        "prompt": "What condition did Andrew Carnegie require before funding a town’s library building?",
+        "options": {
+          "A": "The building could store only technical engineering manuals.",
+          "B": "Residents had to charge annual subscription fees to factory workers.",
+          "C": "The town had to promise yearly tax support equal to ten percent of construction cost.",
+          "D": "Carnegie’s private staff would run the desk permanently."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Persentase (Modul 8): Pindai angka \"ten percent\" di Paragraf 3.",
+          "correctReason": "(C) sesuai syarat persis dalam teks agar pemerintah kota menjanjikan dana pajak tahunan senilai 10% biaya pembangunan guna merawat koleksi dan menggaji staf.",
+          "whyWrong": {
+            "A": "(A) tidak membatasi koleksi hanya manual teknik.",
+            "B": "(B) syaratnya justru membebaskan layanan lewat pajak daerah, bukan iuran anggota.",
+            "D": "(D) staf lokal digaji oleh anggaran kota (\"local budgets\"), bukan staf pribadi Carnegie."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "accelerated this expansion near the turn",
+        "prompt": "The phrase \"this expansion\" in line 18 refers to",
+        "options": {
+          "A": "the growth and opening of public libraries",
+          "B": "locked book shelves",
+          "C": "private home collections",
+          "D": "annual membership fees"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Reference (Modul 8): Rujuk kembali perkembangan perpustakaan umum dari Paragraf 1 dan 2 yang melesat oleh filantropi di Paragraf 3.",
+          "correctReason": "(A) \"this expansion\" mengacu pada meluasnya pembangunan dan layanan perpustakaan umum bagi masyarakat.",
+          "whyWrong": {
+            "B": "(B) rak terkunci adalah praktik lama sebelum 1890-an.",
+            "C": "(C) koleksi pribadi di rumah adalah kondisi eksklusif masa awal yang justru digeser.",
+            "D": "(D) iuran keanggotaan tidak menjadi objek perluasan program gratis."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "embedded free public libraries into local budgets",
+        "prompt": "The word \"embedded\" in line 25 is closest in meaning to",
+        "options": {
+          "A": "awkwardly divided",
+          "B": "rapidly removed",
+          "C": "temporarily hidden",
+          "D": "firmly established"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Baca frasa akhir \"... into local budgets long after construction finished\" (bertahan lama sesudah pembangunan selesai).",
+          "correctReason": "(D) \"firmly established\" (menanamkan/menetapkan secara kuat) paling sesuai dengan keberlanjutan jangka panjang di APBD kota.",
+          "whyWrong": {
+            "A": "(A) \"divided\" tidak sesuai konteks penyatuan pos anggaran.",
+            "B": "(B) \"removed\" berlawanan dengan makna menjaga anggaran tetap berlanjut.",
+            "C": "(C) \"temporarily hidden\" bertentangan dengan fakta berlangsung lama."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p13-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Inference (Carnegie Strategy)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p13",
+        "evidenceQuote": "Rather than covering ongoing operating expenses",
+        "prompt": "Why did Andrew Carnegie avoid paying for ongoing staff salaries and book maintenance himself?",
+        "options": {
+          "A": "He spent all forty million dollars exclusively on printed novels in Boston.",
+          "B": "He wanted local communities to stay committed to sustaining their libraries long-term.",
+          "C": "City mayors forbade private citizens from paying building contractors.",
+          "D": "Public libraries in Canada operated without any paid staff."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Inference (Modul 8): Hubungkan kalimat ke-3 Paragraf 3 (\"embedded free public libraries into local budgets long after construction finished\").",
+          "correctReason": "(B) menyimpulkan alasan strategis skema pendanaan berimbang (\"matching formula\"): memastikan pemerintah kota dan warga ikut berkomitmen menjaga keberlangsungan perpustakaan.",
+          "whyWrong": {
+            "A": "(A) dana lebih dari 40 juta dolar membangun >1.600 gedung di AS dan Kanada.",
+            "C": "(C) tidak ada larangan membayar kontraktor bangunan.",
+            "D": "(D) teks menyebut anggaran dipakai untuk \"maintain collections and staff salaries\"."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-sim-p14",
+    "title": "Sonoluminescence and Acoustic Cavitation",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Physics — Sonoluminescence",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "When intense ultrasonic sound waves travel through a flask of water containing a tiny suspended gas bubble, a startling phenomenon can occur: the microscopic bubble emits brief flashes of ultraviolet and visible light. Known as sonoluminescence, this process converts diffuse mechanical sound energy into concentrated light bursts lasting mere trillionths of a second—without any glowing filament or chemical flame.",
+      "The light originates from acoustic cavitation, a violent cycle driven by alternating sound pressure. During the low-pressure trough of a sound wave, the trapped gas bubble swells to several times its resting radius; moments later, as the high-pressure crest arrives, surrounding water crushes the bubble inward at supersonic speed. Inside the imploding core, trapped gas compresses adiabatically so fast that little heat can escape, briefly driving internal temperatures to thousands of degrees Kelvin.",
+      "Researchers first observed faint clouds of multi-bubble flashes in the 1930s, yet meaningful measurements remained challenging until 1989, when physicists trapped a single stable oscillating bubble at the center of a laboratory resonator. Debate continues over whether the bright optical flash arises primarily from superheated plasma radiation or brief shockwaves near the bubble wall. Even so, noble gases such as argon dissolved in the water dramatically brighten each flash, offering clues to how extreme compression alters matter inside minuscule spaces."
+    ],
+    "numberedLines": [
+      "When intense ultrasonic sound waves travel through a flask of water",
+      "containing a tiny suspended gas bubble, a startling phenomenon can occur:",
+      "the microscopic bubble emits brief flashes of ultraviolet and visible light.",
+      "Known as sonoluminescence, this process converts diffuse mechanical sound",
+      "energy into concentrated light bursts lasting mere trillionths of a",
+      "second—without any glowing filament or chemical flame.",
+      "The light originates from acoustic cavitation, a violent cycle driven by",
+      "alternating sound pressure. During the low-pressure trough of a sound wave,",
+      "the trapped gas bubble swells to several times its resting radius; moments",
+      "later, as the high-pressure crest arrives, surrounding water crushes the",
+      "bubble inward at supersonic speed. Inside the imploding core, trapped gas",
+      "compresses adiabatically so fast that little heat can escape, briefly",
+      "driving internal temperatures to thousands of degrees Kelvin.",
+      "Researchers first observed faint clouds of multi-bubble flashes in the",
+      "1930s, yet meaningful measurements remained challenging until 1989, when",
+      "physicists trapped a single stable oscillating bubble at the center of a",
+      "laboratory resonator. Debate continues over whether the bright optical flash",
+      "arises primarily from superheated plasma radiation or brief shockwaves near",
+      "the bubble wall. Even so, noble gases such as argon dissolved in the water",
+      "dramatically brighten each flash, offering clues to how extreme compression",
+      "alters matter inside minuscule spaces."
+    ],
+    "questions": [
+      {
+        "id": "read-sim-p14-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "energy into concentrated light bursts",
+        "prompt": "What does the passage mainly explain?",
+        "options": {
+          "A": "How light bulbs replace chemical flames in household lamps",
+          "B": "The mechanism, historical study, and open scientific questions of sonoluminescence",
+          "C": "Why noble gases fail to dissolve in cold ocean water",
+          "D": "Techniques for building quiet submarine propellers in the 1930s"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Hubungkan kalimat pembuka ketiga paragraf: definisi sonoluminesensi (P1), mekanisme kavitasi & kompresi adiabatik (P2), serta sejarah eksperimen dan perdebatan ilmiahnya (P3).",
+          "correctReason": "(B) merangkum penjelasan fenomena fisik, cara kerjanya lewat kavitasi akustik, pencapaian laboratorium 1989, dan pertanyaan riset yang masih terbuka.",
+          "whyWrong": {
+            "A": "(A) filamen lampu disebut sebagai pembanding (\"without any glowing filament\").",
+            "C": "(C) gas mulia argon justru larut di air dan memperkuat nyala.",
+            "D": "(D) baling-baling kapal selam tidak disebut dalam teks."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "converts diffuse mechanical sound",
+        "prompt": "The word \"diffuse\" in line 4 is closest in meaning to",
+        "options": {
+          "A": "ancient",
+          "B": "frozen",
+          "C": "magnetic",
+          "D": "spread out"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Petunjuk Kontras (Modul 8): \"converts diffuse mechanical sound energy into concentrated light bursts\" mengontraskan kata \"diffuse\" dengan \"concentrated\" (terpusat).",
+          "correctReason": "(D) \"spread out\" (tersebar/meluas) berlawanan tepat dengan energi cahaya yang dipusatkan (\"concentrated\").",
+          "whyWrong": {
+            "A": "(A) \"ancient\" (kuno) tidak tepat.",
+            "B": "(B) \"frozen\" (beku) tidak berpasangan dengan gelombang suara mekanik.",
+            "C": "(C) \"magnetic\" bukan lawan kata terpusat."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Mechanism)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "As the high-pressure crest arrives, surrounding water crushes the",
+        "prompt": "According to paragraph 2, what causes the gas bubble to collapse violently inward?",
+        "options": {
+          "A": "The arrival of the high-pressure wave crest pressing surrounding water inward",
+          "B": "A chemical flame ignited inside the glass flask",
+          "C": "Sudden freezing of water along the outer resonator wall",
+          "D": "Gas slowly leaking outward into surrounding argon clouds"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai bagian tengah Paragraf 2 mengenai urutan tekanan rendah lalu tekanan tinggi.",
+          "correctReason": "(A) sesuai fakta teks bahwa saat puncak gelombang bertekanan tinggi (\"high-pressure crest\") datang, air di sekitarnya menghancurkan/menekan gelembung ke dalam dengan kecepatan supersonik.",
+          "whyWrong": {
+            "B": "(B) Paragraf 1 menegaskan proses terjadi tanpa nyala api kimia (\"without any... chemical flame\").",
+            "C": "(C) suhu inti justru memanas ekstrem hingga ribuan Kelvin.",
+            "D": "(D) gas terperangkap dan terkompresi di dalam, bukan bocor keluar perlahan."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Adiabatic Heating)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "compresses adiabatically so fast that little heat can escape",
+        "prompt": "Why do internal bubble temperatures briefly soar to thousands of degrees Kelvin?",
+        "options": {
+          "A": "Single-bubble clouds absorb sunlight for several minutes.",
+          "B": "The surrounding flask heats the water externally with electric coils.",
+          "C": "Compression happens so rapidly that minimal thermal energy escapes outward.",
+          "D": "Ultrasonic waves carry chemical oxygen fuel directly into the core."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Definition in Context (Modul 8): Baca klausa penjelas \"so fast that little heat can escape\" sesudah kata \"adiabatically\".",
+          "correctReason": "(C) memparafrasekan kompresi adiabatik berkecepatan tinggi sehingga hampir tak ada panas yang sempat keluar dari inti gelembung.",
+          "whyWrong": {
+            "A": "(A) proses ini terjadi akibat suara ultrasonik, bukan menyerap sinar matahari.",
+            "B": "(B) tidak ada kumparan pemanas listrik luar.",
+            "D": "(D) tidak ada reaksi bahan bakar oksigen kimia."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "driving internal temperatures to thousands of degrees Kelvin",
+        "prompt": "The word \"briefly\" in line 12 is closest in meaning to",
+        "options": {
+          "A": "permanently",
+          "B": "gradually",
+          "C": "noisily",
+          "D": "momentarily"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Pahami durasi kilatan yang hanya berlangsung sepertriliun detik (\"lasting mere trillionths of a second\").",
+          "correctReason": "(D) \"momentarily\" (sesaat/sebentar sekali) selaras dengan kilatan sangat singkat.",
+          "whyWrong": {
+            "A": "(A) \"permanently\" bertentangan dengan sifat kilatan sesaat.",
+            "B": "(B) \"gradually\" berarti bertahap lambat, padahal runtuhnya gelembung supersonik terjadi sangat cepat.",
+            "C": "(C) \"noisily\" berkaitan dengan suara bising, bukan durasi waktu."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (1989 Breakthrough)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "trapped a single stable oscillating bubble at the center",
+        "prompt": "Why did the 1989 experiment represent an important advance over observations from the 1930s?",
+        "options": {
+          "A": "Scientists prolonged each flash so it glowed steadily for several hours.",
+          "B": "Researchers eliminated water completely from acoustic resonators.",
+          "C": "Physicists succeeded in isolating and stabilizing one single oscillating bubble for steady study.",
+          "D": "The 1989 device operated without any ultrasonic sound waves."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Scanning Angka Tahun (Modul 8): Pindai tahun \"1930s\" dan \"1989\" di kalimat pembuka Paragraf 3.",
+          "correctReason": "(C) tepat menyatakan keberhasilan fisikawan pada 1989 memerangkap satu gelembung berosilasi yang stabil sehingga pengukuran akurat bisa dilakukan.",
+          "whyWrong": {
+            "A": "(A) durasi kilatan tetap super singkat, yang stabil adalah osilasi satu gelembungnya.",
+            "B": "(B) air tetap menjadi medium yang melarutkan gas dan menumbuhkan kavitasi.",
+            "D": "(D) resonator tetap menggunakan gelombang akustik ultrasonik."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "bubble inward at supersonic speed",
+        "prompt": "The word \"this process\" in line 4 refers to",
+        "options": {
+          "A": "an electric filament",
+          "B": "sonoluminescence",
+          "C": "chemical combustion",
+          "D": "a laboratory flask"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Reference (Modul 8): Periksa kata benda tepat sebelum koma di kalimat yang sama (\"Known as sonoluminescence, this process...\").",
+          "correctReason": "(B) \"sonoluminescence\" adalah nama fenomena tepat di depan koma yang dijelaskan ulang dengan \"this process\".",
+          "whyWrong": {
+            "A": "(A) filamen lampu disebut negatif (\"without any glowing filament\").",
+            "C": "(C) pembakaran kimia juga disangkal (\"or chemical flame\").",
+            "D": "(D) labu air hanya wadah percobaan."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Open Debate)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "arises primarily from superheated plasma radiation or brief shockwaves",
+        "prompt": "What scientific question about sonoluminescence remains under debate in paragraph 3?",
+        "options": {
+          "A": "Whether the flash stems mainly from hot plasma radiation or shockwaves near the bubble wall",
+          "B": "Whether sound waves travel faster in empty glass than in water",
+          "C": "Whether bubbles always expand during high-pressure sound crests",
+          "D": "Whether argon exists in terrestrial laboratory bottles"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai kata \"Debate continues...\" di Paragraf 3.",
+          "correctReason": "(A) tepat merujuk perdebatan penyebab utama pancaran optik: radiasi plasma sangat panas atau gelombang kejut di dekat dinding gelembung.",
+          "whyWrong": {
+            "B": "(B) kecepatan suara di kaca kosong tidak diperdebatkan.",
+            "C": "(C) gelembung justru mengembang saat lembah tekanan rendah (\"low-pressure trough\"), dan mekanisme siklus itu sudah dipahami.",
+            "D": "(D) argon jelas terbukti meningkatkan kecerahan kilatan."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "alters matter inside minuscule spaces",
+        "prompt": "The word \"minuscule\" in line 21 is closest in meaning to",
+        "options": {
+          "A": "tiny",
+          "B": "enormous",
+          "C": "distant",
+          "D": "hollow"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Kaitkan dengan ukuran gelembung mikroskopis (\"microscopic bubble\") yang remuk ke dalam.",
+          "correctReason": "(A) \"tiny\" (sangat kecil) paling tepat menggantikan \"minuscule\".",
+          "whyWrong": {
+            "B": "(B) \"enormous\" berlawanan dengan skala mikroskopis gelembung.",
+            "C": "(C) \"distant\" merujuk jarak jauh.",
+            "D": "(D) \"hollow\" berarti berongga, bukan ukuran sangat kecil."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p14-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Argon Role)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p14",
+        "evidenceQuote": "noble gases such as argon dissolved in the water",
+        "prompt": "What effect does dissolving argon gas in the water have on sonoluminescence?",
+        "options": {
+          "A": "It prevents high-pressure crests from reaching the center.",
+          "B": "It significantly increases the brightness of the light flashes.",
+          "C": "It permanently turns ultrasonic waves into low-frequency hums.",
+          "D": "It stops single bubbles from expanding at any pressure."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Scanning Kata Kunci (Modul 8): Pindai kata \"argon\" di kalimat penutup Paragraf 3.",
+          "correctReason": "(B) sesuai langsung dengan teks: \"dramatically brighten each flash\" (memperterang kilatan cahaya secara drastis).",
+          "whyWrong": {
+            "A": "(A) argon tidak menghalangi gelombang tekanan.",
+            "C": "(C) tidak mengubah gelombang ultrasonik menjadi dengungan rendah.",
+            "D": "(D) tidak menghentikan ekspansi gelembung."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "passageId": "read-sim-p15",
+    "title": "Mycorrhizal Fungi and Forest Nutrient Networks",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Forest Ecology — Mycorrhizal Symbiosis",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "paragraphs": [
+      "Beneath the leaf litter of temperate and tropical forests lies a dense web of microscopic fungal threads—called hyphae—that intertwine intimately with tree roots. Forming symbiotic partnerships known as mycorrhizae, these underground fungi associate with more than eighty percent of terrestrial plant species. Because slender fungal filaments extend far deeper and finer into narrow soil crevices than thick root hairs can penetrate, the fungus dramatically expands the tree’s effective reach for scarce water and mineral nutrients.",
+      "In this reciprocal biological trade, neither partner provides resources without receiving vital return. Sunlight fuels photosynthesis in tree canopies, converting atmospheric carbon dioxide into energy-rich sugars that travel down the trunk and enter the fungal network. In exchange, mycorrhizal fungi chemically dissolve locked mineral compounds in soil particles and shuttle inorganic phosphorus, nitrogen, and trace zinc back into root tissues—nutrients essential for leaf growth, chlorophyll synthesis, and seed production.",
+      "Field tracer experiments using harmless carbon isotopes have also revealed that adjacent forest trees linked by shared fungal strands can exchange modest quantities of carbon and chemical warning signals. Shaded young saplings growing beneath mature canopies sometimes absorb carbon routed from taller sunlit neighbors, helping juvenile trees survive early light scarcity. Although ecologists caution against treating forests as single altruistic organisms—since fungi regulate nutrient flow primarily to maximize their own reproductive survival—understanding mycorrhizal networks explains why planting sterilized seedlings in barren soil often fails without matching fungal companions."
+    ],
+    "numberedLines": [
+      "Beneath the leaf litter of temperate and tropical forests lies a dense web",
+      "of microscopic fungal threads—called hyphae—that intertwine intimately with",
+      "tree roots. Forming symbiotic partnerships known as mycorrhizae, these",
+      "underground fungi associate with more than eighty percent of terrestrial",
+      "plant species. Because slender fungal filaments extend far deeper and finer",
+      "into narrow soil crevices than thick root hairs can penetrate, the fungus",
+      "dramatically expands the tree’s effective reach for scarce water and mineral",
+      "nutrients.",
+      "In this reciprocal biological trade, neither partner provides resources",
+      "without receiving vital return. Sunlight fuels photosynthesis in tree",
+      "canopies, converting atmospheric carbon dioxide into energy-rich sugars that",
+      "travel down the trunk and enter the fungal network. In exchange, mycorrhizal",
+      "fungi chemically dissolve locked mineral compounds in soil particles and",
+      "shuttle inorganic phosphorus, nitrogen, and trace zinc back into root",
+      "tissues—nutrients essential for leaf growth, chlorophyll synthesis, and seed",
+      "production.",
+      "Field tracer experiments using harmless carbon isotopes have also revealed",
+      "that adjacent forest trees linked by shared fungal strands can exchange",
+      "modest quantities of carbon and chemical warning signals. Shaded young",
+      "saplings growing beneath mature canopies sometimes absorb carbon routed from",
+      "taller sunlit neighbors, helping juvenile trees survive early light",
+      "scarcity. Although ecologists caution against treating forests as single",
+      "altruistic organisms—since fungi regulate nutrient flow primarily to",
+      "maximize their own reproductive survival—understanding mycorrhizal networks",
+      "explains why planting sterilized seedlings in barren soil often fails",
+      "without matching fungal companions."
+    ],
+    "questions": [
+      {
+        "id": "read-sim-p15-q1",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Main Idea / Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "symbiotic partnerships known as mycorrhizae",
+        "prompt": "What is the main topic of the passage?",
+        "options": {
+          "A": "How leaf litter decomposes slower in tropical lowlands than in deserts",
+          "B": "Why mature forest canopies prevent all rainfall from reaching saplings",
+          "C": "The mutually beneficial relationship between tree roots and underground mycorrhizal fungi",
+          "D": "Techniques for eliminating wild fungi from commercial timber nurseries"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Main Idea (Modul 8): Gabungkan gagasan pembuka ketiga paragraf: kemitraan hifa jamur & akar pohon (P1), pertukaran gula karbon vs mineral fosfor/nitrogen (P2), serta dinamika antar-pohon & pentingnya di tanah gersang (P3).",
+          "correctReason": "(C) merangkum struktur simbiotik, mekanisme pertukaran nutrisi, dan peran ekologis jaringan jamur mikoriza pada pohon hutan.",
+          "whyWrong": {
+            "A": "(A) pelapukan serasah daun di gurun tidak dibahas.",
+            "B": "(B) yang dihalangi tajuk adalah cahaya matahari (\"shaded\"), bukan hujan.",
+            "D": "(D) paragraf 3 justru menunjukkan penanaman bibit steril tanpa jamur pendamping sering gagal."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q2",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Physical Advantage)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "into narrow soil crevices than thick root hairs",
+        "prompt": "Why are fungal hyphae better at gathering soil water and minerals than tree root hairs alone?",
+        "options": {
+          "A": "Hyphae perform canopy photosynthesis directly underground.",
+          "B": "Hyphae dissolve thick tree trunks into liquid zinc.",
+          "C": "Hyphae repel over eighty percent of terrestrial plant species.",
+          "D": "Hyphae are thinner and can probe tighter soil spaces beyond root reach."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Comparison Detail (Modul 8): Baca kalimat terakhir Paragraf 1 (\"Because slender fungal filaments extend...\").",
+          "correctReason": "(D) memparafrasekan teks bahwa filamen jamur yang ramping jauh lebih halus dan menjangkau celah tanah sempit yang tak dapat ditembus rambut akar tebal.",
+          "whyWrong": {
+            "A": "(A) fotosintesis terjadi di tajuk daun dengan sinar matahari, bukan di bawah tanah.",
+            "B": "(B) jamur melarutkan senyawa mineral tanah, bukan melarutkan batang pohon.",
+            "C": "(C) jamur bermitra dengan >80% tumbuhan darat, bukan menolaknya."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q3",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "this reciprocal biological trade, neither partner provides",
+        "prompt": "The word \"reciprocal\" in line 9 is closest in meaning to",
+        "options": {
+          "A": "temporary",
+          "B": "one-sided",
+          "C": "mutual",
+          "D": "destructive"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Definition in Context (Modul 8): Frasa lanjutan (\"neither partner provides resources without receiving vital return\") menjelaskan sifat timbal balik.",
+          "correctReason": "(C) \"mutual\" (saling menguntungkan / timbal balik) tepat menggantikan \"reciprocal\".",
+          "whyWrong": {
+            "A": "(A) \"temporary\" berarti sementara.",
+            "B": "(B) \"one-sided\" (sepihak) bertentangan langsung dengan pertukaran dua arah.",
+            "D": "(D) \"destructive\" berarti merusak."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q4",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Nutrient Exchange)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "travel down the trunk and enter the fungal network",
+        "prompt": "What essential resource do forest trees supply to mycorrhizal fungi in paragraph 2?",
+        "options": {
+          "A": "Energy-rich sugars synthesized through photosynthesis",
+          "B": "Inorganic nitrogen washed out of bedrock",
+          "C": "Harmful carbon tracers injected by foresters",
+          "D": "Solid zinc ore extracted by deep root hairs"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Keyword Scanning (Modul 8): Pindai Paragraf 2 dan bedakan apa yang diberikan POHON ke jamur vs yang diberikan JAMUR ke pohon.",
+          "correctReason": "(A) sesuai fakta teks bahwa fotosintesis menghasilkan gula kaya energi yang dikirim turun melalui batang menuju jaringan jamur.",
+          "whyWrong": {
+            "B": "(B) nitrogen anorganik disalurkan JAMUR ke pohon, bukan sebaliknya.",
+            "C": "(C) perunut karbon digunakan peneliti pada eksperimen lapangan di Paragraf 3.",
+            "D": "(D) seng (zinc) juga ditarik jamur menuju jaringan akar."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q5",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "modest quantities of carbon and chemical warning signals",
+        "prompt": "The word \"modest\" in line 19 is closest in meaning to",
+        "options": {
+          "A": "invisible",
+          "B": "excessive",
+          "C": "poisonous",
+          "D": "limited"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Lihat konteks eksperimen penelusuran isotop yang menunjukkan transfer jumlah terbatas antarpohon.",
+          "correctReason": "(D) \"limited\" (terbatas / tidak berlebihan) tepat menggantikan \"modest\".",
+          "whyWrong": {
+            "A": "(A) \"invisible\" berarti tak kasat mata.",
+            "B": "(B) \"excessive\" berlawanan makna dengan \"modest\".",
+            "C": "(C) \"poisonous\" berarti beracun."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q6",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (Saplings Benefit)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "survive early light",
+        "prompt": "How can shared fungal strands assist young saplings growing under dense forest canopies?",
+        "options": {
+          "A": "By lifting young saplings vertically above mature branches",
+          "B": "By routing small amounts of carbon from taller sunlit trees to shaded seedlings",
+          "C": "By preventing mature trees from performing photosynthesis in summer",
+          "D": "By blocking rainwater around tall neighboring trunks"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Scanning Kata Kunci (Modul 8): Pindai kata \"saplings\" di kalimat ke-2 Paragraf 3.",
+          "correctReason": "(B) memparafrasekan teks bahwa anakan muda yang ternaungi menyerap karbon yang disalurkan dari pohon tetangga lebih tinggi yang terkena matahari.",
+          "whyWrong": {
+            "A": "(A) hifa berada di bawah tanah, tidak mengangkat fisik bibit ke atas kanopi.",
+            "C": "(C) justru fotosintesis pohon dewasa menghasilkan karbon tersebut.",
+            "D": "(D) tidak ada pencegahan air hujan."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q7",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Vocabulary in Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "planting sterilized seedlings in barren soil often fails",
+        "prompt": "The word \"barren\" in line 25 is closest in meaning to",
+        "options": {
+          "A": "flooded",
+          "B": "unproductive",
+          "C": "shaded",
+          "D": "mountainous"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Substitusi Konteks (Modul 8): Tanah tanpa pendamping jamur dan miskin hara menyebabkan bibit steril gagal tumbuh.",
+          "correctReason": "(B) \"unproductive\" (tandus/tidak subur) paling akurat menggantikan \"barren\".",
+          "whyWrong": {
+            "A": "(A) \"flooded\" berarti tergenang banjir.",
+            "C": "(C) \"shaded\" berarti ternaungi cahaya.",
+            "D": "(D) \"mountainous\" berarti bergunung-gunung."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q8",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Pronoun Reference",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "maximize their own reproductive survival",
+        "prompt": "The word \"their\" in line 24 refers to",
+        "options": {
+          "A": "ecologists",
+          "B": "warning signals",
+          "C": "seedlings",
+          "D": "fungi"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Pronoun Reference (Modul 8): Baca klausa yang sama (\"since fungi regulate nutrient flow primarily to maximize their own...\").",
+          "correctReason": "(D) \"fungi\" adalah subjek jamak klausa tersebut yang mengatur aliran nutrisi demi kelangsungan reproduksinya sendiri.",
+          "whyWrong": {
+            "A": "(A) ahli ekologi berada di klausa luar sebagai pengamat.",
+            "B": "(B) sinyal peringatan dibahas di kalimat sebelumnya.",
+            "C": "(C) bibit baru muncul setelah tanda pisah di akhir kalimat."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q9",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Author Caution / Nuance",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "caution against treating forests as single",
+        "prompt": "Why do ecologists warn against viewing forests as a single altruistic super-organism?",
+        "options": {
+          "A": "Fungi manage nutrient transfer largely to boost their own survival and reproduction.",
+          "B": "Only fewer than ten percent of trees associate with underground fungi.",
+          "C": "Isotope tracer studies proved carbon never passes between root tips.",
+          "D": "Mycorrhizal hyphae attack chlorophyll directly inside shaded leaves."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Attitude & Caveat (Modul 8): Perhatikan klausa alasan \"since...\" sesudah kata \"caution against...\" di Paragraf 3.",
+          "correctReason": "(A) sesuai langsung dengan argumen ilmuwan bahwa jamur mengendalikan aliran nutrisi terutama demi mempertahankan kelangsungan hidup reproduktif jamur sendiri, bukan murni sifat dermawan.",
+          "whyWrong": {
+            "B": "(B) lebih dari 80% tanaman darat bersimbiosis dengan mikoriza (Paragraf 1).",
+            "C": "(C) eksperimen justru membuktikan perpindahan karbon moderat memang terjadi.",
+            "D": "(D) mikoriza justru membantu pasokan fosfor/nitrogen yang mendukung sintesis klorofil."
+          }
+        }
+      },
+      {
+        "id": "read-sim-p15-q10",
+        "category": "reading",
+        "subType": "reading_comprehension",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Factual Detail (NOT/EXCEPT)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "readingPassageId": "read-sim-p15",
+        "evidenceQuote": "shuttle inorganic phosphorus, nitrogen, and trace zinc back into root",
+        "prompt": "According to paragraph 2, all of the following are nutrients supplied by fungi to roots EXCEPT:",
+        "options": {
+          "A": "Inorganic phosphorus",
+          "B": "Nitrogen",
+          "C": "Carbon dioxide",
+          "D": "Trace zinc"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Strategi NOT / EXCEPT (Modul 8): Cek daftar mineral yang disuplai jamur ke akar di akhir Paragraf 2.",
+          "correctReason": "(C) karbon dioksida diambil oleh daun pohon dari atmosfer untuk fotosintesis, bukan disuplai oleh jamur dari tanah.",
+          "whyWrong": {
+            "A": "(A) \"inorganic phosphorus\" disebut eksplisit sebagai pasokan jamur.",
+            "B": "(B) \"nitrogen\" disebut eksplisit sebagai pasokan jamur.",
+            "D": "(D) \"trace zinc\" disebut eksplisit sebagai pasokan jamur."
+          }
+        }
+      }
+    ]
   }
 ]

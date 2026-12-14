@@ -3614,5 +3614,1711 @@
         }
       }
     ]
+  },
+  {
+    "audioGroupId": "list-a-35",
+    "part": "A",
+    "title": "Part A #35: Chemistry Synthesis Reset",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idioms (Back to Square One)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Did the catalyst crystal finally pass purity testing this morning?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Unfortunately, trace moisture ruined the batch, so we’re right back to square one."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man mean?"
+      }
+    ],
+    "keyEvidenceText": "back to square one",
+    "questions": [
+      {
+        "id": "list-a-35-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idioms (Back to Square One)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-35",
+        "evidenceQuote": "right back to square one",
+        "prompt": "What does the man mean?",
+        "options": {
+          "A": "The lab will move into a square building on campus.",
+          "B": "The moisture problem only delays testing by one square.",
+          "C": "One crystal sample passed the morning test cleanly.",
+          "D": "They have to restart the experiment from the very beginning."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Idiom Part A (Modul 8): \"back to square one\" berarti pekerjaan gagal dan harus mengulang dari nol (langkah awal).",
+          "correctReason": "(D) tepat menjelaskan bahwa kontaminasi uap air memaksa mereka mengulang sintesis dari awal.",
+          "whyWrong": {
+            "A": "(A) adalah jebakan kata \"square\".",
+            "B": "(B) penafsiran harfiah \"one square\" tidak masuk akal.",
+            "C": "(C) batch tersebut rusak (\"ruined the batch\"), bukan lulus uji."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-36",
+    "part": "A",
+    "title": "Part A #36: Architecture Model Deadline",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idioms (Cut Corners)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "With only two days left, can we skip gluing the tiny window mullions on the scale model?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Professor Diaz notices every sloppy seam, so cutting corners will definitely cost us points."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman advise against?"
+      }
+    ],
+    "keyEvidenceText": "cutting corners will definitely cost us points.",
+    "questions": [
+      {
+        "id": "list-a-36-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idioms (Cut Corners)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-36",
+        "evidenceQuote": "cutting corners will definitely cost us points",
+        "prompt": "What does the woman advise against?",
+        "options": {
+          "A": "Using sharp scissors along wooden corners",
+          "B": "Taking shortcuts that sacrifice the quality of the model",
+          "C": "Adding extra window frames around the exterior",
+          "D": "Submitting the scale model two days ahead of schedule"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Idiom Part A (Modul 8): \"cut corners\" berarti mengambil jalan pintas secara asal-asalan demi menghemat waktu atau biaya.",
+          "correctReason": "(B) tepat menyimpulkan larangan mengurangi detail kualitas model hanya karena mepet waktu.",
+          "whyWrong": {
+            "A": "(A) adalah jebakan arti harfiah memotong sudut (\"cutting corners\").",
+            "C": "(C) sang pria justru mengusulkan melewati (\"skip\") detail jendela.",
+            "D": "(D) sisa waktu memang dua hari, bukan menyerahkan lebih cepat."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-37",
+    "part": "A",
+    "title": "Part A #37: Library Quiet Zone",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Double Negative Meaning",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Is it uncommon for undergraduates to reserve the rare-book reading tables on Saturdays?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Not at all—those tables are usually booked by nine in the morning."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man say about Saturday reservations?"
+      }
+    ],
+    "keyEvidenceText": "those tables are usually booked by nine in the morning.",
+    "questions": [
+      {
+        "id": "list-a-37-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Double Negative Meaning",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-37",
+        "evidenceQuote": "usually booked by nine in the morning",
+        "prompt": "What does the man say about Saturday reservations?",
+        "options": {
+          "A": "Saturday bookings are very common and fill up early.",
+          "B": "Students rarely reserve the tables on weekends.",
+          "C": "The rare-book room opens only after nine at night.",
+          "D": "Undergraduates are banned from the tables on Saturdays."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Negative Response to Negative Question (Modul 8): Menjawab \"Not at all\" atas pertanyaan \"Is it uncommon...?\" bermakna POSITIF (= hal tersebut SANGAT UMUM).",
+          "correctReason": "(A) sesuai fakta akhir pria bahwa meja-meja tersebut biasa sudah penuh dipesan pukul sembilan pagi.",
+          "whyWrong": {
+            "B": "(B) bertentangan karena \"Not at all\" menyangkal kata \"uncommon\".",
+            "C": "(C) sembilan pagi (\"nine in the morning\"), bukan malam dan bukan jam buka.",
+            "D": "(D) mahasiswa justru aktif memesan meja pada hari Sabtu."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-38",
+    "part": "A",
+    "title": "Part A #38: Botanical Illustration Search",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idioms (On the Tip of My Tongue)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Who was the nineteenth-century illustrator behind these watercolor fern plates?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Her name is right on the tip of my tongue—give me a moment to recall it."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "right on the tip of my tongue",
+    "questions": [
+      {
+        "id": "list-a-38-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idioms (On the Tip of My Tongue)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-38",
+        "evidenceQuote": "right on the tip of my tongue",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "She has never heard of any nineteenth-century illustrators.",
+          "B": "She accidentally tasted watercolor paint while painting ferns.",
+          "C": "She almost remembers the illustrator’s name but cannot recall it yet.",
+          "D": "She wrote the artist’s name inside her notebook."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Idiom Part A (Modul 8): \"on the tip of my tongue\" berarti hampir mengingat sebuah nama/kata namun masih belum bisa mengucapkannya.",
+          "correctReason": "(C) tepat menjelaskan arti kiasan bahwa wanita itu hampir mengingat namanya dan butuh waktu sebentar.",
+          "whyWrong": {
+            "A": "(A) ia mengenal namanya, hanya sejenak lupa.",
+            "B": "(B) jebakan harfiah kata \"tip of my tongue\" (ujung lidah).",
+            "D": "(D) buku catatan tidak disebut."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-39",
+    "part": "A",
+    "title": "Part A #39: Campus Housing Shortage",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idioms (In the Same Boat)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Have you heard back from the housing office about your fall dormitory assignment yet?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "No luck so far—everyone in my sophomore seminar is in the exact same boat."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man imply about his classmates?"
+      }
+    ],
+    "keyEvidenceText": "everyone in my sophomore seminar is in the exact same boat.",
+    "questions": [
+      {
+        "id": "list-a-39-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idioms (In the Same Boat)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-39",
+        "evidenceQuote": "in the exact same boat",
+        "prompt": "What does the man imply about his classmates?",
+        "options": {
+          "A": "They are also waiting without having received their housing assignments yet.",
+          "B": "They are taking a boat tour together instead of living in dorms.",
+          "C": "They all transferred out of the sophomore seminar.",
+          "D": "They already got rooms overlooking the river."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Idiom Part A (Modul 8): \"in the same boat\" berarti berada dalam situasi sulit yang persis sama dengan orang lain.",
+          "correctReason": "(A) tepat memparafrasekan bahwa seluruh teman seminar tingkat duanya mengalami nasib menunggu hasil asrama yang sama.",
+          "whyWrong": {
+            "B": "(B) adalah jebakan makna harfiah kata \"boat\" (perahu).",
+            "C": "(C) tidak ada perpindahan kelas seminar.",
+            "D": "(D) mereka sama-sama belum mendapat kepastian asrama (\"No luck so far\")."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-40",
+    "part": "A",
+    "title": "Part A #40: Economics Thesis Revision",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Emphatic Surprise",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "I heard you didn’t manage to finish editing the statistical appendix before five."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Actually, I DID finish it—I just hadn’t emailed the PDF to Dr. Ortiz yet!"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman clarify about the appendix?"
+      }
+    ],
+    "keyEvidenceText": "I DID finish it—I just hadn’t emailed the PDF",
+    "questions": [
+      {
+        "id": "list-a-40-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Emphatic Surprise",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-40",
+        "evidenceQuote": "just hadn’t emailed the PDF to Dr. Ortiz yet",
+        "prompt": "What does the woman clarify about the appendix?",
+        "options": {
+          "A": "She failed to edit the statistical charts before five.",
+          "B": "Dr. Ortiz already read her printed PDF this afternoon.",
+          "C": "She completed the edits on time, though she still needs to email the file.",
+          "D": "She deleted the appendix by mistake before five."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Emphatic Correction (Modul 8): Penekanan \"Actually, I DID...\" mematahkan anggapan salah lawan bicara dan memisahkan fakta yang sudah selesai vs yang belum.",
+          "correctReason": "(C) tepat merangkum klarifikasi: penyuntingan rampung, tinggal mengirim PDF ke Dr. Ortiz.",
+          "whyWrong": {
+            "A": "(A) ia menegaskan telah menyelesaikannya (\"I DID finish it\").",
+            "B": "(B) berkas belum dikirim lewat surel.",
+            "D": "(D) tidak ada penghapusan berkas."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-41",
+    "part": "A",
+    "title": "Part A #41: Symphony Hall Acoustics",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Similar Sounds & Paraphrase",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Were tickets still affordable for Saturday’s brass quintet recital?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Only the upper balcony seats remained, and even those sold out by dusk."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man say about the concert tickets?"
+      }
+    ],
+    "keyEvidenceText": "even those sold out by dusk.",
+    "questions": [
+      {
+        "id": "list-a-41-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Similar Sounds & Paraphrase",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-41",
+        "evidenceQuote": "even those sold out by dusk",
+        "prompt": "What does the man say about the concert tickets?",
+        "options": {
+          "A": "Balcony seats were never put on sale.",
+          "B": "Front-row floor seats are still discounted until dusk.",
+          "C": "He plans to dust off his brass horn for Saturday’s show.",
+          "D": "No tickets remain available for Saturday’s performance."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Similar Sounds & Meaning (Modul 8): Hindari jebakan bunyi mirip (\"dusk\" -> \"dust\"), dan fokus bahwa bahkan kursi balkon atas pun sudah habis terjual.",
+          "correctReason": "(D) tepat menyatakan tidak ada lagi tiket tersisa untuk pertunjukan Sabtu tersebut.",
+          "whyWrong": {
+            "A": "(A) kursi balkon sempat tersisa lalu habis terjual (\"sold out\").",
+            "B": "(B) kursi lantai depan bahkan sudah habis sebelum balkon atas terjual.",
+            "C": "(C) jebakan bunyi mirip antara \"dusk\" (senja) dan \"dust\" (debu)."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-42",
+    "part": "A",
+    "title": "Part A #42: Statistical Sampling Advice",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Inverted Conditional Advice",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Would twenty survey responses be enough for my sociology pilot study?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Were I in your position, I’d double that sample size before presenting any trend lines."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman suggest the man do?"
+      }
+    ],
+    "keyEvidenceText": "double that sample size before presenting any trend lines.",
+    "questions": [
+      {
+        "id": "list-a-42-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Inverted Conditional Advice",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-42",
+        "evidenceQuote": "double that sample size",
+        "prompt": "What does the woman suggest the man do?",
+        "options": {
+          "A": "Wait for someone else to take his position on the team",
+          "B": "Collect at least forty survey responses instead of twenty",
+          "C": "Remove half of his trend lines from the report",
+          "D": "Stop surveying respondents after collecting twenty replies"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Inverted Conditional Suggestion (Modul 8): Ungkapan \"Were I in your position, I would...\" adalah cara halus memberi saran langsung (\"Jika saya jadi Anda...\").",
+          "correctReason": "(B) menghitung tepat saran menggandakan ukuran sampel dari 20 respons menjadi sekitar 40 (\"double that sample size\").",
+          "whyWrong": {
+            "A": "(A) salah menafsirkan idiom \"in your position\".",
+            "C": "(C) ia menyarankan menambah data sebelum mempresentasikan garis tren, bukan menghapus separuh.",
+            "D": "(D) bertentangan langsung dengan saran menggandakan sampel."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-43",
+    "part": "A",
+    "title": "Part A #43: Herbarium Archive Shift",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Contrary-to-Fact Assumption",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Hold on—you’re cataloguing alpine mosses today? I thought Dr. Morales assigned you to fossil ferns!"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "She did initially, though we swapped projects when another assistant specialized in paleobotany."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man say about his assignment?"
+      }
+    ],
+    "keyEvidenceText": "we swapped projects when another assistant specialized in paleobotany.",
+    "questions": [
+      {
+        "id": "list-a-43-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Contrary-to-Fact Assumption",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-43",
+        "evidenceQuote": "swapped projects when another assistant specialized",
+        "prompt": "What does the man say about his assignment?",
+        "options": {
+          "A": "Dr. Morales canceled the alpine moss project completely.",
+          "B": "He refused to work for Dr. Morales on fossil ferns.",
+          "C": "He traded research collections with another assistant.",
+          "D": "No assistants in the lab knew anything about paleobotany."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Second Speaker Clarification (Modul 8): Dengarkan alasan di klausa setelah \"though\" oleh pembicara kedua.",
+          "correctReason": "(C) memparafrasekan \"we swapped projects\" (ia bertukar proyek dengan asisten lain yang ahli paleobotani).",
+          "whyWrong": {
+            "A": "(A) ia justru sedang mengatalogkan lumut alpen saat ini.",
+            "B": "(B) pergantian dilakukan atas kesesuaian spesialisasi, bukan penolakan sepihak.",
+            "D": "(D) asisten lain justru mengkhususkan diri di bidang paleobotani."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-44",
+    "part": "A",
+    "title": "Part A #44: Campus Shuttle Schedule",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Rhetorical Question",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Do you think the north-loop campus shuttle stops running when snow starts tonight?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Why would anyone walk two miles in sleet if the university explicitly keeps buses running until one a.m.?"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "the university explicitly keeps buses running until one a.m.",
+    "questions": [
+      {
+        "id": "list-a-44-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Rhetorical Question",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-44",
+        "evidenceQuote": "keeps buses running until one a.m.",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "The shuttle service will continue operating despite tonight’s snow.",
+          "B": "Students prefer walking two miles through freezing sleet.",
+          "C": "Buses halt at one in the afternoon whenever snow begins.",
+          "D": "She doesn’t understand why buses run in the summer."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Rhetorical Question (Modul 8): Pertanyaan retoris \"Why would anyone... if...?\" menyangkal ide pembicara pertama dan menonjolkan fakta di klausa \"if...\".",
+          "correctReason": "(A) menyimpulkan dari keterangan bahwa universitas tetap menjalankan bus sampai pukul 01.00 dini hari.",
+          "whyWrong": {
+            "B": "(B) pertanyaan retoris menyiratkan tak seorang pun mau berjalan 2 mil jika bus ada.",
+            "C": "(C) \"one a.m.\" adalah pukul 01.00 dini hari, bukan siang.",
+            "D": "(D) konteks percakapan adalah salju malam ini, bukan musim panas."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-45",
+    "part": "A",
+    "title": "Part A #45: Grant Application Delay",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Idioms (Easier Said Than Done)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Why don’t you just trim five pages off your grant narrative before tonight’s upload?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "That’s easier said than done when every single paragraph contains required budget tables!"
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man imply?"
+      }
+    ],
+    "keyEvidenceText": "easier said than done when every single paragraph contains required budget tables!",
+    "questions": [
+      {
+        "id": "list-a-45-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Idioms (Easier Said Than Done)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-45",
+        "evidenceQuote": "every single paragraph contains required budget tables",
+        "prompt": "What does the man imply?",
+        "options": {
+          "A": "Talking about the budget is simpler than uploading tonight.",
+          "B": "Shortening the narrative by five pages will be quite difficult.",
+          "C": "He already deleted five budget tables earlier today.",
+          "D": "Grant reviewers forbid including any tables at all."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Idiom Part A (Modul 8): \"easier said than done\" berarti hal yang diusulkan jauh lebih mudah diucapkan daripada dikerjakan.",
+          "correctReason": "(B) tepat menyatakan memangkas lima halaman sulit dilakukan karena semua paragraf memuat tabel anggaran wajib.",
+          "whyWrong": {
+            "A": "(A) makna idiomnya bukan membandingkan berbicara vs mengunggah berkas.",
+            "C": "(C) tabel-tabel tersebut wajib dan masih utuh.",
+            "D": "(D) tabel justru wajib (\"required\"), bukan dilarang."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-46",
+    "part": "A",
+    "title": "Part A #46: Physics Lab Equipment",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Agreement Expression (Tell Me About It)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Calibrating the optical laser bench took me nearly four hours without clear instructions."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Tell me about it! My partner and I spent all Tuesday afternoon trying to align the mirrors."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "Tell me about it! My partner and I spent all Tuesday afternoon",
+    "questions": [
+      {
+        "id": "list-a-46-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Agreement Expression (Tell Me About It)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-46",
+        "evidenceQuote": "Tell me about it! My partner and I spent all Tuesday afternoon",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "She needs the man to explain laser safety rules to her.",
+          "B": "She already wrote clearer calibration instructions on Tuesday.",
+          "C": "Her partner finished aligning all mirrors in under ten minutes.",
+          "D": "She strongly agrees because she had the exact same frustrating struggle."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Agreement Idiom (Modul 8): \"Tell me about it!\" pada percakapan santai berarti \"Betul sekali / Saya tahu persis rasanya karena pernah mengalaminya!\".",
+          "correctReason": "(D) tepat menjelaskan rasa senasib wanita tersebut yang juga menghabiskan sepanjang Selasa sore meluruskan cermin laser.",
+          "whyWrong": {
+            "A": "(A) jebakan harfiah frasa \"Tell me about it\" seolah meminta penjelasan.",
+            "B": "(B) penulisan panduan baru tidak disebutkan.",
+            "C": "(C) mereka menghabiskan seluruh Selasa sore, bukan kurang dari 10 menit."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-47",
+    "part": "A",
+    "title": "Part A #47: Museum Restoration Exhibit",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Negative Frequency (Seldom)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Are visitors allowed to examine the medieval illuminated manuscripts under bright desk lamps?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Curators seldom permit bright light near parchment, so only soft fiber-optic lighting is used."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man say about illuminated manuscripts?"
+      }
+    ],
+    "keyEvidenceText": "Curators seldom permit bright light near parchment",
+    "questions": [
+      {
+        "id": "list-a-47-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Negative Frequency (Seldom)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-47",
+        "evidenceQuote": "seldom permit bright light near parchment",
+        "prompt": "What does the man say about illuminated manuscripts?",
+        "options": {
+          "A": "Curators frequently inspect them under intense sunlight.",
+          "B": "They are almost never exposed to bright light during display.",
+          "C": "Visitors often sell fiber-optic lamps at the museum desk.",
+          "D": "Medieval books hold up best under heavy heat lamps."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Negative Adverb \"Seldom\" (Modul 8): Kata \"seldom\" / \"rarely\" / \"hardly\" bermakna hampir tidak pernah.",
+          "correctReason": "(B) memparafrasekan tepat kata \"seldom permit bright light\" menjadi hampir tidak pernah terpapar cahaya terang.",
+          "whyWrong": {
+            "A": "(A) \"frequently\" bertentangan dengan \"seldom\".",
+            "C": "(C) jebakan bunyi/kata \"sell\" mirip \"seldom\" dan salah kait \"fiber-optic\".",
+            "D": "(D) cahaya terang/panas justru dihindari kurator."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-48",
+    "part": "A",
+    "title": "Part A #48: Departmental Copier Paper",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Phrasal Verb (Run Out Of)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Could I print thirty copies of the quiz on the linguistics department copier right now?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Sorry, we ran out of legal-size paper an hour ago, and supplies won’t arrive until noon."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Why cannot the man print his quizzes immediately?"
+      }
+    ],
+    "keyEvidenceText": "we ran out of legal-size paper an hour ago",
+    "questions": [
+      {
+        "id": "list-a-48-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Phrasal Verb (Run Out Of)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-48",
+        "evidenceQuote": "ran out of legal-size paper an hour ago",
+        "prompt": "Why cannot the man print his quizzes immediately?",
+        "options": {
+          "A": "Supplies already arrived before noon yesterday.",
+          "B": "Someone ran outside with the broken copier machine.",
+          "C": "Printing thirty quizzes is illegal in the linguistics hall.",
+          "D": "The department currently has no paper of the needed size."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Phrasal Verb Part A (Modul 8): \"run out of\" berarti kehabisan persediaan; hindari bunyi/makna \"ran outside\" atau kata \"illegal\" vs \"legal-size\".",
+          "correctReason": "(D) menjelaskan tepat bahwa departemen kehabisan kertas ukuran legal sejam lalu dan pasokan baru datang siang.",
+          "whyWrong": {
+            "A": "(A) pasokan belum tiba hingga tengah hari (\"won’t arrive until noon\").",
+            "B": "(B) jebakan makna harfiah \"ran out\" sebagai berlari keluar.",
+            "C": "(C) \"legal-size\" adalah nama ukuran kertas, bukan larangan hukum (\"illegal\")."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-49",
+    "part": "A",
+    "title": "Part A #49: Observatory Weather Watch",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Modal Deduction (Must Have)",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Look at the observatory dome roof—it’s completely shut even though the night sky just cleared!"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Humidity sensors must have detected coastal fog rolling in near the ridge."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the man think caused the dome roof to close?"
+      }
+    ],
+    "keyEvidenceText": "Humidity sensors must have detected coastal fog",
+    "questions": [
+      {
+        "id": "list-a-49-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Modal Deduction (Must Have)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-49",
+        "evidenceQuote": "Humidity sensors must have detected coastal fog",
+        "prompt": "What does the man think caused the dome roof to close?",
+        "options": {
+          "A": "The sensors must be cleaned with fresh ocean water.",
+          "B": "Staff forgot to unlock the dome before sunset.",
+          "C": "Excessive moisture from approaching fog triggered automated sensors.",
+          "D": "Clear night skies automatically shut the steel roof."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Modal of Logical Deduction (Modul 8): \"must have + V3\" menyatakan dugaan terkuat atas peristiwa yang baru saja terjadi.",
+          "correctReason": "(C) memparafrasekan tepat dugaan pria bahwa sensor kelembapan mendeteksi kabut pantai di dekat punggung bukit.",
+          "whyWrong": {
+            "A": "(A) tidak membahas pembersihan sensor dengan air laut.",
+            "B": "(B) penutupan diduga dipicu oleh sensor kelembapan, bukan lupa membuka kunci.",
+            "D": "(D) langit cerah seharusnya ideal untuk membuka kubah, penutupan justru disebabkan ancaman kabut lembap."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-50",
+    "part": "A",
+    "title": "Part A #50: Seminar Participation Grade",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Conditional (\"Unless...\")",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Can students pass the senior history seminar on exam scores alone?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Not here—unless you lead at least two weekly primary-source discussions, your final grade drops automatically."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman mean?"
+      }
+    ],
+    "keyEvidenceText": "unless you lead at least two weekly primary-source discussions, your final grade drops automatically.",
+    "questions": [
+      {
+        "id": "list-a-50-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Conditional (\"Unless...\")",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-50",
+        "evidenceQuote": "unless you lead at least two weekly primary-source discussions",
+        "prompt": "What does the woman mean?",
+        "options": {
+          "A": "Students must lead two discussions or face an automatic grade reduction.",
+          "B": "High exam scores exempt students from leading discussions.",
+          "C": "Leading discussions lowers final grades automatically.",
+          "D": "Only two students in the seminar read primary sources."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Unless = If Not (Modul 8): Klausa \"unless you lead...\" berarti \"jika tidak memimpin minimal dua diskusi, nilai akhir otomatis turun\".",
+          "correctReason": "(A) menyatakan syarat wajib memimpin minimal dua diskusi agar nilai akhir tidak otomatis turun.",
+          "whyWrong": {
+            "B": "(B) ia menjawab \"Not here\" (nilai ujian saja tidak cukup).",
+            "C": "(C) kebalikan: JUSTU jika tidak memimpin diskusi nilai akan turun.",
+            "D": "(D) angka dua merujuk pada jumlah sesi diskusi minimal per mahasiswa."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-51",
+    "part": "A",
+    "title": "Part A #51: Choir Rehearsal Location",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Similar Sounds & Correction",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "We’re still meeting in the chapel basement for tonight’s choir rehearsal, right?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Actually, acoustic painters are varnishing the pews downstairs, so we’re singing in Recital Hall B upstairs."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Where will tonight’s choir rehearsal take place?"
+      }
+    ],
+    "keyEvidenceText": "so we’re singing in Recital Hall B upstairs.",
+    "questions": [
+      {
+        "id": "list-a-51-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Similar Sounds & Correction",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-51",
+        "evidenceQuote": "singing in Recital Hall B upstairs",
+        "prompt": "Where will tonight’s choir rehearsal take place?",
+        "options": {
+          "A": "Inside the chapel basement near the painters",
+          "B": "Inside a furniture varnish shop",
+          "C": "Outside near the delivery vans",
+          "D": "In an upstairs recital hall"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Location Switch & Second Speaker Focus (Modul 8): Abaikan lokasi lama di pertanyaan pembicara pertama dan tangkap lokasi pengganti dari pembicara kedua.",
+          "correctReason": "(D) tepat mengikuti keterangan akhir pria bahwa latihan dipindahkan ke Recital Hall B di lantai atas.",
+          "whyWrong": {
+            "A": "(A) ruang bawah tanah justru sedang dipernis bangkunya.",
+            "B": "(B) tidak pindah ke bengkel cat.",
+            "C": "(C) jebakan bunyi mirip antara \"varnishing\" dan \"vans\"."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-a-52",
+    "part": "A",
+    "title": "Part A #52: Economics Textbook Edition",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part A — Functional Difference Check",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Should I spend ninety dollars on the brand-new fourth edition, or can I borrow my brother’s third edition?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Dr. Cho told our section the chapters match identically, except five homework problems were renumbered at the back."
+      },
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "What does the woman imply about the third edition?"
+      }
+    ],
+    "keyEvidenceText": "the chapters match identically, except five homework problems were renumbered",
+    "questions": [
+      {
+        "id": "list-a-52-q1",
+        "category": "listening",
+        "subType": "listening_part_a",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part A — Functional Difference Check",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-a-52",
+        "evidenceQuote": "chapters match identically, except five homework problems were renumbered",
+        "prompt": "What does the woman imply about the third edition?",
+        "options": {
+          "A": "It is completely unusable because every chapter changed.",
+          "B": "Using the older edition is fine if the man checks the numbered homework questions.",
+          "C": "Dr. Cho requires buying the ninety-dollar fourth edition.",
+          "D": "Five chapters were removed from the back of the third edition."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Listening for Subtle Conditions (Modul 8): Gabungkan kesamaan isi bab (\"chapters match identically\") dan pengecualian kecil (\"except five homework problems...\").",
+          "correctReason": "(B) menyimpulkan dengan cermat bahwa edisi ke-3 milik kakaknya tetap bisa dipakai selama mengecek ulang penomoran 5 soal PR.",
+          "whyWrong": {
+            "A": "(A) isi semua bab justru identik sama (\"match identically\").",
+            "C": "(C) dosen justru menjelaskan kemiripan antar-edisi sehingga edisi lama masih layak.",
+            "D": "(D) yang berubah nomornya adalah lima soal pekerjaan rumah, bukan lima bab hilang."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-b-06",
+    "part": "B",
+    "title": "Part B #6: Archaeological Summer Field School",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part B — Summer Field Logistics",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to a conversation between an anthropology student and her field school director."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Professor Grant, I just got accepted into the June archaeological excavation team! Should I buy a full set of metal sieves and measuring tapes before departure?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_2",
+        "text": "Welcome aboard, Hannah. Hold off on buying heavy gear—the university storeroom supplies screening meshes, grid stakes, and optical levels for every trench. You only need sturdy hiking boots, a sun hat, and your own pointed masonry trowel."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "That saves me quite a bit of money! What does our daily digging schedule look like in desert heat?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_2",
+        "text": "To dodge peak afternoon temperatures, trenches open at five-thirty in the morning and wrap up by eleven-thirty sharp. After lunch and a short rest, we spend two cool hours indoors washing and numbering pottery shards in the catalog tent."
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Makes sense. Will we earn academic credit based strictly on our excavation journal?"
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_2",
+        "text": "Your daily stratigraphic field notes count for half the grade, and the other half comes from a clean artifact inventory report due the final Friday of camp."
+      }
+    ],
+    "keyEvidenceText": "daily stratigraphic field notes count for half the grade, and the other half comes from a clean artifact inventory report",
+    "questions": [
+      {
+        "id": "list-b-06-q1",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Equipment Requirement",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-06",
+        "evidenceQuote": "only need sturdy hiking boots, a sun hat, and your own pointed masonry trowel",
+        "prompt": "Which tool does Professor Grant advise Hannah to bring herself?",
+        "options": {
+          "A": "A pointed masonry trowel",
+          "B": "Heavy metal screening sieves",
+          "C": "Optical surveying levels",
+          "D": "Wooden trench grid stakes"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Part B Detail Contrast (Modul 8): Pisahkan alat berat yang disediakan gudang universitas dengan perlengkapan pribadi yang harus dibawa Hannah.",
+          "correctReason": "(A) sesuai ucapan Profesor Grant bahwa universitas menyediakan ayakan dan alat ukur optik, sedangkan Hannah cukup membawa sepatu bot, topi, dan sekop semen lancip.",
+          "whyWrong": {
+            "B": "(B) ayakan disediakan oleh gudang universitas (\"university storeroom supplies screening meshes\").",
+            "C": "(C) optical levels disediakan universitas.",
+            "D": "(D) grid stakes juga disediakan universitas."
+          }
+        }
+      },
+      {
+        "id": "list-b-06-q2",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Schedule Logic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-06",
+        "evidenceQuote": "dodge peak afternoon temperatures, trenches open at five-thirty in the morning and wrap up by eleven-thirty",
+        "prompt": "Why does outdoor excavation work conclude before noon each day?",
+        "options": {
+          "A": "The desert site permits digging only during rainstorms.",
+          "B": "Optical levels malfunction before eleven-thirty a.m.",
+          "C": "Working early morning hours avoids intense afternoon desert heat.",
+          "D": "Catalog tents remain locked until midnight."
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Cause-Effect Part B (Modul 8): Fokus pada frasa tujuan di awal jawaban dosen (\"To dodge peak afternoon temperatures...\").",
+          "correctReason": "(C) memparafrasekan tujuan penggalian pukul 05.30–11.30 yaitu menghindari puncak suhu panas gurun pada siang-sore hari.",
+          "whyWrong": {
+            "A": "(A) badai hujan tidak dibahas.",
+            "B": "(B) tidak ada kerusakan alat ukur optik.",
+            "D": "(D) tenda katalog justru dipakai sore hari setelah istirahat siang."
+          }
+        }
+      },
+      {
+        "id": "list-b-06-q3",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Afternoon Task",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-06",
+        "evidenceQuote": "washing and numbering pottery shards in the catalog tent",
+        "prompt": "What will team members do indoors after lunch and a rest?",
+        "options": {
+          "A": "Clean and label excavated pottery fragments",
+          "B": "Dig deeper afternoon test pits along the ridge",
+          "C": "Purchase fresh hiking boots in nearby towns",
+          "D": "Mail screening meshes back to campus"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Urutan Waktu Part B (Modul 8): Dengarkan aktivitas setelah makan siang (\"After lunch and a short rest...\").",
+          "correctReason": "(A) memparafrasekan tepat \"washing and numbering pottery shards\" (membersihkan dan memberi nomor katalog pecahan tembikar).",
+          "whyWrong": {
+            "B": "(B) parit penggalian sudah ditutup pukul 11.30.",
+            "C": "(C) tidak membahas membeli sepatu saat siang.",
+            "D": "(D) alat tetap dipakai selama perkemahan Juni."
+          }
+        }
+      },
+      {
+        "id": "list-b-06-q4",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Grading Breakdown",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-06",
+        "evidenceQuote": "daily stratigraphic field notes count for half the grade, and the other half comes from a clean artifact inventory report",
+        "prompt": "How will Hannah’s course grade for the field school be determined?",
+        "options": {
+          "A": "Solely on how many pottery shards she uncovers",
+          "B": "By a written multiple-choice exam taken after summer ends",
+          "C": "Equally between daily stratigraphic field notes and a final artifact report",
+          "D": "Strictly by attendance at five-thirty morning roll calls"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Detail Penutup Part B (Modul 8): Perhatikan pembagian bobot penilaian (\"half the grade... the other half...\") pada giliran akhir.",
+          "correctReason": "(C) tepat merangkum pembagian nilai 50:50 antara catatan lapangan stratigrafi harian dan laporan inventaris artefak pada Jumat terakhir.",
+          "whyWrong": {
+            "A": "(A) kuantitas temuan tidak menentukan nilai mutlak.",
+            "B": "(B) tidak ada ujian pilihan ganda pascamusim panas.",
+            "D": "(D) kehadiran pagi tidak disebut sebagai penentu tunggal nilai."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-b-07",
+    "part": "B",
+    "title": "Part B #7: Digital Archive Preservation Grant",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part B — Library Archive Project",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to a conversation between a campus archivist and a student research assistant."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Ms. Alvarez, I finished sorting the boxes of nineteenth-century student newspapers for our grant project. Should I feed the oldest issues into the high-speed sheet scanner now?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Whoa—definitely don’t run pre-1900 newsprint through a roller feeder, Trevor! Wood-pulp paper from that era turns fragile, so mechanical rollers will tear the edges right off. Place those fragile volumes flat under the overhead cradle camera instead."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Good catch! After photographing each page, should I immediately discard the original paper copies to free up basement storage?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "Never discard originals! Wrap each verified volume in acid-free archival folders and house them in Room 104’s humidity-regulated vault. Once your TIFF master scans are saved, run our optical text recognition software so historians can search names and dates by keyword."
+      },
+      {
+        "speaker": "Man",
+        "voiceRole": "male_1",
+        "text": "Will I have time to proofread every newspaper column by next week’s funding check-in?"
+      },
+      {
+        "speaker": "Woman",
+        "voiceRole": "female_1",
+        "text": "For Thursday’s grant review, just verify clear TIFF captures and clean keyword indexing for the 1885 to 1892 issues—full column proofreading happens next month."
+      }
+    ],
+    "keyEvidenceText": "Place those fragile volumes flat under the overhead cradle camera instead.",
+    "questions": [
+      {
+        "id": "list-b-07-q1",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Handling Fragile Media",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-07",
+        "evidenceQuote": "Wood-pulp paper from that era turns fragile, so mechanical rollers will tear the edges",
+        "prompt": "Why must Trevor avoid using the high-speed sheet scanner on pre-1900 newspapers?",
+        "options": {
+          "A": "The high-speed scanner takes blurred color photographs only.",
+          "B": "Sheet scanners cannot save files onto campus hard drives.",
+          "C": "Pre-1900 newspapers are written on metal plates that jam rollers.",
+          "D": "Brittle wood-pulp pages could be ripped apart by mechanical rollers."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Warning & Reason Part B (Modul 8): Tangkap reaksi korektif pustakawan arsip di awal percakapan (\"definitely don’t run... turns fragile...\").",
+          "correctReason": "(D) tepat memparafrasekan bahwa kertas bubur kayu abad ke-19 sudah rapuh sehingga rol mekanis dapat merobek tepian halaman.",
+          "whyWrong": {
+            "A": "(A) alasannya risiko kerusakan fisik kertas rapuh, bukan hasil foto buram.",
+            "B": "(B) kendalanya kerusakan fisik bahan arsip.",
+            "C": "(C) koran lama berbahan bubur kayu (\"wood-pulp paper\"), bukan pelat logam."
+          }
+        }
+      },
+      {
+        "id": "list-b-07-q2",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Storage Procedure",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-07",
+        "evidenceQuote": "acid-free archival folders and house them in Room 104’s humidity-regulated vault",
+        "prompt": "What must be done with the original nineteenth-century newspapers after photography?",
+        "options": {
+          "A": "Shred and recycle them to clear basement shelf space",
+          "B": "Store them inside acid-free folders within a humidity-controlled vault",
+          "C": "Ship them permanently to off-campus grant offices",
+          "D": "Display them uncovered beside high-speed rollers"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Detail Pelestarian (Modul 8): Perhatikan penekanan tegas \"Never discard originals!\" diikuti instruksi penyimpanan yang benar.",
+          "correctReason": "(B) tepat merangkum prosedur pembungkusan dalam map bebas asam dan penyimpanan di ruang arsip Ruang 104 dengan pengatur kelembapan.",
+          "whyWrong": {
+            "A": "(A) Ms. Alvarez melarang keras membuang dokumen asli (\"Never discard originals!\").",
+            "C": "(C) disimpan di Ruang 104 kampus, bukan dikirim ke luar.",
+            "D": "(D) dibungkus map bebas asam di ruang terkontrol."
+          }
+        }
+      },
+      {
+        "id": "list-b-07-q3",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Digital Workflow Purpose",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-07",
+        "evidenceQuote": "optical text recognition software so historians can search names and dates by keyword",
+        "prompt": "Why does Ms. Alvarez ask Trevor to run optical text recognition software on the TIFF scans?",
+        "options": {
+          "A": "To compress file sizes below one megabyte",
+          "B": "To erase faded nineteenth-century ink stains automatically",
+          "C": "To allow researchers to search historical names and dates by keyword",
+          "D": "To adjust humidity levels inside Room 104"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Tujuan Langkah Teknis (Modul 8): Perhatikan frasa tujuan \"so historians can...\" di bagian tengah dialog.",
+          "correctReason": "(C) sesuai langsung dengan fungsi OCR agar sejarawan dapat mencari nama dan tanggal lewat kata kunci.",
+          "whyWrong": {
+            "A": "(A) kompresi file tidak dibahas.",
+            "B": "(B) penghapusan noda tinta tidak disebutkan.",
+            "D": "(D) perangkat lunak OCR mengolah teks pindaian, bukan mengatur kelembapan ruangan."
+          }
+        }
+      },
+      {
+        "id": "list-b-07-q4",
+        "category": "listening",
+        "subType": "listening_part_b",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part B — Immediate Milestone",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-b-07",
+        "evidenceQuote": "verify clear TIFF captures and clean keyword indexing for the 1885 to 1892 issues",
+        "prompt": "What priority must Trevor complete before Thursday’s grant review?",
+        "options": {
+          "A": "Check image clarity and keyword indexing for the 1885–1892 volumes",
+          "B": "Proofread every single column across all twentieth-century issues",
+          "C": "Repair broken gears inside the high-speed roller scanner",
+          "D": "Clear every storage box out of the basement"
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Target Jangka Pendek Penutup (Modul 8): Bedakan target Kamis depan (1885–1892 TIFF & indexing) dengan bulan depan (proofreading penuh).",
+          "correctReason": "(A) sesuai arahan penutup Ms. Alvarez untuk tinjauan dana hari Kamis: memastikan kejelasan pindaian TIFF dan indeks kata kunci edisi 1885–1892.",
+          "whyWrong": {
+            "B": "(B) koreksi baca penuh baru dijadwalkan bulan depan.",
+            "C": "(C) scanner rol memang tidak dipakai untuk koran pra-1900.",
+            "D": "(D) pengosongan gudang total bukan syarat tinjauan dana."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-c-06",
+    "part": "C",
+    "title": "Part C #6: Atmospheric Rivers and Precipitation",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part C — Meteorology Lecture",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to part of a lecture in a meteorology seminar."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "When winter storms sweep across North America’s Pacific Coast, meteorologists frequently issue advisories about \"atmospheric rivers.\" Picture a narrow, fast-moving corridor of concentrated water vapor flowing miles above the ocean—stretching roughly four hundred kilometers wide yet thousands of kilometers long, carrying more water than the discharge at the mouth of the Amazon River."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "Most atmospheric rivers originate over warm tropical waters, where intense solar evaporation loads lower-altitude trade winds with abundant moisture. As mid-latitude storm systems pull this humid air plume northeastward across the cool Pacific, warm winds collide head-on with coastal mountain ranges such as the Cascades and the Sierra Nevada."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "Forced rapidly upward by steep terrain—a process known as orographic lift—the moist air expands and cools, condensing swiftly into torrential coastal rain and deep alpine snowpacks. In fact, weak-to-moderate atmospheric rivers supply nearly half of California’s annual fresh water, replenishing reservoirs and irrigation canals after dry summers."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "male_2",
+        "text": "However, when a stalled, high-intensity atmospheric river drops extreme rainfall onto saturated soils or existing snowpack for days, beneficial replenishment turns into destructive flash flooding and mudslides—highlighting why forecasters rely on ocean weather satellites to warn coastal towns days in advance."
+      }
+    ],
+    "keyEvidenceText": "Forced rapidly upward by steep terrain—a process known as orographic lift—the moist air expands and cools",
+    "questions": [
+      {
+        "id": "list-c-06-q1",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Main Topic",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-06",
+        "evidenceQuote": "narrow, fast-moving corridor of concentrated water vapor flowing miles above the ocean",
+        "prompt": "What is the main topic of the lecture?",
+        "options": {
+          "A": "Why the Amazon River empties faster than Pacific trade winds",
+          "B": "How atmospheric rivers form, produce coastal precipitation, and bring both water supply and flood hazards",
+          "C": "Techniques for building concrete reservoirs in the Sahara Desert",
+          "D": "Why alpine snowpacks prevent satellites from tracking Pacific clouds"
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Main Topic Part C (Modul 8): Rangkum gagasan pembuka hingga akhir kuliah: definisi sungai atmosfer, sumber uap tropis, pengangkatan orografis di pegunungan, serta dua sisi manfaat air vs bahaya banjir.",
+          "correctReason": "(B) mencakup mekanisme pembentukan, pemicu hujan/salju pegunungan, manfaat sumber air tawar, serta risiko banjir sungai atmosfer.",
+          "whyWrong": {
+            "A": "(A) Sungai Amazon hanya disebut sebagai pembanding volume debit air yang diangkut uap.",
+            "C": "(C) Gurun Sahara tidak dibahas.",
+            "D": "(D) satelit cuaca justru membantu melacak badai dan memperingatkan kota pantai."
+          }
+        }
+      },
+      {
+        "id": "list-c-06-q2",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Scale Analogy",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-06",
+        "evidenceQuote": "carrying more water than the discharge at the mouth of the Amazon River",
+        "prompt": "Why does the professor mention the Amazon River in paragraph one of the talk?",
+        "options": {
+          "A": "To trace where Pacific winter storms drop tropical mudslides",
+          "B": "To explain why California imports water directly from South America",
+          "C": "To argue that rivers flow faster above mountains than across continents",
+          "D": "To illustrate the immense volume of moisture transported inside an atmospheric river"
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Purpose of Example (Modul 8): Pahami alasan pemakaian perbandingan kuantitatif di segmen pembuka.",
+          "correctReason": "(D) tepat menggambarkan skala luar biasa kapasitas uap air yang mengalir di koridor sungai atmosfer dibanding debit sungai terbesar dunia.",
+          "whyWrong": {
+            "A": "(A) tidak membahas longsor di wilayah Amazon.",
+            "B": "(B) tidak ada impor air dari Amerika Selatan.",
+            "C": "(C) tidak membandingkan kecepatan aliran darat vs gunung."
+          }
+        }
+      },
+      {
+        "id": "list-c-06-q3",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Orographic Lift",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-06",
+        "evidenceQuote": "Forced rapidly upward by steep terrain—a process known as orographic lift",
+        "prompt": "What happens during \"orographic lift\" when humid air strikes coastal mountains?",
+        "options": {
+          "A": "Steep rocks absorb water vapor directly before clouds can form.",
+          "B": "Mountain walls force moist air upward, cooling it into heavy rain and mountain snow.",
+          "C": "Air warms up dramatically and stops all coastal precipitation.",
+          "D": "Trade winds turn backward toward the tropical ocean equator."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Definition in Lecture (Modul 8): Dengarkan penjelasan tepat sesudah tanda pisah pada istilah teknis \"orographic lift\".",
+          "correctReason": "(B) memparafrasekan proses udara lembap yang terdorong naik lereng terjal lalu mengembang, mendingin, dan mengembun menjadi hujan deras maupun salju pegunungan.",
+          "whyWrong": {
+            "A": "(A) hujan dan salju justru turun akibat pendinginan kondensasi.",
+            "C": "(C) udara mendingin (\"expands and cools\"), bukan memanas untuk menghentikan hujan.",
+            "D": "(D) aliran uap bergerak menuju pegunungan pantai Amerika Utara."
+          }
+        }
+      },
+      {
+        "id": "list-c-06-q4",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Dual Role Summary",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-06",
+        "evidenceQuote": "supply nearly half of California’s annual fresh water",
+        "prompt": "What contrast does the professor draw between moderate and stalled extreme atmospheric rivers?",
+        "options": {
+          "A": "Forecasters ignore moderate events because satellites track snow only.",
+          "B": "Moderate storms occur only in July, whereas extreme storms help fill empty canals safely.",
+          "C": "Extreme storms never touch saturated soils or coastal towns.",
+          "D": "Moderate events replenish critical water supplies, while stalled extreme storms trigger floods and mudslides."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Penutup Part C (Modul 8): Dengarkan keseimbangan dua sisi di segmen 3 dan 4 (\"In fact... However...\").",
+          "correctReason": "(D) tepat merangkum kontras kuliah: intensitas ringan–sedang memasok hampir separuh air tawar California, sedangkan aliran berintensitas tinggi yang macet memicu banjir bandang dan longsor.",
+          "whyWrong": {
+            "A": "(A) satelit membantu peramal memprediksi badai beberapa hari sebelumnya.",
+            "B": "(B) badai Pasifik ini terjadi pada musim dingin (\"winter storms\"), bukan Juli.",
+            "C": "(C) tanah jenuh air justru memperparah banjir dan membahayakan kota pantai."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "audioGroupId": "list-c-07",
+    "part": "C",
+    "title": "Part C #7: Standard Time Zones and Railroad Networks",
+    "moduleId": 8,
+    "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+    "topicTag": "Listening Part C — Infrastructure History Lecture",
+    "difficulty": "simulasi",
+    "source": "local_curated",
+    "turns": [
+      {
+        "speaker": "Narrator",
+        "voiceRole": "narrator",
+        "text": "Listen to part of a lecture in a history of technology course."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "Before the late nineteenth century, practically every town set its public clocks independently to local solar noon—meaning the moment the sun stood highest directly overhead. Because Earth rotates eastward, noon in Boston occurred roughly twelve minutes earlier than noon in New York City, creating hundreds of slightly different local town times."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "While stagecoaches and canal barges moved slowly enough that a few minutes scarcely mattered, rapid steam locomotives turned mismatched town clocks into both a scheduling nightmare and a safety hazard. By the 1870s, a single major railway terminal might display four separate station clocks showing different railroad company times—and sharing single-track routes across ambiguous local clocks risked head-on train collisions."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "After years of campaigning by Canadian railway engineer Sandford Fleming and American railroad superintendent William Allen, major North American rail lines cooperatively adopted four uniform one-hour standard time zones on November 18, 1883—an event newspapers nicknamed \"the Day of Two Noons\" because eastern towns reset clocks backward slightly at midday."
+      },
+      {
+        "speaker": "Professor",
+        "voiceRole": "female_1",
+        "text": "Notice that this continental system began not through federal legislation, but by practical agreement among private railway companies; the United States Congress did not formally codify standard time zones into federal law until 1918, thirty-five years later."
+      }
+    ],
+    "keyEvidenceText": "began not through federal legislation, but by practical agreement among private railway companies",
+    "questions": [
+      {
+        "id": "list-c-07-q1",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Pre-1883 Context",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-07",
+        "evidenceQuote": "set its public clocks independently to local solar noon",
+        "prompt": "Prior to the late nineteenth century, how did individual towns set their public clocks?",
+        "options": {
+          "A": "By synchronizing via federal telegraph lines from Washington",
+          "B": "By dividing continental territory into four equal hourly belts",
+          "C": "According to local solar noon when the sun stood directly overhead",
+          "D": "Strictly to match railway clocks in Boston terminals"
+        },
+        "correct": "C",
+        "explanation": {
+          "rule": "Aturan Urutan Part C (Modul 8): Soal pertama merujuk keterangan latar historis pada kalimat pembuka kuliah.",
+          "correctReason": "(C) tepat menyatakan kota-kota dulu menyetel jam publik secara mandiri berdasarkan tengah hari matahari lokal.",
+          "whyWrong": {
+            "A": "(A) hukum federal baru disahkan jauh sesudahnya (1918).",
+            "B": "(B) pembagian empat zona seragam baru diadopsi tahun 1883.",
+            "D": "(D) waktu Boston dan New York pun dahulu berbeda 12 menit."
+          }
+        }
+      },
+      {
+        "id": "list-c-07-q2",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Problem Caused by Railways",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-07",
+        "evidenceQuote": "sharing single-track routes across ambiguous local clocks risked head-on train collisions",
+        "prompt": "Why did mismatched local clocks become dangerous after steam railroads expanded?",
+        "options": {
+          "A": "Trains sharing single tracks risked collisions when operating on conflicting time schedules.",
+          "B": "Canal barges moved faster than telegraph signals across Boston.",
+          "C": "Station clocks stopped ticking whenever four trains arrived simultaneously.",
+          "D": "Railroad passengers refused to travel westward across New York."
+        },
+        "correct": "A",
+        "explanation": {
+          "rule": "Cause-Effect Detail (Modul 8): Fokus pada bahaya keselamatan kereta di segmen ke-2 kuliah.",
+          "correctReason": "(A) sesuai fakta bahwa jalur rel tunggal yang digunakan bersama di bawah jam lokal berbeda-beda berisiko memicu tabrakan kereta.",
+          "whyWrong": {
+            "B": "(B) tongkang kanal justru bergerak jauh lebih lambat dibanding lokomotif uap.",
+            "C": "(C) stasiun memajang empat jam terpisah dari perusahaan rel berbeda, bukan jam rusak berhenti berdetak.",
+            "D": "(D) penumpang tidak dibahas menolak bepergian."
+          }
+        }
+      },
+      {
+        "id": "list-c-07-q3",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Nickname Meaning",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-07",
+        "evidenceQuote": "eastern towns reset clocks backward slightly at midday",
+        "prompt": "Why did newspapers refer to November 18, 1883 as \"the Day of Two Noons\"?",
+        "options": {
+          "A": "Federal inspectors closed train stations at twelve o’clock for two days.",
+          "B": "Two engineers named Fleming and Allen disagreed on the same noon broadcast.",
+          "C": "Solar eclipses darkened the sky at noon across every terminal.",
+          "D": "Some towns experienced noon twice when clocks were shifted back around midday."
+        },
+        "correct": "D",
+        "explanation": {
+          "rule": "Detail Istilah Khusus (Modul 8): Dengarkan penjelasan penyebab julukan surat kabar di akhir segmen ke-3.",
+          "correctReason": "(D) tepat menjelaskan bahwa kota-kota di bagian timur memundurkan jarum jam sedikit saat tengah hari sehingga momen pukul 12 siang sempat terulang lagi.",
+          "whyWrong": {
+            "A": "(A) inspektur federal belum mengatur undang-undang waktu pada tahun 1883.",
+            "B": "(B) Fleming dan Allen justru sama-sama mengampanyekan penerapan zona standar tersebut.",
+            "C": "(C) gerhana matahari tidak pernah disebutkan."
+          }
+        }
+      },
+      {
+        "id": "list-c-07-q4",
+        "category": "listening",
+        "subType": "listening_part_c",
+        "moduleId": 8,
+        "moduleName": "Modul 8: Strategi Reading Comprehension & Listening",
+        "topicTag": "Listening Part C — Historical Contrast (1883 vs 1918)",
+        "difficulty": "simulasi",
+        "source": "local_curated",
+        "listeningGroupId": "list-c-07",
+        "evidenceQuote": "began not through federal legislation, but by practical agreement among private railway companies",
+        "prompt": "What key historical point does the professor emphasize at the conclusion of the lecture?",
+        "options": {
+          "A": "The U.S. Congress invented standard time zones in 1870 before railroads adopted them.",
+          "B": "Standard time zones originated from practical railway company cooperation long before federal law codified them.",
+          "C": "Private railroad companies fought Congress to return to solar noon in 1918.",
+          "D": "Canadian engineers rejected North American time zones until thirty-five years later."
+        },
+        "correct": "B",
+        "explanation": {
+          "rule": "Penutup Part C (Modul 8): Cermati kalimat penegas dosen (\"Notice that this continental system began not through...\") di akhir kuliah.",
+          "correctReason": "(B) tepat merangkum poin penutup: zona waktu standar dimulai lewat kesepakatan praktis perusahaan kereta swasta tahun 1883, jauh sebelum disahkan hukum federal Kongres AS tahun 1918.",
+          "whyWrong": {
+            "A": "(A) terbalik; perusahaan rel yang memulainya 35 tahun sebelum UU Kongres 1918.",
+            "C": "(C) UU tahun 1918 justru mengesahkan sistem zona standar secara resmi.",
+            "D": "(D) insinyur Kanada (Sandford Fleming) adalah penggerak utama sejak awal."
+          }
+        }
+      }
+    ]
   }
 ]
