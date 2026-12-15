@@ -279,16 +279,29 @@ function getDifficultyInstruction(difficulty: DifficultyLevel | 'campuran'): str
   return 'Tingkat kesulitan: variasi "dasar", "menengah", dan "simulasi" secara proporsional.';
 }
 
-function getStructureExamples(moduleIds: number[]): string {
+function getStructureExamples(
+  moduleIds: number[],
+  difficulty: DifficultyLevel | 'campuran'
+): string {
+  const isSimStyle = difficulty === 'simulasi' || difficulty === 'campuran';
+  const prioritizedPool = isSimStyle
+    ? [
+        ...ALL_STRUCTURE_QUESTIONS.filter(
+          (q) => q.source === 'local_udayana' || q.difficulty === 'simulasi'
+        ),
+        ...ALL_STRUCTURE_QUESTIONS,
+      ]
+    : ALL_STRUCTURE_QUESTIONS;
+
   const incSample =
-    ALL_STRUCTURE_QUESTIONS.find(
+    prioritizedPool.find(
       (q) => q.subType === 'incomplete_sentence' && moduleIds.includes(q.moduleId)
-    ) ?? ALL_STRUCTURE_QUESTIONS.find((q) => q.subType === 'incomplete_sentence');
+    ) ?? prioritizedPool.find((q) => q.subType === 'incomplete_sentence');
 
   const weSample =
-    ALL_STRUCTURE_QUESTIONS.find(
+    prioritizedPool.find(
       (q) => q.subType === 'written_expression' && moduleIds.includes(q.moduleId)
-    ) ?? ALL_STRUCTURE_QUESTIONS.find((q) => q.subType === 'written_expression');
+    ) ?? prioritizedPool.find((q) => q.subType === 'written_expression');
 
   const examples = [incSample, weSample].filter(Boolean).map((q) => ({
     subType: q!.subType,
@@ -304,8 +317,18 @@ function getStructureExamples(moduleIds: number[]): string {
   return JSON.stringify(examples, null, 2);
 }
 
-function getReadingExample(): string {
-  const sample = READING_PASSAGE_BUNDLES[0];
+function getReadingExample(difficulty: DifficultyLevel | 'campuran'): string {
+  const isSimStyle = difficulty === 'simulasi' || difficulty === 'menengah' || difficulty === 'campuran';
+  const sample =
+    (isSimStyle
+      ? READING_PASSAGE_BUNDLES.find(
+          (b) =>
+            (b.difficulty === 'simulasi' || b.difficulty === 'menengah') &&
+            b.paragraphs.length >= 3 &&
+            !/^\(\d+\)/.test(b.paragraphs[0]?.trim() ?? '')
+        )
+      : undefined) ?? READING_PASSAGE_BUNDLES[0];
+
   return JSON.stringify(
     {
       title: sample.title,
@@ -313,7 +336,7 @@ function getReadingExample(): string {
       topicTag: sample.topicTag,
       difficulty: sample.difficulty,
       paragraphs: sample.paragraphs.slice(0, 2),
-      questions: sample.questions.slice(0, 2).map((q) => ({
+      questions: sample.questions.slice(0, 3).map((q) => ({
         topicTag: q.topicTag,
         difficulty: q.difficulty,
         evidenceQuote: q.evidenceQuote ?? '',
@@ -373,6 +396,11 @@ export function buildStructurePrompt(
 ): BuiltGenerationPrompt {
   const allowedIds = config.moduleIds.filter((id) => id >= 1 && id <= 7);
   const effectiveIds = allowedIds.length > 0 ? allowedIds : [1, 2, 3, 4, 5, 6, 7];
+  const isSimStyle = config.difficulty === 'simulasi' || config.difficulty === 'campuran';
+  const ratioRule =
+    isSimStyle && count >= 4
+      ? 'Ikuti proporsi khas ujian TOEFL ITP / EPT resmi: ~35–40% "incomplete_sentence" (gaya Nomor 1–15) dan ~60–65% "written_expression" (gaya Nomor 16–40).'
+      : 'Seimbangkan antara "incomplete_sentence" (~50%) dan "written_expression" (~50%).';
 
   const userPrompt = `Buat TEPAT ${count} soal TOEFL Structure and Written Expression BARU dalam JSON sesuai skema.
 
@@ -381,21 +409,24 @@ ${resolveModulesContext({ ...config, moduleIds: effectiveIds })}
 
 ${getDifficultyInstruction(config.difficulty)}
 
-KETENTUAN KHUSUS FORMAT STRUCTURE:
+KETENTUAN KHUSUS FORMAT STRUCTURE (GAYA SOAL ASLI TOEFL ITP / EPT UDAYANA):
 1. Sebarkan jumlah soal secara adil lintas semua moduleId terpilih (${effectiveIds.join(', ')}).
-2. Seimbangkan antara "incomplete_sentence" (~50%) dan "written_expression" (~50%).
-3. Untuk "incomplete_sentence":
+2. ${ratioRule}
+3. Gunakan kalimat akademik ringkas-padat (10–22 kata) berlatar sains alam, sejarah, seni, arkeologi, geologi, atau ekonomi — hindari kalimat terlalu bertele-tele.
+4. Untuk "incomplete_sentence":
    - Sertakan tepat satu penanda rumpang "______" di dalam "prompt".
+   - Fokuskan rumpang pada penguasaan struktur inti khas ITP (misal: artikel a/an, auxiliary pembanding "than ... do", pola "Verb + O + to V1", urutan "Adv + Adj + Noun", preposisi kolokasi, atau klausa hasil "so ... that S + V").
    - Pastikan HANYA 1 opsi (A/B/C/D) yang benar secara tata bahasa; dilarang menaruh dua bentuk yang sama-sama gramatikal (mis. "Although" vs "Even though", atau "working" vs "who work" secara bersamaan).
    - "explanation.correction" WAJIB identik dengan kalimat "prompt" setelah "______" diganti dengan teks opsi "correct".
-4. Untuk "written_expression":
+5. Untuk "written_expression":
    - WAJIB menyisipkan 4 segmen bergaris bawah dengan format PERSIS [[A|kata/frasa]], [[B|kata/frasa]], [[C|kata/frasa]], [[D|kata/frasa]] secara berurutan A, B, C, D di dalam "prompt", dan "options.A..D" harus PERSIS sama dengan segmennya.
+   - Rancang kesalahan autentik khas Nomor 16–40 ITP: redundant pronoun subject, S-V agreement lintas frasa preposisi / "species" / gerund subject, word form keliru setelah modal / "to" / "the ... of", noun adjunct jamak, paralelisme gerund/infinitive/participle yang patah, modal + V2/V-ing keliru, atau perbandingan/determiner ganda ("as smaller than", "the other" umum).
    - WAJIB ada TEPAT SATU segmen (yaitu segmen "correct") yang SENGAJA SALAH secara tata bahasa TOEFL di dalam "prompt", sedangkan ke-3 segmen lainnya WAJIB sudah 100% benar secara gramatikal. DILARANG menulis kalimat yang sudah benar semua!
    - Kesalahan harus bisa diperbaiki hanya dengan mengubah/menghapus satu segmen "correct" tanpa merusak segmen lainnya. "explanation.correction" WAJIB berbeda dari "prompt" polos dan memperbaiki segmen "correct".
-5. Pastikan 3 pilihan pengecoh di "whyWrong" dijelaskan spesifik dan TIDAK pernah mengakui pengecoh "incomplete_sentence" sebagai jawaban benar.
+6. Pastikan 3 pilihan pengecoh di "whyWrong" dijelaskan spesifik dan TIDAK pernah mengakui pengecoh "incomplete_sentence" sebagai jawaban benar.
 
 CONTOH REFERENSI POLA & KUALITAS LOKAL:
-${getStructureExamples(effectiveIds)}
+${getStructureExamples(effectiveIds, config.difficulty)}
 
 ${formatAvoidSection(options)}`.trim();
 
@@ -418,15 +449,19 @@ ${resolveModulesContext({ ...config, moduleIds: [8] })}
 
 ${getDifficultyInstruction(config.difficulty)}
 
-KETENTUAN KHUSUS READING COMPREHENSION:
+KETENTUAN KHUSUS READING COMPREHENSION (GAYA SOAL ASLI TOEFL ITP / EPT UDAYANA):
 1. Gunakan moduleId: 8.
-2. Tulis bacaan akademik orisinal bertema sains, sejarah, seni, geografi, atau psikologi sebanyak 3–4 paragraf (~240–340 kata total). Awali setiap kalimat penting dengan nomor kalimat berurutan misal "(1) ...", "(2) ..." atau paragraf akademik yang jelas agar mudah dirujuk.
-3. Buat TEPAT ${questionCount} pertanyaan berbahasa Inggris yang mencakup variasi tipe soal modul 8: Main Idea / Topic, Vocabulary in Context, Factual Detail / NOT-EXCEPT, Pronoun Reference, Inference, dan Author's Purpose.
-4. SEMUA pertanyaan WAJIB 100% dapat dijawab dari teks bacaan baru tersebut.
-5. Untuk setiap soal, isi "evidenceQuote" dengan kutipan frasa/kalimat PERSIS (verbatim) yang muncul di dalam salah satu elemen "paragraphs" sehingga dapat disorot otomatis di UI.
+2. Tulis bacaan akademik ensiklopedis orisinal bertema sains, geologi, sejarah sosial, seni/musik, atau antropologi sebanyak 3–4 paragraf (~240–360 kata total). Tulis paragraf alami TANPA awalan nomor kalimat "(1)", "(2)" karena antarmuka otomatis menyajikan baris bernomor.
+3. Buat TEPAT ${questionCount} pertanyaan berbahasa Inggris dengan komposisi autentik TOEFL ITP:
+   - 1 soal Main Idea / Mainly Discuss ("What does this passage mainly discuss?" / "What is the main topic of this passage?").
+   - ~35% soal Vocabulary in Context ("The word \"X\" in line N is closest in meaning to" atau "In line N, the phrase \"X\" is closest in meaning to") dengan 4 opsi kata/frasa singkat berkategori kelas kata identik.
+   - ~35% soal Factual Detail ("According to the passage...", plus minimal 1 tipe "NOT" / "EXCEPT" jika jumlah soal >= 6) yang jawaban benarnya wajib berupa PARAFRASE akurat (bukan salinan kata mentah).
+   - ~15–20% soal Inference ("The author of the passage implies that..." / "It can be inferred from the passage that...") dan 0–1 soal Pronoun/Phrase Reference ("The word \"it\" in line N refers to").
+4. SEMUA pertanyaan WAJIB 100% dapat dijawab dari teks bacaan baru tersebut. Untuk soal yang merujuk baris ("in line N"), pastikan kata target ("X") memang tertulis PERSIS di bacaan — validator sistem akan ikut menyelaraskan nomor baris akhir secara otomatis.
+5. Untuk setiap soal, isi "evidenceQuote" dengan kutipan frasa/kalimat PERSIS (verbatim) sepanjang >= 6 karakter dari salah satu elemen "paragraphs" yang memuat pembuktian jawaban (dan kata target bila soalnya merujuk baris) agar sorotan teks bekerja di UI.
 
 CONTOH REFERENSI POLA & KUALITAS LOKAL:
-${getReadingExample()}
+${getReadingExample(config.difficulty)}
 
 ${formatAvoidSection(options)}`.trim();
 

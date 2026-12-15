@@ -293,12 +293,16 @@ function validateSemanticConsistency(params: {
       const afterWords = unbracketedAfter ? unbracketedAfter.split(' ').slice(0, 2) : [];
       const targetNorm = normalizeText(targetMatch[1]);
       const localWindow = [...beforeWords, targetNorm, ...afterWords].filter(Boolean).join(' ');
+      const escapedWindow = localWindow.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const windowBoundaryRe = new RegExp(`(?:^|\\s)${escapedWindow}(?:$|\\s)`);
 
       if (
         (localWindow.split(' ').length >= 3 &&
           (beforeWords.length > 0 || afterWords.length > 0) &&
-          normCorr.includes(localWindow)) ||
-        (targetMatch.index === 0 && targetNorm && normCorr.startsWith(`${targetNorm} `))
+          windowBoundaryRe.test(normCorr)) ||
+        (targetMatch.index === 0 &&
+          targetNorm &&
+          new RegExp(`^${targetNorm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s`).test(normCorr))
       ) {
         return `Segmen [${correct}] pada Written Expression tidak diperbaiki pada kalimat koreksi.`;
       }
@@ -382,6 +386,154 @@ function checkQuoteInCorpus(quote: string | undefined, corpus: string): string |
     }
   }
   return undefined;
+}
+
+function escapeRegex(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function pickSingleLineEvidence(
+  quote: string | undefined,
+  lines: string[],
+  corpus: string
+): string | undefined {
+  const safe = checkQuoteInCorpus(quote, corpus);
+  if (!safe) return undefined;
+  const lower = safe.toLowerCase();
+  if (lines.some((l) => l.toLowerCase().includes(lower))) {
+    return safe;
+  }
+  const words = safe.trim().split(/\s+/);
+  for (let len = words.length - 1; len >= 2; len--) {
+    for (let start = 0; start + len <= words.length; start++) {
+      const sub = words.slice(start, start + len).join(' ');
+      if (sub.length >= 6 && lines.some((l) => l.toLowerCase().includes(sub.toLowerCase()))) {
+        return sub;
+      }
+    }
+  }
+  return safe;
+}
+
+function findPreferredLineIndices(quote: string | undefined, lines: string[]): Set<number> {
+  const preferred = new Set<number>();
+  if (!quote) return preferred;
+  const qLower = quote.trim().toLowerCase();
+  if (qLower.length < 4) return preferred;
+
+  for (let span = 1; span <= 3; span++) {
+    for (let i = 0; i <= lines.length - span; i++) {
+      const windowText = lines.slice(i, i + span).join(' ').toLowerCase();
+      if (windowText.includes(qLower)) {
+        for (let k = i; k < i + span; k++) preferred.add(k);
+        return preferred;
+      }
+    }
+  }
+  return preferred;
+}
+
+function findExactLineForTerm(
+  term: string,
+  lines: string[],
+  preferredIndices: Set<number>,
+  guessedLine?: number
+): number | null {
+  const cleanTerm = term.replace(/^[.,;:!?'"“”]+|[.,;:!?'"“”]+$/g, '').trim();
+  if (!cleanTerm) return null;
+
+  const escaped = escapeRegex(cleanTerm);
+  const boundaryRe = new RegExp(`(?:^|[^a-z0-9])${escaped}(?:$|[^a-z0-9])`, 'i');
+  const matches: number[] = [];
+
+  lines.forEach((line, idx) => {
+    if (boundaryRe.test(line)) matches.push(idx);
+  });
+
+  if (matches.length === 0) {
+    const subLower = cleanTerm.toLowerCase();
+    lines.forEach((line, idx) => {
+      if (line.toLowerCase().includes(subLower)) matches.push(idx);
+    });
+  }
+
+  if (matches.length === 0) return null;
+
+  const inEvidence = matches.filter((idx) => preferredIndices.has(idx));
+  const candidates = inEvidence.length > 0 ? inEvidence : matches;
+
+  if (guessedLine !== undefined && guessedLine >= 1) {
+    const targetIdx = guessedLine - 1;
+    let best = candidates[0];
+    let bestDist = Math.abs(best - targetIdx);
+    for (const c of candidates.slice(1)) {
+      const d = Math.abs(c - targetIdx);
+      if (d < bestDist) {
+        best = c;
+        bestDist = d;
+      }
+    }
+    return best + 1;
+  }
+
+  return candidates[0] + 1;
+}
+
+function alignReadingQuestionLineNumbers(
+  prompt: string,
+  rule: string,
+  correctReason: string,
+  evidenceQuote: string | undefined,
+  lines: string[]
+): { prompt: string; rule: string; correctReason: string } {
+  if (lines.length === 0) return { prompt, rule, correctReason };
+
+  const preferredIndices = findPreferredLineIndices(evidenceQuote, lines);
+  const replacements: Array<{ from: number; to: number }> = [];
+
+  let nextPrompt = prompt.replace(
+    /("([^"]{1,60})"\s+(?:in|on)\s+)(line\s+(\d+)|the\s+last\s+line)\b/gi,
+    (full, prefix: string, term: string, lineRef: string, numStr?: string) => {
+      const guessed = numStr ? Number(numStr) : lines.length;
+      const actual = findExactLineForTerm(term, lines, preferredIndices, guessed);
+      if (!actual) return full;
+      if (/the\s+last\s+line/i.test(lineRef)) {
+        if (actual === lines.length) return full;
+        replacements.push({ from: lines.length, to: actual });
+        return `${prefix}line ${actual}`;
+      }
+      if (actual !== guessed) {
+        replacements.push({ from: guessed, to: actual });
+        return `${prefix}line ${actual}`;
+      }
+      return full;
+    }
+  );
+
+  nextPrompt = nextPrompt.replace(
+    /\b([Ii]n\s+line\s+)(\d+)((?:,|\s)+\s*the\s+(?:word|phrase)\s+"([^"]{1,60})")/g,
+    (full, prefix: string, numStr: string, suffix: string, term: string) => {
+      const guessed = Number(numStr);
+      const actual = findExactLineForTerm(term, lines, preferredIndices, guessed);
+      if (!actual || actual === guessed) return full;
+      replacements.push({ from: guessed, to: actual });
+      return `${prefix}${actual}${suffix}`;
+    }
+  );
+
+  let nextRule = rule;
+  let nextCorrectReason = correctReason;
+  for (const { from, to } of replacements) {
+    const refRe = new RegExp(`\\b(line|baris)\\s+${from}\\b`, 'gi');
+    nextRule = nextRule.replace(refRe, `$1 ${to}`);
+    nextCorrectReason = nextCorrectReason.replace(refRe, `$1 ${to}`);
+  }
+
+  return {
+    prompt: nextPrompt,
+    rule: nextRule,
+    correctReason: nextCorrectReason,
+  };
 }
 
 export function validateStructureOutput(
@@ -532,6 +684,7 @@ export function validateReadingOutput(
   }
 
   const passageId = makeId('ai_read_p');
+  const numberedLines = formatParagraphsToNumberedLines(rawBundle.paragraphs);
   // Scope question-level dedup to the current passage so standard stems ("What is the main topic...") across different passages are never rejected
   const seenPromptsInPassage = new Set<string>();
   const validatedQuestions: BaseQuestion[] = [];
@@ -559,7 +712,14 @@ export function validateReadingOutput(
       };
     }
 
-    const safeEvidence = checkQuoteInCorpus(q.evidenceQuote, fullCorpus);
+    const safeEvidence = pickSingleLineEvidence(q.evidenceQuote, numberedLines, fullCorpus);
+    const aligned = alignReadingQuestionLineNumbers(
+      q.prompt.trim(),
+      q.explanation.rule.trim(),
+      q.explanation.correctReason.trim(),
+      q.evidenceQuote ?? safeEvidence,
+      numberedLines
+    );
 
     const normalizedQ: BaseQuestion = {
       id: makeId(`ai_read_q_${idx + 1}`),
@@ -572,7 +732,7 @@ export function validateReadingOutput(
       source: 'ai_generated',
       readingPassageId: passageId,
       evidenceQuote: safeEvidence,
-      prompt: q.prompt.trim(),
+      prompt: aligned.prompt,
       options: {
         A: q.options.A.trim(),
         B: q.options.B.trim(),
@@ -581,8 +741,8 @@ export function validateReadingOutput(
       },
       correct: q.correct,
       explanation: {
-        rule: q.explanation.rule.trim(),
-        correctReason: q.explanation.correctReason.trim(),
+        rule: aligned.rule,
+        correctReason: aligned.correctReason,
         whyWrong: q.explanation.whyWrong,
       },
     };
@@ -599,7 +759,7 @@ export function validateReadingOutput(
       requestedDifficulty === 'campuran' ? rawBundle.difficulty : requestedDifficulty,
     source: 'ai_generated',
     paragraphs: rawBundle.paragraphs.map((p) => p.trim()),
-    numberedLines: formatParagraphsToNumberedLines(rawBundle.paragraphs),
+    numberedLines,
     questions: validatedQuestions,
   };
 

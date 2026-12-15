@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import { ProgressBackupControls } from '@/components/dashboard/ProgressBackupControls';
 import { RecentSessionsSection } from '@/components/dashboard/RecentSessionsSection';
-import { getBankCountsByCategory } from '@/data/bank';
+import { getBankCountsByCategory, READING_PASSAGE_BUNDLES } from '@/data/bank';
 import { MODULES_DATA } from '@/data/modules';
 import { buildDashboardAnalytics, readProgressDb } from '@/lib/storage/progress-repo';
 
@@ -47,7 +47,7 @@ const CATEGORY_CARDS = [
       'Latihan bacaan akademik TOEFL ITP dengan penomoran baris, strategi Question-First Scanning, dan soal terintegrasi.',
     icon: BookOpen,
     accent: 'border-emerald-200 bg-emerald-50/60 text-emerald-800',
-    badgeSuffix: '6 Bacaan • Aktif',
+    badgeSuffix: `${READING_PASSAGE_BUNDLES.length} Bacaan • Aktif`,
   },
 ];
 

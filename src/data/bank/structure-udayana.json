@@ -2278,5 +2278,1165 @@
       },
       "correction": "Of the four alpine passes surveyed by highway engineers in 1924, Rogers Pass proved to be the most treacherous during heavy February blizzards."
     }
+  },
+  {
+    "id": "asli-str-q1",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Indefinite Article (a vs. an)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Tourism is ______ leading source of income for many coastal communities.",
+    "options": {
+      "A": "a",
+      "B": "an",
+      "C": "then",
+      "D": "none"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 5 (Articles): Kata benda tunggal yang dapat dihitung (\"leading source\") yang disebut secara umum membutuhkan artikel tak tentu \"a\" (bunyi konsonan /l/).",
+      "correctReason": "(A) \"a\" tepat mendahului frasa benda tunggal \"leading source\" karena kata sifat pertamanya (\"leading\") diawali bunyi konsonan.",
+      "whyWrong": {
+        "B": "(B) \"an\" hanya dipakai di depan kata yang diawali bunyi vokal (a, i, u, e, o), bukan bunyi /l/.",
+        "C": "(C) \"then\" adalah kata keterangan waktu/urutan, bukan artikel penjelas kata benda.",
+        "D": "(D) \"none\" adalah pronoun (\"tidak ada satu pun\"), tidak dapat berdiri di antara \"is\" dan frasa benda tunggal \"leading source\"."
+      },
+      "correction": "Tourism is a leading source of income for many coastal communities."
+    }
+  },
+  {
+    "id": "asli-str-q2",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Comparison & Parallel Auxiliary (do)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Although thunder and lightning are produced at the same time, light waves travel faster ______, so we see the lightning before we hear the thunder.",
+    "options": {
+      "A": "than sound waves do",
+      "B": "than sound waves are",
+      "C": "do sound waves",
+      "D": "sound waves"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 6 (Comparison): Pada perbandingan kata kerja aktif (\"travel faster\"), kata bantu pengganti yang sejajar di klausa pembanding \"than...\" adalah \"do/does/did\", bukan \"are\".",
+      "correctReason": "(A) \"than sound waves do\" membandingkan kecepatan rambat cahaya dengan rambat gelombang suara secara gramatikal (\"do\" menggantikan kata kerja \"travel\").",
+      "whyWrong": {
+        "B": "(B) \"are\" salah karena kata kerja utama yang dibandingkan adalah \"travel\" (verbal), bukan linking verb \"to be\".",
+        "C": "(C) menghilangkan kata hubung wajib perbandingan \"than\" sesudah \"faster\".",
+        "D": "(D) kehilangan kata hubung perbandingan \"than\" sehingga tidak gramatikal sesudah \"travel faster\"."
+      },
+      "correction": "Although thunder and lightning are produced at the same time, light waves travel faster than sound waves do, so we see the lightning before we hear the thunder."
+    }
+  },
+  {
+    "id": "asli-str-q3",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Superlative & Predicate Order",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Beef cattle ______ of all livestock for economic growth in the North American economy.",
+    "options": {
+      "A": "the most are important",
+      "B": "are the most important",
+      "C": "the most important are",
+      "D": "that are the most important"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 6 & 2 (Superlative + Urutan Predikat): Subjek jamak (\"Beef cattle\") membutuhkan linking verb \"are\" diikuti tepat oleh bentuk superlatif (\"the most important\").",
+      "correctReason": "(B) \"are the most important\" menyediakan predikat yang sah dan urutan superlatif baku (\"the most + adjective\").",
+      "whyWrong": {
+        "A": "(A) memecah frasa superlatif \"the most important\" dengan menyisipkan \"are\" di tengahnya.",
+        "C": "(C) meletakkan \"are\" di belakang frasa superlatif tanpa pelengkap predikat.",
+        "D": "(D) \"that\" mengubah predikat menjadi anak klausa sehingga kalimat induk tidak memiliki Main Verb."
+      },
+      "correction": "Beef cattle are the most important of all livestock for economic growth in the North American economy."
+    }
+  },
+  {
+    "id": "asli-str-q4",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Structure in Passive Modal",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "A law of physics stipulates that energy in any system cannot be created or ______.",
+    "options": {
+      "A": "destroy",
+      "B": "to destroy",
+      "C": "destroyed",
+      "D": "destruction"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Parallel Structure): Kata hubung setara \"or\" harus menyamakan bentuk gramatikal di kiri dan kanannya. Setelah \"cannot be + Verb 3 (created)\", kata di sebelah kanan \"or\" wajib berbentuk Verb 3 pasif juga.",
+      "correctReason": "(C) \"destroyed\" adalah Verb 3 pasif yang sejajar sempurna dengan \"created\" dalam rangkaian \"cannot be created or destroyed\".",
+      "whyWrong": {
+        "A": "(A) \"destroy\" adalah Verb 1 aktif sehingga tidak sejajar dengan bentuk pasif \"created\".",
+        "B": "(B) \"to destroy\" (to-infinitive) tidak paralel dengan Verb 3 pasif \"created\".",
+        "D": "(D) \"destruction\" adalah kata benda (noun), bukan kata kerja pasif yang mengikuti \"cannot be\"."
+      },
+      "correction": "A law of physics stipulates that energy in any system cannot be created or destroyed."
+    }
+  },
+  {
+    "id": "asli-str-q5",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Direct Object Noun Phrase",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Until the late 1800s, shopkeepers advertised ______ on pictorial signs because their customers were illiterate.",
+    "options": {
+      "A": "they produced",
+      "B": "their products",
+      "C": "produced their",
+      "D": "they are produced"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 1 (Posisi Objek): Setelah kata kerja transitif utama (\"advertised\"), posisi rumpang membutuhkan objek langsung berupa Frasa Benda (Noun Phrase), bukan klausa Subject+Verb baru.",
+      "correctReason": "(B) \"their products\" adalah frasa kata benda yang tepat menjadi objek langsung dari kata kerja \"advertised\".",
+      "whyWrong": {
+        "A": "(A) \"they produced\" memasukkan klausa Subject + Verb kedua tanpa adanya connector setelah \"advertised\".",
+        "C": "(C) menempatkan verb \"produced\" dan determiner \"their\" tanpa noun objek sehingga frasanya gantung.",
+        "D": "(D) memasukkan klausa pasif \"they are produced\" tanpa connector."
+      },
+      "correction": "Until the late 1800s, shopkeepers advertised their products on pictorial signs because their customers were illiterate."
+    }
+  },
+  {
+    "id": "asli-str-q6",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Parallel Adjective Word Form",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Amnesia is the ______ or total loss of memory concerning past experiences.",
+    "options": {
+      "A": "part",
+      "B": "partially",
+      "C": "partly",
+      "D": "partial"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 1 (Word Forms): Sebelum kata benda \"loss\" dan sejajar dengan kata sifat \"total\" sesudah \"or\", posisi ini membutuhkan Adjective (kata sifat berakhiran -al).",
+      "correctReason": "(D) \"partial\" adalah adjective (\"sebagian\") yang paralel dengan \"total\" untuk menerangkan kata benda \"loss\".",
+      "whyWrong": {
+        "A": "(A) \"part\" adalah noun/verb, bukan bentuk adjective yang lazim dipasangkan paralel dengan \"total loss\".",
+        "B": "(B) \"partially\" adalah adverb (-ly), tidak dipakai langsung di depan \"or total\" pada posisi koordinat adjective penjelas noun.",
+        "C": "(C) \"partly\" juga berbentuk adverb, bukan adjective."
+      },
+      "correction": "Amnesia is the partial or total loss of memory concerning past experiences."
+    }
+  },
+  {
+    "id": "asli-str-q7",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Verb Pattern (enable + O + to V1)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "A sharp sense of smell enables hunting dogs ______ wild animals.",
+    "options": {
+      "A": "to tracking",
+      "B": "to track",
+      "C": "to be tracking",
+      "D": "track them to"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 7 (Infinitives): Kata kerja kausatif/pola wajib \"enable + Object + to + Verb 1\" menuntut bentuk to-infinitive murni tanpa akhiran -ing.",
+      "correctReason": "(B) \"to track\" melengkapi pola baku \"enables hunting dogs to track wild animals\" dengan tepat.",
+      "whyWrong": {
+        "A": "(A) \"to tracking\" mencampurkan \"to\" infinitive dengan bentuk V-ing secara tidak gramatikal.",
+        "C": "(C) \"to be tracking\" memakai bentuk continuous yang tidak lazim untuk fakta umum fungsi penciuman.",
+        "D": "(D) menempatkan bare infinitive \"track\" plus pronoun ganda \"them to\" yang merusak susunan objek \"wild animals\"."
+      },
+      "correction": "A sharp sense of smell enables hunting dogs to track wild animals."
+    }
+  },
+  {
+    "id": "asli-str-q8",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adjective Modifiers Order before Noun",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "The popularity of early melodrama promoted the creation of realistic settings and ______ effects.",
+    "options": {
+      "A": "elaborate special",
+      "B": "elaborated specially",
+      "C": "specially elaborating",
+      "D": "specially to elaborate"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 1 (Urutan Modifier Benda): Sebelum kata benda jamak \"effects\", kita membutuhkan kata sifat (\"elaborate\" = rumit/mendetail) yang mendahului adjective majemuk \"special effects\".",
+      "correctReason": "(A) \"elaborate special\" menempatkan dua adjective yang tepat (\"elaborate\" + \"special\") untuk menerangkan kata benda \"effects\".",
+      "whyWrong": {
+        "B": "(B) meletakkan adverb \"specially\" di belakang participle \"elaborated\" langsung di depan noun tanpa kata sifat pembentuk \"special effects\".",
+        "C": "(C) \"specially elaborating effects\" memberi makna aktif (\"efek yang merinci\"), bukan efek panggung khusus.",
+        "D": "(D) menyisipkan bentuk to-infinitive \"to elaborate\" sebelum noun \"effects\"."
+      },
+      "correction": "The popularity of early melodrama promoted the creation of realistic settings and elaborate special effects."
+    }
+  },
+  {
+    "id": "asli-str-q9",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Preposition Collocation (absorb ... from)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "The roots anchor a tree in the ground and absorb water ______ the soil.",
+    "options": {
+      "A": "to",
+      "B": "from",
+      "C": "into",
+      "D": "due to"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 7 (Prepositions & Collocations): Kata kerja \"absorb\" berpasangan dengan preposisi asal \"from\" (\"menyerap air dari tanah\").",
+      "correctReason": "(B) \"from\" menunjukkan asal/sumber serapan air secara tepat (\"absorb water from the soil\").",
+      "whyWrong": {
+        "A": "(A) \"to\" menyatakan arah tujuan, terbalik dengan proses akar menyerap air dari tanah.",
+        "C": "(C) \"into\" menyatakan gerakan masuk ke dalam target, padahal air diambil dari tanah menuju akar.",
+        "D": "(D) \"due to\" berarti \"karena/disebabkan oleh\", tidak sesuai dengan konteks lokasi asal penyerapan."
+      },
+      "correction": "The roots anchor a tree in the ground and absorb water from the soil."
+    }
+  },
+  {
+    "id": "asli-str-q10",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Result Clause (so...that) & Passive Voice",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Viruses are so tiny that ______ only by means of an electron microscope.",
+    "options": {
+      "A": "they can see",
+      "B": "they can be seen",
+      "C": "can be seen",
+      "D": "can see them"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 2 (Passive Voice & Klausa Utuh): Setelah \"that\" pada pola \"so ... that\", wajib hadir Subject + Verb lengkap. Subjek \"Viruses\" (\"they\") tidak dapat melihat, melainkan dilihat (\"can be seen\", ada penanda \"by means of...\").",
+      "correctReason": "(B) \"they can be seen\" menyediakan subjek \"they\" (merujuk ke \"Viruses\") beserta kata kerja pasif yang tepat.",
+      "whyWrong": {
+        "A": "(A) \"they can see\" bermakna aktif seolah viruslah yang melihat, padahal virus objek pengamatan.",
+        "C": "(C) kehilangan Subject \"they\" sesudah connector \"that\".",
+        "D": "(D) tidak memiliki Subject di depan \"can see\" setelah \"that\"."
+      },
+      "correction": "Viruses are so tiny that they can be seen only by means of an electron microscope."
+    }
+  },
+  {
+    "id": "asli-str-q11",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "Diction & Preposition (one means of)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "When Arturo Toscanini began his career, music was regarded as one ______ expressing emotions.",
+    "options": {
+      "A": "means by",
+      "B": "meant by it",
+      "C": "means of",
+      "D": "the meaning of"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 7 (Diction & Gerund Preposition): Kata benda \"means\" (tunggal maupun jamak) berarti \"cara/sarana\", dan pola bakunya diikuti preposisi \"of\" sebelum gerund (\"one means of V-ing\").",
+      "correctReason": "(C) \"means of\" melengkapi ungkapan idiomatik baku \"one means of expressing emotions\" (\"salah satu sarana untuk mengekspresikan emosi\").",
+      "whyWrong": {
+        "A": "(A) \"means\" tidak berpasangan dengan preposisi \"by\" di depan gerund \"expressing\".",
+        "B": "(B) \"meant by it\" membuat konstruksi predikat gandeng tanpa hubungannya dengan \"expressing\".",
+        "D": "(D) \"the\" tidak dapat dipakai tepat sesudah penentu jumlah \"one\"."
+      },
+      "correction": "When Arturo Toscanini began his career, music was regarded as one means of expressing emotions."
+    }
+  },
+  {
+    "id": "asli-str-q12",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Correlative Comparison (the same ... as)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "In diving competitions, women perform ______ men do.",
+    "options": {
+      "A": "dive the same as",
+      "B": "the same dives as",
+      "C": "dive the same way as",
+      "D": "the diving is the same"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 6 (Comparison): Kata kerja transitif \"perform\" sudah berfungsi sebagai Main Verb dan membutuhkan objek kata benda diikuti perbandingan baku \"the same + Noun + as\".",
+      "correctReason": "(B) \"the same dives as\" menjadi objek langsung bagi \"perform\" dan menghubungkan klausa pembanding \"men do\" secara akurat.",
+      "whyWrong": {
+        "A": "(A) mengulang kata kerja dasar \"dive\" langsung setelah Main Verb \"perform\" secara tidak gramatikal.",
+        "C": "(C) juga menempatkan verb dasar \"dive\" langsung di belakang \"perform\" tanpa penghubung.",
+        "D": "(D) menyisipkan finite verb \"is\" tanpa connector sehingga terjadi double verb dan kehilangan \"as\" sebelum \"men do\"."
+      },
+      "correction": "In diving competitions, women perform the same dives as men do."
+    }
+  },
+  {
+    "id": "asli-str-q13",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Determiner + Adjective + Noun Phrase",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Syllables are the ______ of a word according to pronunciation.",
+    "options": {
+      "A": "naturally divided",
+      "B": "divided by nature",
+      "C": "natural divisions",
+      "D": "dividing them natural"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 1 (Cek Tetangga Kiri & Kanan): Di sebelah kiri ada artikel \"the\" dan di kanan ada preposisi \"of\", sehingga posisi wajib diisi oleh Frasa Benda inti (Adjective + Noun).",
+      "correctReason": "(C) \"natural divisions\" adalah frasa benda yang tepat (\"bagian-bagian alami\") di antara \"the\" dan \"of a word\".",
+      "whyWrong": {
+        "A": "(A) \"naturally divided\" berbentuk adverb + adjective/participle tanpa kata benda inti setelah \"the\".",
+        "B": "(B) \"divided by nature\" berbentuk frasa participle tanpa kata benda setelah artikel \"the\".",
+        "D": "(D) urutan kata tidak gramatikal dan tidak menempatkan kata benda jamak setelah \"the ... of\"."
+      },
+      "correction": "Syllables are the natural divisions of a word according to pronunciation."
+    }
+  },
+  {
+    "id": "asli-str-q14",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Negative Auxiliary (did not + V1)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Mesopotamian civilizations did not ______ history until meaning-symbol correspondences had been devised.",
+    "options": {
+      "A": "beginning to record",
+      "B": "record the beginning",
+      "C": "began recording",
+      "D": "begin to record"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 2 (Auxiliary \"did not\" + Verb 1 Murni): Setelah kata kerja bantu lampau negatif \"did not\", kata kerja utama WAJIB kembali ke bentuk dasar (Verb 1 murni), diikuti objek/pelengkap yang sah.",
+      "correctReason": "(D) \"begin to record\" memakai Verb 1 murni \"begin\" setelah \"did not\" dan melengkapi objek langsung \"history\" lewat \"to record\".",
+      "whyWrong": {
+        "A": "(A) \"beginning\" (V-ing) tidak dapat berdiri langsung sesudah auxiliary \"did not\".",
+        "B": "(B) menyisakan kata benda \"the beginning\" tepat di depan \"history\" tanpa preposisi \"of\".",
+        "C": "(C) \"began\" adalah Verb 2, padahal sudah ada auxiliary lampau \"did\" sehingga wajib kembali ke \"begin\"."
+      },
+      "correction": "Mesopotamian civilizations did not begin to record history until meaning-symbol correspondences had been devised."
+    }
+  },
+  {
+    "id": "asli-str-q15",
+    "category": "structure",
+    "subType": "incomplete_sentence",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Adverbial / Parenthetical Modifier Clause",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Before the 1700s, when children worked together with adults, childhood ______ did not exist.",
+    "options": {
+      "A": "as we have known",
+      "B": "as we know it",
+      "C": "it is known",
+      "D": "is known a"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 3 (Klausa Sisipan & Transitivity): Di antara subjek \"childhood\" dan predikat \"did not exist\", ungkapan sisipan yang sah memerlukan connector \"as\" + klausa lengkap dengan objek \"it\" (\"as we know it\" = sebagaimana kita mengenalnya sekarang).",
+      "correctReason": "(B) \"as we know it\" merupakan ungkapan klausa sisipan yang lengkap (memiliki objek \"it\" untuk verb transitif \"know\" tanpa merusak predikat \"did not exist\").",
+      "whyWrong": {
+        "A": "(A) \"know\" bersifat transitif namun tidak diberi objek \"it\" sesudahnya.",
+        "C": "(C) menambahkan Subject+Verb baru (\"it is known\") tanpa connector di depan \"did not exist\".",
+        "D": "(D) menimbulkan double verb (\"is known\" bertabrakan dengan \"did not exist\") sekaligus mengacaukan struktur frasa benda."
+      },
+      "correction": "Before the 1700s, when children worked together with adults, childhood as we know it did not exist."
+    }
+  },
+  {
+    "id": "asli-str-q16",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Active vs. Passive Verb & Tense",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Jane Adams, social worker, author, and [[A|spokesman]] for her peace and woman's suffrage [[B|movements]], [[C|is received]] The Nobel Peace Prize in 1931 for her [[D|humanitarian]] achievements.",
+    "options": {
+      "A": "spokesman",
+      "B": "movements",
+      "C": "is received",
+      "D": "humanitarian"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 2 (Active vs. Passive & Past Tense): Subjek pelaku (\"Jane Adams\") melakukan tindakan menerima hadiah (\"The Nobel Peace Prize\" sebagai objek langsung di kanan) dengan penanda waktu lampau \"in 1931\", sehingga predikat wajib aktif lampau (Verb 2).",
+      "correctReason": "(C) \"is received\" salah karena berbentuk pasif masa kini (\"diterima\") padahal ada objek langsung di kanannya dan penanda lampau \"in 1931\"; harus diganti menjadi kata kerja aktif lampau \"received\".",
+      "whyWrong": {
+        "A": "(A) \"spokesman\" dalam bahasa TOEFL klasik dipakai sebagai kata benda profesi yang sejajar dengan \"social worker\" dan \"author\".",
+        "B": "(B) \"movements\" tepat berbentuk jamak karena mengacu pada dua gerakan sekaligus (\"peace and woman's suffrage\").",
+        "D": "(D) \"humanitarian\" adalah kata sifat (adjective) yang tepat menerangkan kata benda \"achievements\"."
+      },
+      "correction": "Jane Adams, social worker, author, and spokesman for her peace and woman's suffrage movements, received The Nobel Peace Prize in 1931 for her humanitarian achievements."
+    }
+  },
+  {
+    "id": "asli-str-q17",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (species)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "No one [[A|knows]] exactly how many [[B|species]] of [[C|animals]] [[D|lives]] on earth.",
+    "options": {
+      "A": "knows",
+      "B": "species",
+      "C": "animals",
+      "D": "lives"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 4 (Subject–Verb Agreement): Kata benda \"species\" setelah \"how many\" bermakna JAMAK (bentuk tunggal dan jamaknya sama), sehingga kata kerjanya tidak boleh memakai akhiran -s.",
+      "correctReason": "(D) \"lives\" salah karena subjek klausa tersebut (\"how many species\") berbentuk jamak; harus diubah menjadi \"live\".",
+      "whyWrong": {
+        "A": "(A) \"knows\" sudah benar berakhiran -s untuk subjek tunggal \"No one\".",
+        "B": "(B) \"species\" memang bentuk baku jamak (sekaligus tunggal) yang tepat mengikuti \"how many\".",
+        "C": "(C) \"animals\" berbentuk jamak yang wajar mengikuti preposisi \"of\" sesudah \"many species\"."
+      },
+      "correction": "No one knows exactly how many species of animals live on earth."
+    }
+  },
+  {
+    "id": "asli-str-q18",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Redundant Subject Pronoun",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Assessment instruments in nursery schools [[A|they feature]] items and [[B|other materials]] different [[C|from those]] on elementary [[D|school tests]].",
+    "options": {
+      "A": "they feature",
+      "B": "other materials",
+      "C": "from those",
+      "D": "school tests"
+    },
+    "correct": "A",
+    "explanation": {
+      "rule": "Modul 2 (Jebakan 5 — Redundant Subject): Kalimat bahasa Inggris melarang penambahan pronoun pengulang (\"they\") tepat sesudah subjek utama (\"Assessment instruments in nursery schools\") sebelum kata kerja.",
+      "correctReason": "(A) \"they feature\" menggandakan subjek secara tidak gramatikal; kata \"they\" harus dihapus sehingga cukup menjadi \"feature\".",
+      "whyWrong": {
+        "B": "(B) \"other materials\" sudah tepat memakai kata benda jamak setelah \"other\" sejajar dengan \"items\".",
+        "C": "(C) \"from those\" berpasangan baku dengan \"different\", dan \"those\" merujuk jamak ke \"items and materials\".",
+        "D": "(D) \"school tests\" adalah frasa benda majemuk jamak yang tepat setelah \"elementary\"."
+      },
+      "correction": "Assessment instruments in nursery schools feature items and other materials different from those on elementary school tests."
+    }
+  },
+  {
+    "id": "asli-str-q19",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Gerunds after Preposition",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Michigan's rivers, inlets, [[A|and lakes]] attract tourists [[B|who derive]] pleasure [[C|from canoeing]] and [[D|water-ski]].",
+    "options": {
+      "A": "and lakes",
+      "B": "who derive",
+      "C": "from canoeing",
+      "D": "water-ski"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 6 & 7 (Parallel Structure + Gerund after Preposition): Setelah preposisi \"from\", kegiatan-kegiatan yang dirangkai dengan \"and\" wajib sama-sama memakai bentuk Gerund (V-ing).",
+      "correctReason": "(D) \"water-ski\" masih berbentuk kata kerja dasar/kata benda, tidak sejajar dengan gerund \"canoeing\"; harus diubah menjadi \"water-skiing\".",
+      "whyWrong": {
+        "A": "(A) \"and lakes\" sudah paralel dalam deretan kata benda jamak (\"rivers, inlets, and lakes\").",
+        "B": "(B) \"who derive\" sudah memakai relative pronoun \"who\" untuk manusia (\"tourists\") beserta verb jamak \"derive\".",
+        "C": "(C) \"from canoeing\" sudah tepat meletakkan gerund \"canoeing\" sesudah preposisi \"from\"."
+      },
+      "correction": "Michigan's rivers, inlets, and lakes attract tourists who derive pleasure from canoeing and water-skiing."
+    }
+  },
+  {
+    "id": "asli-str-q20",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Adverb (-ly) Modifying Adjective",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Analysts [[A|have translated]] clay [[B|tablets that]] demonstrate [[C|that the]] Babylonians were [[D|high skilled]] in arithmetic.",
+    "options": {
+      "A": "have translated",
+      "B": "tablets that",
+      "C": "that the",
+      "D": "high skilled"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 1 (Cek Tetangga Kiri/Kanan — Adverb + Adjective): Untuk menerangkan tingkat pada kata sifat/participle \"skilled\", kita wajib memakai Adverb (-ly), bukan kata sifat \"high\".",
+      "correctReason": "(D) \"high skilled\" memakai adjective \"high\" di depan adjective \"skilled\"; harus diganti menjadi adverb \"highly skilled\".",
+      "whyWrong": {
+        "A": "(A) \"have translated\" sudah tepat memakai Present Perfect (\"have + V3\") untuk subjek jamak \"Analysts\".",
+        "B": "(B) \"tablets that\" tepat menggunakan relative pronoun \"that\" diikuti kata kerja jamak \"demonstrate\".",
+        "C": "(C) \"that the\" sudah tepat mengawali Noun Clause objek dari kata kerja \"demonstrate\"."
+      },
+      "correction": "Analysts have translated clay tablets that demonstrate that the Babylonians were highly skilled in arithmetic."
+    }
+  },
+  {
+    "id": "asli-str-q21",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (Plural Head Noun)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "The usual [[A|nerves]] of the brain [[B|interprets]] [[C|wavelengths]] of [[D|light as]] perceptions of color.",
+    "options": {
+      "A": "nerves",
+      "B": "interprets",
+      "C": "wavelengths",
+      "D": "light as"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 (Prepositional Phrase Trap): Coret keterangan \"of the brain\". Subjek inti kalimatnya adalah \"nerves\" (JAMAK), bukan \"brain\", sehingga Main Verb tidak boleh memakai akhiran -s.",
+      "correctReason": "(B) \"interprets\" berbentuk tunggal (pakai -s) sehingga bertentangan dengan subjek jamak \"nerves\"; harus diganti menjadi \"interpret\".",
+      "whyWrong": {
+        "A": "(A) \"nerves\" adalah kata benda jamak yang wajar menjadi subjek utama dalam kalimat ini.",
+        "C": "(C) \"wavelengths\" tepat berbentuk jamak sebagai objek langsung kata kerja.",
+        "D": "(D) \"light as\" menghubungkan kata benda \"light\" dengan preposisi peran \"as perceptions\" secara wajar."
+      },
+      "correction": "The usual nerves of the brain interpret wavelengths of light as perceptions of color."
+    }
+  },
+  {
+    "id": "asli-str-q22",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Structure with Infinitive",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "[[A|It is]] possible to have wealth but [[B|little]] income and [[C|having]] income but [[D|no wealth]].",
+    "options": {
+      "A": "It is",
+      "B": "little",
+      "C": "having",
+      "D": "no wealth"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Parallel Structure): Kata penghubung \"and\" menyejajarkan dua kemungkinan setelah \"possible\": \"to have wealth ... and (to) have income ...\". Gerund \"having\" merusak kesejajaran dengan \"to have\".",
+      "correctReason": "(C) \"having\" tidak sejajar dengan bentuk infinitive \"to have\" di bagian depan kalimat; harus diganti menjadi \"to have\" (atau \"have\").",
+      "whyWrong": {
+        "A": "(A) \"It is\" merupakan subjek semu (preparatory subject) yang baku di depan pola \"possible to + V1\".",
+        "B": "(B) \"little\" adalah penentu jumlah yang tepat untuk kata benda tak dapat dihitung \"income\".",
+        "D": "(D) \"no wealth\" adalah frasa benda tak terhitung yang wajar berpasangan kontras dengan \"income\"."
+      },
+      "correction": "It is possible to have wealth but little income and to have income but no wealth."
+    }
+  },
+  {
+    "id": "asli-str-q23",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form after Modal (may + V1)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "When a criminal case goes to [[A|trial]], the defendant may [[B|election]] to have it heard [[C|either]] by [[D|a judge]] or by a jury.",
+    "options": {
+      "A": "trial",
+      "B": "election",
+      "C": "either",
+      "D": "a judge"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 1 (Modal Verb + Verb 1 Murni): Setelah modal \"may\", posisi predikat WAJIB berupa kata kerja dasar (Verb 1 Murni), bukan kata benda berakhiran -tion.",
+      "correctReason": "(B) \"election\" adalah kata benda (noun) yang muncul sesudah modal \"may\"; harus diubah menjadi kata kerja dasar \"elect\" (\"memilih\").",
+      "whyWrong": {
+        "A": "(A) \"trial\" sudah tepat berbentuk noun sesudah preposisi \"to\" dalam ungkapan baku \"go to trial\".",
+        "C": "(C) \"either\" berpasangan tepat dengan \"or\" (\"either by a judge or by a jury\").",
+        "D": "(D) \"a judge\" adalah frasa benda tunggal dengan artikel \"a\" yang tepat sesudah preposisi \"by\"."
+      },
+      "correction": "When a criminal case goes to trial, the defendant may elect to have it heard either by a judge or by a jury."
+    }
+  },
+  {
+    "id": "asli-str-q24",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Standard Reflexive Pronoun (himself)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "John Keynes [[A|used]] his [[B|knowledge]] of economics to [[C|help]] his college and [[D|hisself]].",
+    "options": {
+      "A": "used",
+      "B": "knowledge",
+      "C": "help",
+      "D": "hisself"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 5 (Reflexive Pronouns): Bahasa Inggris standar hanya mengakui bentuk refleksif orang ketiga tunggal maskulin \"himself\" (bukan \"hisself\", sama seperti \"theirselves\" yang tidak baku).",
+      "correctReason": "(D) \"hisself\" merupakan bentuk kata ganti refleksif nonbaku/salah; harus diganti menjadi \"himself\".",
+      "whyWrong": {
+        "A": "(A) \"used\" adalah kata kerja lampau (Verb 2) yang sesuai untuk tokoh sejarah masa lalu.",
+        "B": "(B) \"knowledge\" adalah kata benda tak terhitung yang tepat sesudah possessive adjective \"his\".",
+        "C": "(C) \"help\" adalah Verb 1 murni yang tepat mengikuti penanda infinitive \"to\"."
+      },
+      "correction": "John Keynes used his knowledge of economics to help his college and himself."
+    }
+  },
+  {
+    "id": "asli-str-q25",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Forms & Parallel Nouns",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Government [[A|offices store]] and maintain [[B|such documents]] as certificates of birth, [[C|married]], and [[D|death]].",
+    "options": {
+      "A": "offices store",
+      "B": "such documents",
+      "C": "married",
+      "D": "death"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 1 & 6 (Word Forms + Parallel Nouns): Setelah preposisi \"of\", seluruh rangkaian harus berkelas kata Noun (\"birth, ..., and death\").",
+      "correctReason": "(C) \"married\" berbentuk adjective/participle sehingga tidak sejajar dengan kata benda \"birth\" dan \"death\"; harus diganti menjadi noun \"marriage\".",
+      "whyWrong": {
+        "A": "(A) \"offices store\" memadukan subjek jamak \"offices\" dengan kata kerja jamak \"store\" secara tepat.",
+        "B": "(B) \"such documents\" sesuai dengan pola korelatif contoh \"such ... as\".",
+        "D": "(D) \"death\" sudah tepat berbentuk noun (kata benda) sesudah \"of\" sejajar dengan \"birth\"."
+      },
+      "correction": "Government offices store and maintain such documents as certificates of birth, marriage, and death."
+    }
+  },
+  {
+    "id": "asli-str-q26",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 7,
+    "moduleName": "Modul 7: Prepositions, Gerunds, Word Order & Diction",
+    "topicTag": "To-Infinitive after Ordinal Noun",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "[[A|After the]] Constitution was [[B|signed]], Delaware became [[C|the first]] state to [[D|ratifying]] it.",
+    "options": {
+      "A": "After the",
+      "B": "signed",
+      "C": "the first",
+      "D": "ratifying"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 7 (Infinitives): Setelah pola kata bilangan urutan (\"the first/second/last + Noun\") yang diikuti \"to\", kita WAJIB memakai kata kerja dasar (Verb 1 murni), bukan Verb-ing.",
+      "correctReason": "(D) \"ratifying\" berada sesudah penanda infinitive \"to\" pada pola \"the first state to ...\"; harus diganti menjadi Verb 1 murni \"ratify\".",
+      "whyWrong": {
+        "A": "(A) \"After the\" tepat menggabungkan connector waktu \"After\" dengan artikel penentu \"the Constitution\".",
+        "B": "(B) \"signed\" tepat berbentuk Verb 3 pasif mengikuti auxiliary lampau \"was\".",
+        "C": "(C) \"the first\" sudah tepat memakai artikel pasti \"the\" sebelum angka ordinal \"first\"."
+      },
+      "correction": "After the Constitution was signed, Delaware became the first state to ratify it."
+    }
+  },
+  {
+    "id": "asli-str-q27",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Stative Verb & Tense Consistency",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Migrant [[A|workers live]] in [[B|substandard]], [[C|unsanitary]], and dilapidated housing and often [[D|are lacking]] medical care.",
+    "options": {
+      "A": "workers live",
+      "B": "substandard",
+      "C": "unsanitary",
+      "D": "are lacking"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 2 & 6 (Tense & Parallel Simple Present + Stative Verb): Kata kerja pertama berpola Simple Present kebiasaan (\"live ... and often ...\"). Selain itu, kata kerja \"lack\" (berarti tidak memiliki) tidak dipakai dalam bentuk progressive \"are lacking\" untuk kebiasaan umum.",
+      "correctReason": "(D) \"are lacking\" merusak konsistensi Simple Present kebiasaan dengan \"live\" dan salah menerapkan continuous pada stative verb \"lack\"; harus diganti menjadi \"lack\".",
+      "whyWrong": {
+        "A": "(A) \"workers live\" tepat memadukan subjek jamak \"Migrant workers\" dengan verb Simple Present \"live\".",
+        "B": "(B) \"substandard\" adalah kata sifat yang sejajar dalam deretan adjective penjelas \"housing\".",
+        "C": "(C) \"unsanitary\" juga berbentuk kata sifat yang paralel dengan \"substandard\" dan \"dilapidated\"."
+      },
+      "correction": "Migrant workers live in substandard, unsanitary, and dilapidated housing and often lack medical care."
+    }
+  },
+  {
+    "id": "asli-str-q28",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement (Gerund Subject)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "The [[A|mining]] of minerals often [[B|bring about]] the [[C|destruction]] of landscapes and [[D|wildlife]].",
+    "options": {
+      "A": "mining",
+      "B": "bring about",
+      "C": "destruction",
+      "D": "wildlife"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 (Subject–Verb Agreement): Coret frasa preposisi \"of minerals\". Subjek intinya adalah \"The mining\" (kata benda/gerund TUNGGAL tak terhitung), sehingga verb Simple Present wajib mendapat akhiran -s.",
+      "correctReason": "(B) \"bring about\" masih berbentuk jamak padahal subjek intinya tunggal (\"The mining\"); harus diganti menjadi \"brings about\".",
+      "whyWrong": {
+        "A": "(A) \"mining\" sudah tepat berfungsi sebagai noun tunggal di antara \"The\" dan \"of minerals\".",
+        "C": "(C) \"destruction\" sudah tepat berbentuk noun (-tion) sesudah artikel \"the\" sebagai objek.",
+        "D": "(D) \"wildlife\" merupakan uncountable noun yang sah secara tata bahasa sejajar dengan \"landscapes\"."
+      },
+      "correction": "The mining of minerals often brings about the destruction of landscapes and wildlife."
+    }
+  },
+  {
+    "id": "asli-str-q29",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 3,
+    "moduleName": "Modul 3: Appositives, Participles, Relative Clauses & Connectors",
+    "topicTag": "Active vs. Passive Participle Modifier",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Christopher Marlowe [[A|established]] his [[B|theatrical]] reputation with Tamburlaine the Great, written [[C|in high verse]] and [[D|reflected]] his unconventional thought.",
+    "options": {
+      "A": "established",
+      "B": "theatrical",
+      "C": "in high verse",
+      "D": "reflected"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 3 (Present vs. Past Participle): Frasa penjelas untuk drama \"Tamburlaine the Great\" memakai participle aktif di posisi kedua karena memiliki objek langsung (\"his unconventional thought\"): karya itu \"secara aktif mencerminkan\" pemikirannya (bukan \"dicerminkan\").",
+      "correctReason": "(D) \"reflected\" adalah bentuk pasif/V3 yang tidak sah ketika langsung diikuti objek \"his unconventional thought\" dalam frasa penjelas participle; harus diganti menjadi present participle aktif \"reflecting\".",
+      "whyWrong": {
+        "A": "(A) \"established\" sudah tepat sebagai Main Verb bentuk lampau (Simple Past) untuk Marlowe.",
+        "B": "(B) \"theatrical\" adalah adjective (-al) yang tepat menerangkan noun \"reputation\".",
+        "C": "(C) \"in high verse\" adalah frasa preposisi keterangan cara/gaya penulisan yang melengkapi \"written\"."
+      },
+      "correction": "Christopher Marlowe established his theatrical reputation with Tamburlaine the Great, written in high verse and reflecting his unconventional thought."
+    }
+  },
+  {
+    "id": "asli-str-q30",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Simple Past Irregular Verb (shoot -> shot)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "William H. Bonney, [[A|better known]] as Billy the Kid, [[B|shoot a man]] to [[C|death in a]] quarrel and [[D|had to flee]] to New Mexico.",
+    "options": {
+      "A": "better known",
+      "B": "shoot a man",
+      "C": "death in a",
+      "D": "had to flee"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 2 (Irregular Verbs & Past Tense): Peristiwa ini menceritakan tokoh sejarah masa lalu dengan kata kerja lain yang juga berbentuk lampau (\"had to flee\"), sehingga kata kerja tak beraturan \"shoot\" wajib berbentuk Verb 2 (\"shot\").",
+      "correctReason": "(B) \"shoot a man\" memakai Verb 1 present/jamak pada kalimat narasi masa lalu sekaligus tidak cocok dengan subjek tunggal; harus diganti menjadi Verb 2 lampau \"shot a man\".",
+      "whyWrong": {
+        "A": "(A) \"better known\" adalah frasa participle appositive (\"yang lebih dikenal sebagai...\") yang tepat diapit koma.",
+        "C": "(C) \"death in a\" menempatkan kata benda \"death\" sesudah preposisi \"to\" (\"to death\") dan preposisi \"in\" secara baku.",
+        "D": "(D) \"had to flee\" tepat memakai Simple Past (\"had to\" + Verb 1) yang konsisten dengan konteks historis."
+      },
+      "correction": "William H. Bonney, better known as Billy the Kid, shot a man to death in a quarrel and had to flee to New Mexico."
+    }
+  },
+  {
+    "id": "asli-str-q31",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Progressive Form (are + V-ing)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Foxes stay in [[A|closely knit]] family groups [[B|while the]] [[C|young ones]] are [[D|grow up]].",
+    "options": {
+      "A": "closely knit",
+      "B": "while the",
+      "C": "young ones",
+      "D": "grow up"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 2 (5 Wujud Verb — Auxiliary \"are\" + V-ing/V3): Setelah auxiliary to be \"are\" dalam klausa aktif, kata kerja tidak boleh berbentuk Verb 1 murni (\"grow up\"), melainkan wajib berbentuk Verb-ing (\"growing up\").",
+      "correctReason": "(D) \"grow up\" salah berpasangan langsung dengan to be \"are\"; karena bermakna aktif sedang bertumbuh, harus diganti menjadi \"growing up\".",
+      "whyWrong": {
+        "A": "(A) \"closely knit\" sudah benar memadukan adverb (-ly) + participle sebagai modifier sebelum \"family groups\".",
+        "B": "(B) \"while the\" tepat memakai adverb clause connector \"while\" diikuti determiner \"the\".",
+        "C": "(C) \"young ones\" adalah frasa benda jamak yang wajar merujuk anak-anak rubah dan sesuai dengan \"are\"."
+      },
+      "correction": "Foxes stay in closely knit family groups while the young ones are growing up."
+    }
+  },
+  {
+    "id": "asli-str-q32",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Compound Noun Number (record albums)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "By 1938, the [[A|sale]] of [[B|records album]] [[C|had reached]] $26 [[D|million]] a year.",
+    "options": {
+      "A": "sale",
+      "B": "records album",
+      "C": "had reached",
+      "D": "million"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 1 & 4 (Noun Adjunct + Head Noun): Dalam frasa benda majemuk bahasa Inggris, kata benda yang berperan sebagai penjelas di depan harus berbentuk TUNGGAL tanpa -s (\"record\"), sedangkan benda inti yang dihitung banyak berbentuk jamak (\"albums\").",
+      "correctReason": "(B) \"records album\" membalik aturan akhiran -s pada noun majemuk; harus diganti menjadi \"record albums\".",
+      "whyWrong": {
+        "A": "(A) \"sale\" adalah kata benda tunggal yang wajar menjadi subjek setelah \"the\" sebelum \"of ...\".",
+        "C": "(C) \"had reached\" tepat menggunakan Past Perfect karena ada penanda \"By 1938\" (selesai sebelum tahun lampau itu).",
+        "D": "(D) \"million\" dalam satuan uang angka spesifik (\"$26 million\") memang tidak diberi akhiran -s."
+      },
+      "correction": "By 1938, the sale of record albums had reached $26 million a year."
+    }
+  },
+  {
+    "id": "asli-str-q33",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form: Adjective vs. Noun (presence)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Egyptian artisans [[A|made]] glass that was [[B|colored]] by the [[C|present]] of [[D|impurities]].",
+    "options": {
+      "A": "made",
+      "B": "colored",
+      "C": "present",
+      "D": "impurities"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 1 (Cek Tetangga — the + Noun + of): Posisi di antara artikel \"the\" dan preposisi \"of\" WAJIB diisi kata benda (Noun berakhiran -ence), bukan kata sifat \"present\".",
+      "correctReason": "(C) \"present\" bermakna kata sifat (\"hadir/saat ini\") atau kata benda (\"hadiah\"), tidak sesuai secara makna & kelas kata di antara \"the ... of impurities\"; harus diganti menjadi kata benda \"presence\" (\"keberadaan\").",
+      "whyWrong": {
+        "A": "(A) \"made\" tepat sebagai Main Verb bentuk lampau (Simple Past) dari peristiwa sejarah Mesir Kuno.",
+        "B": "(B) \"colored\" tepat berbentuk Verb 3 pasif sesudah \"was\" dan diikuti agen \"by\".",
+        "D": "(D) \"impurities\" sudah berbentuk kata benda jamak yang wajar mengikuti preposisi \"of\"."
+      },
+      "correction": "Egyptian artisans made glass that was colored by the presence of impurities."
+    }
+  },
+  {
+    "id": "asli-str-q34",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 4,
+    "moduleName": "Modul 4: Subject–Verb Agreement Mendalam",
+    "topicTag": "Subject-Verb Agreement with Reduced Clause",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "A theory [[A|called]] plate tectonics [[B|explain]] the [[C|formation]] of the surface [[D|features]] of the sea.",
+    "options": {
+      "A": "called",
+      "B": "explain",
+      "C": "formation",
+      "D": "features"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 4 & 3 (S-V Agreement dengan Participle Modifier): Subjek kalimat ini adalah frasa tunggal \"A theory\" (\"called plate tectonics\" hanyalah penjelas pasif yang direduksi), sehingga kata kerjanya wajib tunggal pakai -s.",
+      "correctReason": "(B) \"explain\" berbentuk jamak sehingga tidak cocok dengan subjek tunggal \"A theory\"; harus diganti menjadi \"explains\".",
+      "whyWrong": {
+        "A": "(A) \"called\" sudah tepat sebagai Past Participle penjelas \"A theory\" (\"teori yang dinamai...\").",
+        "C": "(C) \"formation\" sudah tepat berbentuk noun (-tion) sesudah \"the\" sebagai objek langsung.",
+        "D": "(D) \"features\" tepat berbentuk kata benda jamak setelah \"surface\"."
+      },
+      "correction": "A theory called plate tectonics explains the formation of the surface features of the sea."
+    }
+  },
+  {
+    "id": "asli-str-q35",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 1,
+    "moduleName": "Modul 1: Parts of Speech & Word Forms",
+    "topicTag": "Word Form after \"to\" (participate)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Members [[A|of high school]] clubs learn to [[B|participation]] in teams through their [[C|involvement]] in [[D|community projects]].",
+    "options": {
+      "A": "of high school",
+      "B": "participation",
+      "C": "involvement",
+      "D": "community projects"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 1 & 7 (To-Infinitive vs. Noun Suffix): Setelah kata kerja + penanda \"to\" (\"learn to ...\"), kata berikutnya WAJIB berbentuk Verb 1 Murni, bukan kata benda berakhiran -tion.",
+      "correctReason": "(B) \"participation\" adalah kata benda (noun -tion) padahal duduk tepat di belakang \"learn to\"; harus diganti menjadi kata kerja dasar \"participate\".",
+      "whyWrong": {
+        "A": "(A) \"of high school\" adalah frasa preposisi yang menerangkan \"Members\" dengan benar.",
+        "C": "(C) \"involvement\" adalah kata benda (-ment) yang tepat mengikuti possessive \"their\" setelah \"through\".",
+        "D": "(D) \"community projects\" adalah frasa benda majemuk jamak yang sah sesudah preposisi \"in\"."
+      },
+      "correction": "Members of high school clubs learn to participate in teams through their involvement in community projects."
+    }
+  },
+  {
+    "id": "asli-str-q36",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 2,
+    "moduleName": "Modul 2: Kalimat Dasar, Tenses, S-V Dasar & Pasif",
+    "topicTag": "Modal + Verb 1 Base Form (will fall)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "When [[A|too many]] firms enter [[B|competitive markets]], their share of [[C|profits]] [[D|will fell]].",
+    "options": {
+      "A": "too many",
+      "B": "competitive markets",
+      "C": "profits",
+      "D": "will fell"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 2 & 1 (Modal + Verb 1 Murni): Modal verb \"will\" selalu WAJIB diikuti Verb 1 murni (\"fall\"), terlarang memakai Verb 2 lampau (\"fell\").",
+      "correctReason": "(D) \"will fell\" memasangkan modal \"will\" dengan Verb 2 \"fell\"; harus diganti menjadi \"will fall\".",
+      "whyWrong": {
+        "A": "(A) \"too many\" sudah tepat digunakan sebelum kata benda jamak dapat dihitung \"firms\".",
+        "B": "(B) \"competitive markets\" tepat menggabungkan adjective (-ive) + noun jamak sebagai objek \"enter\".",
+        "C": "(C) \"profits\" adalah kata benda jamak yang wajar mengikuti frasa \"their share of\"."
+      },
+      "correction": "When too many firms enter competitive markets, their share of profits will fall."
+    }
+  },
+  {
+    "id": "asli-str-q37",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Parallel Comparison Tier (upper and lower)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "The term \"middle class\" [[A|describes]] people [[B|between]] the upper and [[C|the low]] social [[D|classes]].",
+    "options": {
+      "A": "describes",
+      "B": "between",
+      "C": "the low",
+      "D": "classes"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 & 7 (Parallel Comparison & Diction): Untuk tingkatan sosial yang berpasangan kontras dengan bentuk komparatif \"the upper\" (\"atas/lebih tinggi\"), pasangan bakunya harus memakai bentuk komparatif \"the lower\" (\"bawah/lebih rendah\").",
+      "correctReason": "(C) \"the low\" tidak sejajar dengan pasangan tingkatannya \"the upper\" dalam istilah strata sosial; harus diganti menjadi \"the lower\".",
+      "whyWrong": {
+        "A": "(A) \"describes\" sudah tepat berbentuk tunggal sesuai subjek tunggal \"The term\".",
+        "B": "(B) \"between\" tepat dipakai untuk posisi di tengah dua kubu (\"the upper and ...\").",
+        "D": "(D) \"classes\" sudah tepat berbentuk jamak karena merujuk dua kelompok sekaligus (upper dan lower)."
+      },
+      "correction": "The term \"middle class\" describes people between the upper and the lower social classes."
+    }
+  },
+  {
+    "id": "asli-str-q38",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Articles with Plural General Nouns (other vs. the other)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Copper comes from seven [[A|types]] of [[B|ores]] that [[C|also contain]] [[D|the other]] materials.",
+    "options": {
+      "A": "types",
+      "B": "ores",
+      "C": "also contain",
+      "D": "the other"
+    },
+    "correct": "D",
+    "explanation": {
+      "rule": "Modul 5 (Articles: \"other\" vs. \"the other\"): Dalam pernyataan fakta umum mengenai benda jamak yang tidak spesifik/tidak menyisakan himpunan tertutup tertentu (\"berbagai material lain\"), kata penentu yang benar adalah \"other\" tanpa artikel pasti \"the\".",
+      "correctReason": "(D) \"the other\" salah menyempitkan makna seolah hanya ada satu kelompok sisa material tertentu yang sudah diketahui sebelumnya; harus diganti menjadi \"other\".",
+      "whyWrong": {
+        "A": "(A) \"types\" sudah tepat berbentuk jamak mengikuti angka \"seven\".",
+        "B": "(B) \"ores\" berbentuk jamak wajar setelah \"seven types of\".",
+        "C": "(C) \"also contain\" sudah tepat memakai verb jamak sesuai antecedent \"ores\"."
+      },
+      "correction": "Copper comes from seven types of ores that also contain other materials."
+    }
+  },
+  {
+    "id": "asli-str-q39",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 5,
+    "moduleName": "Modul 5: Pronouns & Articles (a, an, the)",
+    "topicTag": "Countable Plural Noun after Quantifier (many)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Matthew Henson [[A|received]] many [[B|honor]] for [[C|his part]] in [[D|the expedition]] to the North.",
+    "options": {
+      "A": "received",
+      "B": "honor",
+      "C": "his part",
+      "D": "the expedition"
+    },
+    "correct": "B",
+    "explanation": {
+      "rule": "Modul 5 & 1 (Quantifiers): Kata penunjuk jumlah \"many\" WAJIB diikuti oleh kata benda jamak yang dapat dihitung berakhiran -s.",
+      "correctReason": "(B) \"honor\" berbentuk tunggal padahal berada tepat di belakang penentu jumlah jamak \"many\"; harus diganti menjadi \"honors\".",
+      "whyWrong": {
+        "A": "(A) \"received\" adalah Main Verb lampau yang tepat untuk tokoh penjelajah sejarah.",
+        "C": "(C) \"his part\" tepat memakai possessive pronoun \"his\" merujuk Matthew Henson.",
+        "D": "(D) \"the expedition\" memakai artikel pasti \"the\" untuk merujuk ekspedisi spesifik ke Kutub Utara."
+      },
+      "correction": "Matthew Henson received many honors for his part in the expedition to the North."
+    }
+  },
+  {
+    "id": "asli-str-q40",
+    "category": "structure",
+    "subType": "written_expression",
+    "moduleId": 6,
+    "moduleName": "Modul 6: Parallel Structure & Comparison",
+    "topicTag": "Double Comparison Error (as smaller than)",
+    "difficulty": "simulasi",
+    "source": "local_udayana",
+    "sourceFile": "latihan/contoh soal asli writting",
+    "prompt": "Silicon chips contain [[A|thousands]] of [[B|circuits]] in an area [[C|as smaller]] than a [[D|fingernail]].",
+    "options": {
+      "A": "thousands",
+      "B": "circuits",
+      "C": "as smaller",
+      "D": "fingernail"
+    },
+    "correct": "C",
+    "explanation": {
+      "rule": "Modul 6 (Comparison): Dilarang mencampur pola perbandingan setara (\"as + Adj + as\") dengan perbandingan lebih (\"smaller + than\"). Karena di sebelah kanan sudah memakai \"than\", kata sebelum \"than\" cukup memakai \"smaller\" tanpa \"as\".",
+      "correctReason": "(C) \"as smaller\" mencampur \"as\" dengan bentuk komparatif \"-er\" sebelum \"than\"; harus diperbaiki menjadi \"smaller\" saja (tanpa \"as\").",
+      "whyWrong": {
+        "A": "(A) \"thousands\" sudah tepat berbentuk jamak sebelum \"of circuits\" untuk menyatakan jumlah ribuan tak pasti.",
+        "B": "(B) \"circuits\" sudah tepat berbentuk jamak sesudah \"thousands of\".",
+        "D": "(D) \"fingernail\" adalah kata benda tunggal yang tepat diawali artikel \"a\"."
+      },
+      "correction": "Silicon chips contain thousands of circuits in an area smaller than a fingernail."
+    }
   }
 ]
